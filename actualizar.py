@@ -18,7 +18,6 @@ def pedir_api(endpoint, params=None):
         return {}
 
 def main():
-    # Cargar datos previos si existen (para conservar plantillas de días anteriores)
     datos_previos = {}
     if os.path.exists("datos.json"):
         try:
@@ -27,7 +26,6 @@ def main():
         except Exception:
             datos_previos = {}
 
-    # 1. Detectar temporada activa permitida en el plan
     resp_liga = pedir_api("leagues", {"id": LIGA_ID})
     temporadas = resp_liga.get("response", [{}])[0].get("seasons", [])
     temporada = None
@@ -38,7 +36,6 @@ def main():
     if not temporada and temporadas:
         temporada = temporadas[-1].get("year")
 
-    # 2. Clasificación (1 petición)
     resp_clasif = pedir_api("standings", {"league": LIGA_ID, "season": temporada})
     clasificacion = []
     try:
@@ -46,18 +43,14 @@ def main():
     except (IndexError, KeyError):
         clasificacion = datos_previos.get("clasificacion", [])
 
-    # 3. Partidos de LaLiga (1 petición)
     resp_partidos = pedir_api("fixtures", {"league": LIGA_ID, "season": temporada})
     partidos = resp_partidos.get("response", []) or datos_previos.get("partidos", [])
 
-    # 4. Clubes y plantillas con estadísticas (rotación inteligente para respetar el límite gratuito)
     clubes_info = datos_previos.get("clubes", {})
     equipos_lista = [fila["team"] for fila in clasificacion] if clasificacion else []
 
-    # Actualizamos hasta 5 clubes por ejecución (priorizando los que aún no tienen datos)
     pendientes = [eq for eq in equipos_lista if str(eq["id"]) not in clubes_info]
     if not pendientes and equipos_lista:
-        # Si ya están todos, refrescamos los 5 más antiguos
         ordenados = sorted(
             equipos_lista,
             key=lambda eq: clubes_info.get(str(eq["id"]), {}).get("actualizado", "")
@@ -68,11 +61,9 @@ def main():
 
     for eq in pendientes:
         eq_id = str(eq["id"])
-        # Partidos del club en TODAS las competiciones (1 petición)
         resp_fx_club = pedir_api("fixtures", {"team": eq_id, "season": temporada})
         partidos_club = resp_fx_club.get("response", [])
 
-        # Estadísticas detalladas de jugadores del club (página 1 y 2)
         jugadores = []
         for pagina in [1, 2]:
             resp_jug = pedir_api("players", {"team": eq_id, "season": temporada, "page": pagina})
@@ -111,4 +102,25 @@ def main():
             "id": eq["id"],
             "nombre": eq["name"],
             "escudo": eq["logo"],
-            "actualizado": datetime.utcnow().
+            "actualizado": datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"),
+            "partidos_todas_competiciones": partidos_club,
+            "plantilla": jugadores
+        }
+        time.sleep(1)
+
+    resultado = {
+        "marca": "buen.futbol",
+        "ultima_actualizacion": datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"),
+        "temporada": temporada,
+        "clasificacion": clasificacion,
+        "partidos": partidos,
+        "clubes": clubes_info
+    }
+
+    with open("datos.json", "w", encoding="utf-8") as f:
+        json.dump(resultado, f, ensure_ascii=False, indent=2)
+
+    print(f"buen.futbol actualizado. Temporada: {temporada}. Clubes cargados: {len(clubes_info)}/20.")
+
+if __name__ == "__main__":
+    main()
