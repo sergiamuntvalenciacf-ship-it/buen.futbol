@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>buen.futbol</title>
+  <style>
+    :root {
+      /* Tema dinámico: Primera División (Coral / Rojo LaLiga suavizado) */
+      --liga-primary: #ff4b44;
+      --liga-dark: #d92d27;
+      --liga-bg: #fff8f7;
+      --liga-tint: #ffecea;
+      --liga-border: #ffd6d2;
+      --surface: #ffffff;
+      --text: #14171f;
+      --muted: #646b7a;
+      --ucl: #2563eb;
+      --uel: #ea580c;
+      --uecl: #059669;
+      --rel: #dc2626;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--liga-bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+
+    /* Cabecera superior estilo app deportiva */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--liga-border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .topbar {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-size: 1.4rem;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+    .brand .dot { color: var(--liga-primary); }
+
+    .update-tag {
+      font-size: 0.74rem;
+      color: var(--muted);
+      background: var(--liga-tint);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    /* Cabecera de Competición (Liga) */
+    .comp-banner {
+      background: linear-gradient(135deg, var(--liga-tint) 0%, #ffffff 100%);
+      border-bottom: 1px solid var(--liga-border);
+    }
+
+    .comp-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 1.25rem 1.25rem 0;
+    }
+
+    .comp-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .comp-identity {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .comp-logo-badge {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--liga-primary);
+      color: #fff;
+      font-weight: 900;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(255, 75, 68, 0.25);
+    }
+
+    .comp-identity h1 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .comp-identity p {
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    /* Pestañas estilo OneFootball */
+    .of-tabs {
+      display: flex;
+      gap: 1.5rem;
+      overflow-x: auto;
+    }
+
+    .of-tab {
+      padding: 0.7rem 0.15rem;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      transition: 0.15s;
+    }
+    .of-tab:hover { color: var(--text); }
+    .of-tab.active {
+      color: var(--liga-primary);
+      border-bottom-color: var(--liga-primary);
+    }
+
+    main {
+      max-width: 1120px;
+      margin: 1.5rem auto;
+      padding: 0 1.25rem 3.5rem;
+    }
+
+    /* Tarjetas claras con borde sutil de la liga */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--liga-border);
+      border-radius: 16px;
+      box-shadow: 0 2px 10px rgba(20, 23, 31, 0.03);
+      overflow: hidden;
+      margin-bottom: 1.25rem;
+    }
+
+    .card-head {
+      padding: 0.95rem 1.25rem;
+      background: var(--liga-tint);
+      border-bottom: 1px solid var(--liga-border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .card-head h2 {
+      font-size: 1rem;
+      font-weight: 800;
+    }
+
+    /* Carrusel / Selector de Jornadas para girar partidos */
+    .jornada-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0.75rem 1.25rem;
+      background: var(--surface);
+      border-bottom: 1px solid var(--liga-border);
+    }
+
+    .btn-nav {
+      background: var(--liga-tint);
+      color: var(--liga-dark);
+      border: 1px solid var(--liga-border);
+      padding: 0.4rem 0.85rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    .btn-nav:hover:not(:disabled) {
+      background: var(--liga-primary);
+      color: #fff;
+    }
+    .btn-nav:disabled { opacity: 0.4; cursor: default; }
+
+    select.jornada-select {
+      background: var(--liga-bg);
+      color: var(--text);
+      border: 1px solid var(--liga-border);
+      padding: 0.4rem 0.8rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    /* Tarjeta de Partido + Barra de minutos con color de la liga */
+    .match-row {
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid var(--liga-border);
+      transition: background 0.15s;
+    }
+    .match-row:last-child { border-bottom: none; }
+    .match-row:hover { background: var(--liga-bg); }
+
+    .match-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.76rem;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .match-grid {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .m-team {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 700;
+      font-size: 0.94rem;
+      cursor: pointer;
+    }
+    .m-team:hover { color: var(--liga-primary); }
+    .m-team.away { justify-content: flex-end; text-align: right; }
+    .m-team img { width: 24px; height: 24px; object-fit: contain; }
+
+    .m-score {
+      background: var(--liga-tint);
+      color: var(--text);
+      border: 1px solid var(--liga-border);
+      padding: 0.3rem 0.75rem;
+      border-radius: 10px;
+      font-weight: 900;
+      font-size: 0.95rem;
+      min-width: 72px;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+    }
+    .m-score.live {
+      background: var(--liga-primary);
+      color: #fff;
+      border-color: var(--liga-primary);
+    }
+
+    /* Barra de minutos del partido en el color de la liga */
+    .minute-bar-wrap {
+      margin-top: 0.65rem;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+    .minute-track {
+      flex: 1;
+      height: 6px;
+      background: var(--liga-tint);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .minute-fill {
+      height: 100%;
+      background: var(--liga-primary);
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+    .minute-label {
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--liga-dark);
+      min-width: 58px;
+      text-align: right;
+    }
+
+    /* Tablas Clasificación y Plantilla */
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { padding: 0.7rem 0.75rem; text-align: left; border-bottom: 1px solid var(--liga-border); }
+    th {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      font-weight: 700;
+      background: #fffdfb;
+    }
+    th.sortable { cursor: pointer; }
+    th.sortable:hover { color: var(--liga-primary); }
+    tbody tr:hover { background: var(--liga-bg); }
+    .num { text-align: center; font-variant-numeric: tabular-nums; }
+    .pts { font-weight: 900; color: var(--liga-primary); font-size: 0.95rem; }
+
+    .zone-ucl { border-left: 4px solid var(--ucl); }
+    .zone-uel { border-left: 4px solid var(--uel); }
+    .zone-uecl { border-left: 4px solid var(--uecl); }
+    .zone-rel { border-left: 4px solid var(--rel); }
+
+    /* Cuadrícula de Equipos */
+    .teams-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 1rem;
+    }
+    .team-card {
+      background: var(--surface);
+      border: 1px solid var(--liga-border);
+      border-radius: 14px;
+      padding: 1.25rem 1rem;
+      text-align: center;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    .team-card:hover {
+      border-color: var(--liga-primary);
+      background: var(--liga-tint);
+      transform: translateY(-2px);
+    }
+    .team-card img { width: 52px; height: 52px; object-fit: contain; margin-bottom: 0.6rem; }
+    .team-card h3 { font-size: 0.95rem; font-weight: 800; }
+    .team-card span { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
+
+    /* Ficha de Club */
+    .club-header-card {
+      background: linear-gradient(135deg, var(--liga-tint) 0%, #ffffff 100%);
+      border: 1px solid var(--liga-border);
+      border-radius: 16px;
+      padding: 1.25rem 1.5rem 0;
+      margin-bottom: 1.5rem;
+    }
+    .club-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+    .club-info { display: flex; align-items: center; gap: 1rem; }
+    .club-info img { width: 58px; height: 58px; object-fit: contain; }
+    .club-info h1 { font-size: 1.5rem; font-weight: 900; }
+
+    .player-row { cursor: pointer; }
+    .player-detail-box {
+      background: var(--liga-bg);
+      padding: 0.9rem 1.25rem;
+      border-bottom: 1px solid var(--liga-border);
+      font-size: 0.84rem;
+    }
+    .comp-pill-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 0.75rem;
+      margin-top: 0.5rem;
+    }
+    .comp-mini-card {
+      background: var(--surface);
+      border: 1px solid var(--liga-border);
+      border-radius: 10px;
+      padding: 0.7rem 0.85rem;
+    }
+
+    .notice { padding: 2rem 1.25rem; text-align: center; color: var(--muted); font-weight: 600; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="topbar">
+      <div class="brand" onclick="irALiga('partidos')">
+        <span>buen<span class="dot">.</span>futbol</span>
+      </div>
+      <span class="update-tag" id="tag-act">Cargando datos...</span>
+    </div>
+  </header>
+
+  <div id="sub-header"></div>
+  <main id="app"><div class="card"><div class="notice">Cargando Primera División...</div></div></main>
+
+  <script>
+    let DATOS = null;
+    let vista = 'liga'; // 'liga' | 'club'
+    let tabLiga = 'partidos'; // 'partidos' | 'clasificacion' | 'equipos' | 'estadisticas'
+    let clubId = null;
+    let tabClub = 'partidos'; // 'partidos' | 'plantilla' | 'clasificacion'
+    let jornadas = [];
+    let indiceJornada = 0;
+    let ordenJug = 'minutos';
+    let ordenDir = -1;
+    let jugadorAbierto = null;
+
+    async function cargar() {
+      try {
+        const res = await fetch('datos.json?v=' + Date.now());
+        DATOS = await res.json();
+        document.getElementById('tag-act').textContent = `Actualizado: ${DATOS.ultima_actualizacion || '--'}`;
+
+        // Extraer jornadas únicas ordenadas
+        const setJ = new Set();
+        (DATOS.partidos || []).forEach(p => {
+          if (p.league && p.league.round) setJ.add(p.league.round);
+        });
+        jornadas = Array.from(setJ);
+
+        // Posicionar en la jornada actual o última jugada
+        const idxActiva = jornadas.findIndex(j =>
+          (DATOS.partidos || []).some(p => p.league?.round === j && ['NS', '1H', 'HT', '2H', 'LIVE'].includes(p.fixture?.status?.short))
+        );
+        indiceJornada = idxActiva >= 0 ? idxActiva : Math.max(0, jornadas.length - 1);
+
+        irALiga('partidos');
+      } catch (e) {
+        document.getElementById('app').innerHTML = `<div class="card"><div class="notice">Aún no se encuentra datos.json. Comprueba que Actions terminó en verde.</div></div>`;
+      }
+    }
+
+    function irALiga(tab = 'partidos') {
+      vista = 'liga';
+      tabLiga = tab;
+      jugadorAbierto = null;
+      renderBannerLiga();
+      renderContenidoLiga();
+    }
+
+    function irAClub(id, tab = 'partidos') {
+      vista = 'club';
+      clubId = String(id);
+      tabClub = tab;
+      jugadorAbierto = null;
+      document.getElementById('sub-header').innerHTML = '';
+      renderVistaClub();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderBannerLiga() {
+      const temp = DATOS.temporada ? `${DATOS.temporada}/${String(DATOS.temporada + 1).slice(-2)}` : '';
+      document.getElementById('sub-header').innerHTML = `
+        <div class="comp-banner">
+          <div class="comp-inner">
+            <div class="comp-title-row">
+              <div class="comp-identity">
+                <div class="comp-logo-badge">LL</div>
+                <div>
+                  <h1>Primera División</h1>
+                  <p>España · Temporada ${temp} · Competición favorita</p>
+                </div>
+              </div>
+            </div>
+            <div class="of-tabs">
+              <div class="of-tab ${tabLiga === 'partidos' ? 'active' : ''}" onclick="irALiga('partidos')">Partidos</div>
+              <div class="of-tab ${tabLiga === 'clasificacion' ? 'active' : ''}" onclick="irALiga('clasificacion')">Clasificación</div>
+              <div class="of-tab ${tabLiga === 'equipos' ? 'active' : ''}" onclick="irALiga('equipos')">Equipos</div>
+              <div class="of-tab ${tabLiga === 'estadisticas' ? 'active' : ''}" onclick="irALiga('estadisticas')">Estadísticas</div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function calcularBarraMinutos(fixture) {
+      const st = fixture.status?.short || 'NS';
+      const elapsed = fixture.status?.elapsed || 0;
+      if (['FT', 'AET', 'PEN'].includes(st)) {
+        return { pct: 100, label: '90\' · Final' };
+      }
+      if (['1H', 'HT', '2H', 'ET', 'LIVE'].includes(st)) {
+        const pct = Math.min(100, Math.round((elapsed / 90) * 100));
+        return { pct, label: `${elapsed}' · En juego`, live: true };
+      }
+      return { pct: 0, label: '0\' · Próximo', live: false };
+    }
+
+    function renderTarjetaPartido(p) {
+      const fx = p.fixture || {};
+      const home = p.teams?.home || {};
+      const away = p.teams?.away || {};
+      const goals = p.goals || {};
+      const fecha = fx.date ? new Date(fx.date).toLocaleString('es-ES', { weekday: 'short', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' }) : '';
+      const barra = calcularBarraMinutos(fx);
+      const marcador = (goals.home !== null && goals.home !== undefined)
+        ? `${goals.home} - ${goals.away}`
+        : (fx.date ? new Date(fx.date).toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' }) : 'vs');
+
+      return `
+        <div class="match-row">
+          <div class="match-top">
+            <span>${p.league?.name || 'Primera División'} · ${p.league?.round || ''}</span>
+            <span>${fecha}</span>
+          </div>
+          <div class="match-grid">
+            <div class="m-team" onclick="irAClub(${home.id})">
+              <img src="${home.logo || ''}" alt="">
+              <span>${home.name || ''}</span>
+            </div>
+            <div class="m-score ${barra.live ? 'live' : ''}">${marcador}</div>
+            <div class="m-team away" onclick="irAClub(${away.id})">
+              <span>${away.name || ''}</span>
+              <img src="${away.logo || ''}" alt="">
+            </div>
+          </div>
+          <div class="minute-bar-wrap" title="Progreso de minutos del partido">
+            <div class="minute-track">
+              <div class="minute-fill" style="width: ${barra.pct}%"></div>
+            </div>
+            <div class="minute-label">${barra.label}</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderContenidoLiga() {
+      const app = document.getElementById('app');
+
+      if (tabLiga === 'partidos') {
+        const jornadaActual = jornadas[indiceJornada] || '';
+        const lista = (DATOS.partidos || []).filter(p => !jornadaActual || p.league?.round === jornadaActual);
+        const opciones = jornadas.map((j, idx) => `<option value="${idx}" ${idx === indiceJornada ? 'selected' : ''}>${j.replace('Regular Season - ', 'Jornada ')}</option>`).join('');
+
+        app.innerHTML = `
+          <div class="card">
+            <div class="jornada-bar">
+              <button class="btn-nav" ${indiceJornada <= 0 ? 'disabled' : ''} onclick="cambiarJornada(-1)">← Anterior</button>
+              <select class="jornada-select" onchange="seleccionarJornada(this.value)">${opciones}</select>
+              <button class="btn-nav" ${indiceJornada >= jornadas.length - 1 ? 'disabled' : ''} onclick="cambiarJornada(1)">Siguiente →</button>
+            </div>
+            ${lista.length ? lista.map(renderTarjetaPartido).join('') : '<div class="notice">No hay partidos en esta jornada.</div>'}
+          </div>
+        `;
+        return;
+      }
+
+      if (tabLiga === 'clasificacion') {
+        app.innerHTML = renderTablaClasificacion();
+        return;
+      }
+
+      if (tabLiga === 'equipos') {
+        const clasif = DATOS.clasificacion || [];
+        app.innerHTML = `
+          <div class="teams-grid">
+            ${clasif.map(f => `
+              <div class="team-card" onclick="irAClub(${f.team.id})">
+                <img src="${f.team.logo}" alt="">
+                <h3>${f.team.name}</h3>
+                <span>Posición ${f.rank}º · ${f.points} pts</span>
+              </div>
+            `).join('')}
+          </div>
+        `;
+        return;
+      }
+
+      if (tabLiga === 'estadisticas') {
+        renderEstadisticasLiga();
+      }
+    }
+
+    function cambiarJornada(delta) {
+      indiceJornada = Math.max(0, Math.min(jornadas.length - 1, indiceJornada + delta));
+      renderContenidoLiga();
+    }
+
+    function seleccionarJornada(idx) {
+      indiceJornada = Number(idx);
+      renderContenidoLiga();
+    }
+
+    function renderTablaClasificacion(resaltarId = null) {
+      const clasif = DATOS.clasificacion || [];
+      if (!clasif.length) return `<div class="card"><div class="notice">Clasificación no disponible todavía.</div></div>`;
+
+      const filas = clasif.map(f => {
+        let zona = '';
+        if (f.rank <= 4) zona = 'zone-ucl';
+        else if (f.rank === 5) zona = 'zone-uel';
+        else if (f.rank === 6) zona = 'zone-uecl';
+        else if (f.rank >= 18) zona = 'zone-rel';
+
+        const esActual = resaltarId && String(f.team.id) === String(resaltarId);
+        return `
+          <tr class="${zona}" style="${esActual ? 'background: var(--liga-tint); font-weight: 700;' : ''}">
+            <td class="num"><strong>${f.rank}</strong></td>
+            <td>
+              <div class="m-team" onclick="irAClub(${f.team.id})">
+                <img src="${f.team.logo}" alt="">
+                <span>${f.team.name}</span>
+              </div>
+            </td>
+            <td class="num">${f.all.played}</td>
+            <td class="num">${f.all.win}</td>
+            <td class="num">${f.all.draw}</td>
+            <td class="num">${f.all.lose}</td>
+            <td class="num">${f.all.goals.for}:${f.all.goals.against}</td>
+            <td class="num">${f.goalsDiff > 0 ? '+' + f.goalsDiff : f.goalsDiff}</td>
+            <td class="num pts">${f.points}</td>
+          </tr>
+        `;
+      }).join('');
+
+      return `
+        <div class="card">
+          <div class="card-head"><h2>Clasificación Primera División</h2></div>
+          <div style="overflow-x:auto;">
+            <table>
+              <thead>
+                <tr>
+                  <th class="num">#</th>
+                  <th>Equipo</th>
+                  <th class="num">PJ</th>
+                  <th class="num">G</th>
+                  <th class="num">E</th>
+                  <th class="num">P</th>
+                  <th class="num">Goles</th>
+                  <th class="num">DG</th>
+                  <th class="num">Pts</th>
+                </tr>
+              </thead>
+              <tbody>${filas}</tbody>
+            </table>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderEstadisticasLiga() {
+      const app = document.getElementById('app');
+      const clubes = Object.values(DATOS.clubes || {});
+      const todosJugadores = [];
+
+      clubes.forEach(c => {
+        (c.plantilla || []).forEach(j => {
+          const stLiga = (j.estadisticas_competiciones || []).find(s => (s.competicion || '').toLowerCase().includes('liga')) || (j.estadisticas_competiciones || [])[0] || {};
+          todosJugadores.push({
+            nombre: j.nombre,
+            foto: j.foto,
+            club: c.nombre,
+            clubId: c.id,
+            escudo: c.escudo,
+            minutos: stLiga.minutos || 0,
+            goles: stLiga.goles || 0,
+            asistencias: stLiga.asistencias || 0
+          });
+        });
+      });
+
+      if (!todosJugadores.length) {
+        app.innerHTML = `<div class="card"><div class="notice">Las estadísticas individuales se irán completando automáticamente con cada actualización diaria.</div></div>`;
+        return;
+      }
+
+      const topGoles = [...todosJugadores].sort((a, b) => b.goles - a.goles).slice(0, 10);
+      const topAsist = [...todosJugadores].sort((a, b) => b.asistencias - a.asistencias).slice(0, 10);
+      const topMin = [...todosJugadores].sort((a, b) => b.minutos - a.minutos).slice(0, 10);
+      const maxMin = topMin[0]?.minutos || 1;
+
+      const bloqueRanking = (titulo, lista, campo, sufijo, conBarra = false) => `
+        <div class="card">
+          <div class="card-head"><h2>${titulo}</h2></div>
+          <table>
+            <tbody>
+              ${lista.map((j, i) => `
+                <tr>
+                  <td class="num" style="width:36px;"><strong>${i + 1}</strong></td>
+                  <td>
+                    <div class="m-team" onclick="irAClub(${j.clubId})">
+                      <img src="${j.foto || j.escudo}" style="border-radius:50%;" alt="">
+                      <div>
+                        <div>${j.nombre}</div>
+                        <div style="font-size:0.75rem; color:var(--muted);">${j.club}</div>
+                      </div>
+                    </div>
+                    ${conBarra ? `<div class="minute-track" style="margin-top:6px;"><div class="minute-fill" style="width:${Math.round((j.minutos / maxMin) * 100)}%"></div></div>` : ''}
+                  </td>
+                  <td class="num pts">${j[campo]}${sufijo}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      `;
+
+      app.innerHTML = `
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem;">
+          ${bloqueRanking('Máximos Goleadores', topGoles, 'goles', ' goles')}
+          ${bloqueRanking('Máximos Asistentes', topAsist, 'asistencias', ' asist.')}
+          ${bloqueRanking('Más Minutos Jugados', topMin, 'minutos', '\'', true)}
+        </div>
+      `;
+    }
+
+    function renderVistaClub() {
+      const app = document.getElementById('app');
+      const filaClasif = (DATOS.clasificacion || []).find(f => String(f.team.id) === clubId);
+      const clubExtra = (DATOS.clubes || {})[clubId];
+      const nombre = clubExtra?.nombre || filaClasif?.team?.name || 'Club';
+      const escudo = clubExtra?.escudo || filaClasif?.team?.logo || '';
+
+      const cabeceraClub = `
+        <div class="club-header-card">
+          <div class="club-top">
+            <div class="club-info">
+              <img src="${escudo}" alt="">
+              <div>
+                <h1>${nombre}</h1>
+                <p style="font-size:0.84rem; color:var(--muted); font-weight:600;">
+                  ${filaClasif ? `Posición ${filaClasif.rank}º en Primera División · ${filaClasif.points} puntos` : 'Primera División'}
+                </p>
+              </div>
+            </div>
+            <button class="btn-nav" onclick="irALiga('partidos')">← Volver a la Liga</button>
+          </div>
+          <div class="of-tabs">
+            <div class="of-tab ${tabClub === 'partidos' ? 'active' : ''}" onclick="irAClub('${clubId}', 'partidos')">Partidos</div>
+            <div class="of-tab ${tabClub === 'plantilla' ? 'active' : ''}" onclick="irAClub('${clubId}', 'plantilla')">Plantilla</div>
+            <div class="of-tab ${tabClub === 'clasificacion' ? 'active' : ''}" onclick="irAClub('${clubId}', 'clasificacion')">Clasificación</div>
+          </div>
+        </div>
+      `;
+
+      if (tabClub === 'clasificacion') {
+        app.innerHTML = cabeceraClub + renderTablaClasificacion(clubId);
+        return;
+      }
+
+      if (tabClub === 'partidos') {
+        const listaPartidos = (clubExtra?.partidos_todas_competiciones?.length)
+          ? clubExtra.partidos_todas_competiciones
+          : (DATOS.partidos || []).filter(p => String(p.teams?.home?.id) === clubId || String(p.teams?.away?.id) === clubId);
+
+        app.innerHTML = cabeceraClub + `
+          <div class="card">
+            <div class="card-head"><h2>Calendario y Resultados (${listaPartidos.length} partidos)</h2></div>
+            ${listaPartidos.length ? listaPartidos.map(renderTarjetaPartido).join('') : '<div class="notice">Sin partidos registrados.</div>'}
+          </div>
+        `;
+        return;
+      }
+
+      if (tabClub === 'plantilla') {
+        const plantilla = clubExtra?.plantilla || [];
+        if (!plantilla.length) {
+          app.innerHTML = cabeceraClub + `
+            <div class="card">
+              <div class="notice">La plantilla detallada de ${nombre} se cargará en el próximo ciclo automático de actualización (se descargan 5 clubes cada día para respetar el plan gratuito).</div>
+            </div>
+          `;
+          return;
+        }
+
+        const procesados = plantilla.map(j => {
+          const stats = j.estadisticas_competiciones || [];
+          const totMin = stats.reduce((s, x) => s + (x.minutos || 0), 0);
+          const totTit = stats.reduce((s, x) => s + (x.titularidades || 0), 0);
+          const totAp = stats.reduce((s, x) => s + (x.apariciones || 0), 0);
+          const totSup = Math.max(0, totAp - totTit);
+          const totGol = stats.reduce((s, x) => s + (x.goles || 0), 0);
+          const totAsis = stats.reduce((s, x) => s + (x.asistencias || 0), 0);
+          const pos = stats[0]?.posicion || '-';
+          return { ...j, totMin, totTit, totSup, totGol, totAsis, pos };
+        });
+
+        procesados.sort((a, b) => (b[ordenJug] - a[ordenJug]) * (ordenDir === -1 ? 1 : -1));
+        const maxMinClub = Math.max(...procesados.map(x => x.totMin), 1);
+
+        const filasJug = procesados.map(j => {
+          const abierto = jugadorAbierto === j.id;
+          return `
+            <tr class="player-row" onclick="toggleJugador(${j.id})">
+              <td>
+                <div class="m-team">
+                  <img src="${j.foto || ''}" style="border-radius:50%; width:30px; height:30px;" alt="">
+                  <div>
+                    <div>${j.nombre}</div>
+                    <div style="font-size:0.74rem; color:var(--muted);">${j.pos} · ${j.nacionalidad || ''}</div>
+                  </div>
+                </div>
+              </td>
+              <td style="min-width:140px;">
+                <div style="display:flex; justify-content:space-between; font-size:0.78rem; font-weight:800; margin-bottom:4px;">
+                  <span>${j.totMin}'</span>
+                  <span style="color:var(--muted);">${Math.round((j.totMin / maxMinClub) * 100)}%</span>
+                </div>
+                <div class="minute-track">
+                  <div class="minute-fill" style="width:${Math.round((j.totMin / maxMinClub) * 100)}%"></div>
+                </div>
+              </td>
+              <td class="num">${j.totTit}</td>
+              <td class="num">${j.totSup}</td>
+              <td class="num pts">${j.totGol}</td>
+              <td class="num">${j.totAsis}</td>
+            </tr>
+            ${abierto ? `
+              <tr>
+                <td colspan="6" style="padding:0;">
+                  <div class="player-detail-box">
+                    <strong>Desglose por competición (${j.nombre}${j.edad ? ', ' + j.edad + ' años' : ''}):</strong>
+                    <div class="comp-pill-grid">
+                      ${(j.estadisticas_competiciones || []).map(st => `
+                        <div class="comp-mini-card">
+                          <div style="font-weight:800; color:var(--liga-dark);">${st.competicion || 'Competición'}</div>
+                          <div style="margin-top:4px; color:var(--muted);">
+                            Minutos: <strong>${st.minutos}'</strong> · Titular: <strong>${st.titularidades}</strong> · Suplente: <strong>${Math.max(0, (st.apariciones || 0) - (st.titularidades || 0))}</strong>
+                          </div>
+                          <div style="margin-top:2px;">
+                            Goles: <strong>${st.goles}</strong> · Asistencias: <strong>${st.asistencias}</strong> · Nota: <strong>${st.valoracion ? Number(st.valoracion).toFixed(2) : '-'}</strong>
+                          </div>
+                        </div>
+                      `).join('')}
+                    </div>
+                  </div>
+                </td>
+              </tr>
+            ` : ''}
+          `;
+        }).join('');
+
+        app.innerHTML = cabeceraClub + `
+          <div class="card">
+            <div class="card-head">
+              <h2>Plantilla (${procesados.length} jugadores · pulsa en uno para ver detalle)</h2>
+            </div>
+            <div style="overflow-x:auto;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Jugador</th>
+                    <th class="sortable" onclick="ordenarPlantilla('totMin')">Minutos ↕</th>
+                    <th class="num sortable" onclick="ordenarPlantilla('totTit')">Titular ↕</th>
+                    <th class="num sortable" onclick="ordenarPlantilla('totSup')">Suplente ↕</th>
+                    <th class="num sortable" onclick="ordenarPlantilla('totGol')">Goles ↕</th>
+                    <th class="num sortable" onclick="ordenarPlantilla('totAsis')">Asist. ↕</th>
+                  </tr>
+                </thead>
+                <tbody>${filasJug}</tbody>
+              </table>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    function ordenarPlantilla(col) {
+      if (ordenJug === col) ordenDir *= -1;
+      else { ordenJug = col; ordenDir = -1; }
+      renderVistaClub();
+    }
+
+    function toggleJugador(id) {
+      jugadorAbierto = jugadorAbierto === id ? null : id;
+      renderVistaClub();
+    }
+
+    cargar();
+  </script>
+</body>
+</html>
