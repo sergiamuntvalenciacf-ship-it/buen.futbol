@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-06 17:31 UTC",
+  "ultima_actualizacion": "2026-12-06 18:17 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -5932,8 +5932,8 @@
         "date": "2026-12-06T17:30:00Z",
         "arbitro": "Manuel Orellana Cid",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "LIVE",
+          "elapsed": 55
         }
       },
       "league": {
@@ -5955,8 +5955,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "halftime": {
         "home": null,
@@ -5967,7 +5967,7 @@
       "fixture": {
         "id": 564771,
         "date": "2026-12-06T20:00:00Z",
-        "arbitro": "",
+        "arbitro": "Adrián Cordero Vega",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-06 17:31 UTC",
+      "actualizado": "2026-12-06 18:17 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16974,7 +16974,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-06 17:31 UTC",
+      "actualizado": "2026-12-06 18:17 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19009,7 +19009,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-06 17:31 UTC",
+      "actualizado": "2026-12-06 18:17 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19570,7 +19570,7 @@
           "fixture": {
             "id": 564771,
             "date": "2026-12-06T20:00:00Z",
-            "arbitro": "",
+            "arbitro": "Adrián Cordero Vega",
             "status": {
               "short": "NS",
               "elapsed": 0
