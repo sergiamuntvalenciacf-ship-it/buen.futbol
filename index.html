@@ -6,11 +6,10 @@
   <title>buen.futbol</title>
   <style>
     :root {
-      /* Tema contextual: Primera División (Fondo claro limpio + acento coral oficial LaLiga) */
       --liga-primary: #ff4b44;
       --liga-dark: #d92d27;
       --liga-soft: rgba(255, 75, 68, 0.08);
-      --liga-tint: rgba(255, 75, 68, 0.13);
+      --liga-tint: rgba(255, 75, 68, 0.14);
       --bg: #f6f7f9;
       --surface: #ffffff;
       --border: #e5e8ef;
@@ -66,7 +65,7 @@
       color: var(--muted);
       background: var(--bg);
       border: 1px solid var(--border);
-      padding: 0.3rem 0.7rem;
+      padding: 0.3rem 0.75rem;
       border-radius: 999px;
       font-weight: 600;
       cursor: pointer;
@@ -74,14 +73,18 @@
     }
     .live-pill:hover { border-color: var(--liga-primary); color: var(--text); }
     .pulse-dot {
-      width: 7px;
-      height: 7px;
+      width: 8px;
+      height: 8px;
       border-radius: 50%;
       background: #10b981;
       display: inline-block;
+      animation: pulse 1.8s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
     }
 
-    /* Cabecera de Competición con tono claro de la Liga */
     .comp-banner {
       background: linear-gradient(180deg, var(--liga-soft) 0%, var(--surface) 100%);
       border-bottom: 1px solid var(--border);
@@ -106,7 +109,7 @@
       border-radius: 14px;
       background: var(--surface);
       border: 1px solid var(--border);
-      padding: 6px;
+      padding: 8px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -129,7 +132,6 @@
       font-weight: 500;
     }
 
-    /* Pestañas estilo OneFootball */
     .of-tabs {
       display: flex;
       gap: 1.6rem;
@@ -179,7 +181,6 @@
     }
     .card-head h2 { font-size: 0.98rem; font-weight: 800; }
 
-    /* Selector de Jornadas */
     .jornada-bar {
       display: flex;
       align-items: center;
@@ -217,11 +218,11 @@
       font-size: 0.88rem;
     }
 
-    /* Partidos + Barra de minutos con el color de la Liga */
     .match-row {
       padding: 1rem 1.25rem;
       border-bottom: 1px solid var(--border);
       transition: background 0.15s;
+      cursor: pointer;
     }
     .match-row:last-child { border-bottom: none; }
     .match-row:hover { background: #fafbfc; }
@@ -272,6 +273,15 @@
       border-color: var(--liga-primary);
     }
 
+    .match-detail-panel {
+      margin-top: 0.85rem;
+      padding: 0.85rem 1rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: 0.82rem;
+    }
+
     .minute-bar-wrap {
       margin-top: 0.65rem;
       display: flex;
@@ -295,31 +305,32 @@
       font-size: 0.73rem;
       font-weight: 800;
       color: var(--liga-dark);
-      min-width: 68px;
+      min-width: 82px;
       text-align: right;
     }
 
-    /* Tablas */
-    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
-    th, td { padding: 0.72rem 0.75rem; text-align: left; border-bottom: 1px solid var(--border); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    th, td { padding: 0.7rem 0.65rem; text-align: left; border-bottom: 1px solid var(--border); }
     th {
-      font-size: 0.73rem;
+      font-size: 0.72rem;
       text-transform: uppercase;
       letter-spacing: 0.04em;
       color: var(--muted);
       font-weight: 700;
       background: #fafbfc;
+      user-select: none;
     }
+    th.sortable { cursor: pointer; }
+    th.sortable:hover { color: var(--liga-primary); }
     tbody tr:hover { background: #fafbfc; }
     .num { text-align: center; font-variant-numeric: tabular-nums; }
-    .pts { font-weight: 900; color: var(--liga-primary); font-size: 0.95rem; }
+    .pts { font-weight: 900; color: var(--liga-primary); font-size: 0.94rem; }
 
     .zone-ucl { border-left: 4px solid var(--ucl); }
     .zone-uel { border-left: 4px solid var(--uel); }
     .zone-uecl { border-left: 4px solid var(--uecl); }
     .zone-rel { border-left: 4px solid var(--rel); }
 
-    /* Cuadrícula de Equipos */
     .teams-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
@@ -343,7 +354,6 @@
     .team-card h3 { font-size: 0.95rem; font-weight: 800; }
     .team-card span { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
 
-    /* Ficha de Club */
     .club-header-card {
       background: linear-gradient(180deg, var(--liga-soft) 0%, var(--surface) 100%);
       border: 1px solid var(--border);
@@ -363,6 +373,63 @@
     .club-info img { width: 58px; height: 58px; object-fit: contain; }
     .club-info h1 { font-size: 1.45rem; font-weight: 900; }
 
+    .avatar-circle {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: var(--liga-soft);
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .avatar-initials {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--liga-tint);
+      color: var(--liga-dark);
+      font-weight: 800;
+      font-size: 0.75rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .player-row { cursor: pointer; }
+    .player-detail-box {
+      background: var(--bg);
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.84rem;
+    }
+    .stats-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 0.6rem;
+      margin: 0.75rem 0 0.9rem;
+    }
+    .kpi-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.55rem 0.75rem;
+    }
+    .kpi-box span { display: block; font-size: 0.7rem; color: var(--muted); font-weight: 700; text-transform: uppercase; }
+    .kpi-box strong { font-size: 1.05rem; font-weight: 900; color: var(--text); }
+
+    .comp-pill-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 0.75rem;
+    }
+    .comp-mini-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.7rem 0.85rem;
+    }
+
     .notice { padding: 2rem 1.25rem; text-align: center; color: var(--muted); font-weight: 600; }
   </style>
 </head>
@@ -373,9 +440,9 @@
       <div class="brand" onclick="irALiga('partidos')">
         <span>buen<span class="dot">.</span>futbol</span>
       </div>
-      <button class="live-pill" onclick="cargar(true)" title="Pulsa para refrescar datos ahora">
+      <button class="live-pill" onclick="cargar(true)" title="Pulsa para actualizar datos ahora">
         <span class="pulse-dot"></span>
-        <span id="tag-act">Actualizando...</span>
+        <span id="tag-act">Cargando...</span>
       </button>
     </div>
   </header>
@@ -389,14 +456,30 @@
     let clubId = null;
     let tabClub = 'partidos';
     let jornadas = [];
-    let indiceJornada = 0;
+    let indiceJornada = -1;
+    let ordenCol = 'totMin';
+    let ordenDir = -1;
+    let jugadorAbierto = null;
+    let partidoAbierto = null;
+
+    function iniciales(nombre) {
+      return (nombre || 'J').split(' ').map(x => x[0]).slice(0, 2).join('').toUpperCase();
+    }
+
+    function renderAvatar(foto, nombre, size = 34) {
+      if (foto) {
+        return `<img src="${foto}" class="avatar-circle" style="width:${size}px;height:${size}px;" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';" alt=""><span class="avatar-initials" style="display:none;width:${size}px;height:${size}px;">${iniciales(nombre)}</span>`;
+      }
+      return `<span class="avatar-initials" style="width:${size}px;height:${size}px;">${iniciales(nombre)}</span>`;
+    }
 
     async function cargar(manual = false) {
       if (manual) document.getElementById('tag-act').textContent = 'Refrescando...';
       try {
-        const res = await fetch('datos.json?v=' + Date.now());
+        const res = await fetch('datos.json?v=' + Date.now(), { cache: 'no-store' });
         DATOS = await res.json();
-        document.getElementById('tag-act').textContent = `Act: ${DATOS.ultima_actualizacion || '--'} ↻`;
+        const horaLocal = new Date().toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' });
+        document.getElementById('tag-act').textContent = `Actualizado (${horaLocal}) · Datos: ${DATOS.ultima_actualizacion || '--'} ↻`;
 
         const setJ = new Set();
         (DATOS.partidos || []).forEach(p => {
@@ -404,12 +487,28 @@
         });
         jornadas = Array.from(setJ);
 
-        // Posicionar automáticamente en la jornada en curso o la última disputada
-        const idxProxima = jornadas.findIndex(j =>
-          (DATOS.partidos || []).some(p => p.league?.round === j && ['NS', 'LIVE', 'HT'].includes(p.fixture?.status?.short))
-        );
-        if (!manual) {
-          indiceJornada = idxProxima >= 0 ? Math.max(0, idxProxima - 1) : Math.max(0, jornadas.length - 1);
+        // Seleccionar exactamente la jornada actual oficial (currentMatchday) o por fecha de hoy
+        if (indiceJornada === -1) {
+          if (DATOS.jornada_actual) {
+            const buscada = `Regular Season - ${DATOS.jornada_actual}`;
+            const idxOficial = jornadas.indexOf(buscada);
+            if (idxOficial >= 0) indiceJornada = idxOficial;
+          }
+          if (indiceJornada === -1) {
+            const hoyMs = Date.now();
+            let mejorIdx = 0;
+            let menorDif = Infinity;
+            (DATOS.partidos || []).forEach(p => {
+              const fMs = p.fixture?.date ? new Date(p.fixture.date).getTime() : 0;
+              const dif = Math.abs(fMs - hoyMs);
+              if (fMs && dif < menorDif) {
+                menorDif = dif;
+                const jIdx = jornadas.indexOf(p.league?.round);
+                if (jIdx >= 0) mejorIdx = jIdx;
+              }
+            });
+            indiceJornada = mejorIdx;
+          }
         }
 
         if (clubId) renderVistaClub();
@@ -422,13 +521,16 @@
     function irALiga(tab = 'partidos') {
       clubId = null;
       tabLiga = tab;
+      jugadorAbierto = null;
       renderBannerLiga();
       renderContenidoLiga();
     }
 
-    function irAClub(id, tab = 'partidos') {
+    function irAClub(id, tab = 'partidos', ev = null) {
+      if (ev) ev.stopPropagation();
       clubId = String(id);
       tabClub = tab;
+      jugadorAbierto = null;
       document.getElementById('sub-header').innerHTML = '';
       renderVistaClub();
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -436,7 +538,7 @@
 
     function renderBannerLiga() {
       const temp = DATOS.temporada ? `${DATOS.temporada}/${String(DATOS.temporada + 1).slice(-2)}` : '';
-      const logoLiga = DATOS.liga?.logo || 'https://crests.football-data.org/PD.png';
+      const logoLiga = 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/LaLiga_logo_2023.svg/512px-LaLiga_logo_2023.svg.png';
       const nombreLiga = DATOS.liga?.nombre || 'Primera División';
 
       document.getElementById('sub-header').innerHTML = `
@@ -464,15 +566,27 @@
 
     function calcularBarraMinutos(fixture) {
       const st = fixture.status?.short || 'NS';
-      const elapsed = fixture.status?.elapsed || 0;
-      if (['FT', 'AET', 'PEN'].includes(st)) {
+      const startMs = fixture.date ? new Date(fixture.date).getTime() : 0;
+      const diffMin = startMs ? Math.floor((Date.now() - startMs) / 60000) : 0;
+
+      if (['FT', 'AET', 'PEN'].includes(st) || (startMs && diffMin > 125)) {
         return { pct: 100, label: '90\' · Final', live: false };
       }
-      if (['1H', 'HT', '2H', 'ET', 'LIVE'].includes(st)) {
-        const pct = Math.min(100, Math.round((elapsed / 90) * 100));
-        return { pct, label: `${elapsed}' · En juego`, live: true };
+      if (['1H', 'HT', '2H', 'ET', 'LIVE'].includes(st) || (startMs && diffMin >= 0 && diffMin <= 115)) {
+        let minReal = fixture.status?.elapsed || diffMin;
+        if (diffMin > 45 && diffMin <= 60) minReal = 45;
+        else if (diffMin > 60) minReal = Math.min(90, diffMin - 15);
+        minReal = Math.max(1, Math.min(90, minReal));
+        const pct = Math.min(100, Math.round((minReal / 90) * 100));
+        return { pct, label: `${minReal}' · En juego`, live: true };
       }
       return { pct: 0, label: '0\' · Próximo', live: false };
+    }
+
+    function togglePartido(id) {
+      partidoAbierto = partidoAbierto === id ? null : id;
+      if (clubId) renderVistaClub();
+      else renderContenidoLiga();
     }
 
     function renderTarjetaPartido(p) {
@@ -480,25 +594,30 @@
       const home = p.teams?.home || {};
       const away = p.teams?.away || {};
       const goals = p.goals || {};
+      const ht = p.halftime || {};
       const fecha = fx.date ? new Date(fx.date).toLocaleString('es-ES', { weekday: 'short', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' }) : '';
       const barra = calcularBarraMinutos(fx);
       const marcador = (goals.home !== null && goals.home !== undefined)
         ? `${goals.home} - ${goals.away}`
         : (fx.date ? new Date(fx.date).toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' }) : 'vs');
+      const abierto = partidoAbierto === fx.id;
+
+      const clubLocal = (DATOS.clubes || {})[String(home.id)];
+      const clubVisit = (DATOS.clubes || {})[String(away.id)];
 
       return `
-        <div class="match-row">
+        <div class="match-row" onclick="togglePartido(${fx.id})">
           <div class="match-top">
             <span>${p.league?.name || 'Primera División'} · ${(p.league?.round || '').replace('Regular Season - ', 'Jornada ')}</span>
-            <span>${fecha}</span>
+            <span>${fecha} · ▾ Detalles</span>
           </div>
           <div class="match-grid">
-            <div class="m-team" onclick="irAClub(${home.id})">
+            <div class="m-team" onclick="irAClub(${home.id}, 'partidos', event)">
               <img src="${home.logo || ''}" alt="">
               <span>${home.name || ''}</span>
             </div>
             <div class="m-score ${barra.live ? 'live' : ''}">${marcador}</div>
-            <div class="m-team away" onclick="irAClub(${away.id})">
+            <div class="m-team away" onclick="irAClub(${away.id}, 'partidos', event)">
               <span>${away.name || ''}</span>
               <img src="${away.logo || ''}" alt="">
             </div>
@@ -509,6 +628,27 @@
             </div>
             <div class="minute-label">${barra.label}</div>
           </div>
+          ${abierto ? `
+            <div class="match-detail-panel" onclick="event.stopPropagation()">
+              <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+                <span><strong>Descanso:</strong> ${(ht.home !== null && ht.home !== undefined) ? `${ht.home} - ${ht.away}` : 'Pendiente'}</span>
+                <span><strong>Estadio:</strong> ${clubLocal?.estadio || 'Por confirmar'}</span>
+                <span><strong>Árbitro:</strong> ${fx.arbitro || 'Designado por RFEF'}</span>
+              </div>
+              <div style="display:grid; grid-template-columns: 1fr 1fr; gap:0.75rem; border-top:1px solid var(--border); padding-top:0.55rem; margin-top:0.4rem;">
+                <div>
+                  <strong style="color:var(--liga-dark);">${home.name}</strong>
+                  <div style="color:var(--muted); font-size:0.76rem; margin-top:2px;">Entrenador: ${clubLocal?.entrenador || '-'}</div>
+                  <div style="font-size:0.76rem; margin-top:4px;">${clubLocal?.plantilla?.slice(0, 11).map(x => x.nombre).join(', ') || 'Plantilla cargándose...'}</div>
+                </div>
+                <div>
+                  <strong style="color:var(--liga-dark);">${away.name}</strong>
+                  <div style="color:var(--muted); font-size:0.76rem; margin-top:2px;">Entrenador: ${clubVisit?.entrenador || '-'}</div>
+                  <div style="font-size:0.76rem; margin-top:4px;">${clubVisit?.plantilla?.slice(0, 11).map(x => x.nombre).join(', ') || 'Plantilla cargándose...'}</div>
+                </div>
+              </div>
+            </div>
+          ` : ''}
         </div>
       `;
     }
@@ -564,7 +704,7 @@
         const maxGoles = goleadores[0]?.goles || 1;
         app.innerHTML = `
           <div class="card">
-            <div class="card-head"><h2>Máximos Goleadores y Asistentes · Primera División</h2></div>
+            <div class="card-head"><h2>Líderes Ofensivos · Primera División</h2></div>
             <div style="overflow-x:auto;">
               <table>
                 <thead>
@@ -574,31 +714,36 @@
                     <th class="num">PJ</th>
                     <th class="num">Goles</th>
                     <th class="num">Asist.</th>
-                    <th class="num">Pen.</th>
+                    <th class="num">G+A</th>
+                    <th class="num">Prom. G/P</th>
                   </tr>
                 </thead>
                 <tbody>
-                  ${goleadores.map((g, i) => `
-                    <tr>
-                      <td class="num"><strong>${i + 1}</strong></td>
-                      <td>
-                        <div class="m-team" onclick="irAClub(${g.clubId})">
-                          <img src="${g.escudo || ''}" alt="">
-                          <div>
-                            <div>${g.nombre}</div>
-                            <div style="font-size:0.75rem; color:var(--muted);">${g.club}</div>
+                  ${goleadores.map((g, i) => {
+                    const prom = g.partidos > 0 ? (g.goles / g.partidos).toFixed(2) : '0.00';
+                    return `
+                      <tr>
+                        <td class="num"><strong>${i + 1}</strong></td>
+                        <td>
+                          <div class="m-team" onclick="irAClub(${g.clubId})">
+                            <img src="${g.escudo || ''}" alt="">
+                            <div>
+                              <div>${g.nombre}</div>
+                              <div style="font-size:0.75rem; color:var(--muted);">${g.club}</div>
+                            </div>
                           </div>
-                        </div>
-                        <div class="minute-track" style="margin-top:6px;">
-                          <div class="minute-fill" style="width:${Math.round((g.goles / maxGoles) * 100)}%"></div>
-                        </div>
-                      </td>
-                      <td class="num">${g.partidos}</td>
-                      <td class="num pts">${g.goles}</td>
-                      <td class="num">${g.asistencias}</td>
-                      <td class="num">${g.penaltis}</td>
-                    </tr>
-                  `).join('')}
+                          <div class="minute-track" style="margin-top:6px;">
+                            <div class="minute-fill" style="width:${Math.round((g.goles / maxGoles) * 100)}%"></div>
+                          </div>
+                        </td>
+                        <td class="num">${g.partidos}</td>
+                        <td class="num pts">${g.goles}</td>
+                        <td class="num">${g.asistencias}</td>
+                        <td class="num"><strong>${g.goles + g.asistencias}</strong></td>
+                        <td class="num">${prom}</td>
+                      </tr>
+                    `;
+                  }).join('')}
                 </tbody>
               </table>
             </div>
@@ -700,7 +845,7 @@
           </div>
           <div class="of-tabs">
             <div class="of-tab ${tabClub === 'partidos' ? 'active' : ''}" onclick="irAClub('${clubId}', 'partidos')">Partidos</div>
-            <div class="of-tab ${tabClub === 'plantilla' ? 'active' : ''}" onclick="irAClub('${clubId}', 'plantilla')">Plantilla</div>
+            <div class="of-tab ${tabClub === 'plantilla' ? 'active' : ''}" onclick="irAClub('${clubId}', 'plantilla')">Plantilla y Stats</div>
             <div class="of-tab ${tabClub === 'clasificacion' ? 'active' : ''}" onclick="irAClub('${clubId}', 'clasificacion')">Clasificación</div>
           </div>
         </div>
@@ -730,38 +875,116 @@
         if (!plantilla.length) {
           app.innerHTML = cabeceraClub + `
             <div class="card">
-              <div class="notice">La plantilla de ${nombre} se cargará automáticamente en el próximo ciclo de 30 minutos (se descargan 4 plantillas por ciclo).</div>
+              <div class="notice">La plantilla de ${nombre} se está descargando automáticamente en ciclos de 5 minutos (3 clubes por ciclo para no saturar la API).</div>
             </div>
           `;
           return;
         }
 
-        const filasJug = plantilla.map(j => {
-          const st = (j.estadisticas_competiciones || [])[0] || {};
+        const procesados = plantilla.map(j => {
+          const stats = j.estadisticas_competiciones || [];
+          const totMin = stats.reduce((s, x) => s + (x.minutos || 0), 0);
+          const totAp = stats.reduce((s, x) => s + (x.apariciones || 0), 0);
+          const totTit = stats.reduce((s, x) => s + (x.titularidades || 0), 0);
+          const totSup = Math.max(0, totAp - totTit);
+          const totGol = stats.reduce((s, x) => s + (x.goles || 0), 0);
+          const totAsis = stats.reduce((s, x) => s + (x.asistencias || 0), 0);
+          const totAmar = stats.reduce((s, x) => s + (x.amarillas || 0), 0);
+          const totRoja = stats.reduce((s, x) => s + (x.rojas || 0), 0);
+          const promMin = totAp > 0 ? Math.round(totMin / totAp) : 0;
+          const ga90 = totMin >= 90 ? (((totGol + totAsis) / totMin) * 90).toFixed(2) : '0.00';
+          const pos = stats[0]?.posicion || '-';
+          return { ...j, totMin, totAp, totTit, totSup, totGol, totAsis, totAmar, totRoja, promMin, ga90, pos };
+        });
+
+        procesados.sort((a, b) => (Number(b[ordenCol]) - Number(a[ordenCol])) * (ordenDir === -1 ? 1 : -1));
+        const maxMinClub = Math.max(...procesados.map(x => x.totMin), 1);
+
+        const filasJug = procesados.map(j => {
+          const abierto = jugadorAbierto === j.id;
           return `
-            <tr>
+            <tr class="player-row" onclick="toggleJugador(${j.id})">
               <td>
-                <div style="font-weight:700;">${j.nombre}</div>
-                <div style="font-size:0.75rem; color:var(--muted);">${st.posicion || '-'} · ${j.nacionalidad || ''}</div>
+                <div class="m-team">
+                  ${renderAvatar(j.foto, j.nombre, 34)}
+                  <div>
+                    <div>${j.nombre}</div>
+                    <div style="font-size:0.74rem; color:var(--muted);">${j.pos}${j.edad ? ' · ' + j.edad + ' años' : ''}</div>
+                  </div>
+                </div>
               </td>
-              <td class="num">${j.edad || '-'}</td>
-              <td class="num pts">${st.goles || 0}</td>
-              <td class="num">${st.asistencias || 0}</td>
+              <td style="min-width:135px;">
+                <div style="display:flex; justify-content:space-between; font-size:0.78rem; font-weight:800; margin-bottom:4px;">
+                  <span>${j.totMin}'</span>
+                  <span style="color:var(--muted);">${j.promMin}'/p</span>
+                </div>
+                <div class="minute-track">
+                  <div class="minute-fill" style="width:${Math.round((j.totMin / maxMinClub) * 100)}%"></div>
+                </div>
+              </td>
+              <td class="num">${j.totAp}</td>
+              <td class="num">${j.totTit}</td>
+              <td class="num">${j.totSup}</td>
+              <td class="num pts">${j.totGol}</td>
+              <td class="num">${j.totAsis}</td>
+              <td class="num"><strong>${j.ga90}</strong></td>
             </tr>
+            ${abierto ? `
+              <tr>
+                <td colspan="8" style="padding:0;">
+                  <div class="player-detail-box">
+                    <div style="display:flex; align-items:center; gap:0.85rem;">
+                      ${renderAvatar(j.foto, j.nombre, 48)}
+                      <div>
+                        <strong style="font-size:1rem;">${j.nombre}</strong>
+                        <div style="color:var(--muted); font-size:0.78rem;">${j.pos} · ${j.nacionalidad || ''} ${j.edad ? '· ' + j.edad + ' años' : ''}</div>
+                      </div>
+                    </div>
+                    <div class="stats-kpi-grid">
+                      <div class="kpi-box"><span>Minutos totales</span><strong>${j.totMin}'</strong></div>
+                      <div class="kpi-box"><span>Media min/partido</span><strong>${j.promMin}'</strong></div>
+                      <div class="kpi-box"><span>Partidos (Tit / Sup)</span><strong>${j.totAp} (${j.totTit}/${j.totSup})</strong></div>
+                      <div class="kpi-box"><span>Goles + Asist.</span><strong>${j.totGol + j.totAsis}</strong></div>
+                      <div class="kpi-box"><span>G+A cada 90'</span><strong>${j.ga90}</strong></div>
+                      <div class="kpi-box"><span>Tarjetas (A / R)</span><strong>${j.totAmar} / ${j.totRoja}</strong></div>
+                    </div>
+                    <div class="comp-pill-grid">
+                      ${(j.estadisticas_competiciones || []).map(st => `
+                        <div class="comp-mini-card">
+                          <div style="font-weight:800; color:var(--liga-dark);">${st.competicion || 'Competición'}</div>
+                          <div style="margin-top:4px; color:var(--muted); font-size:0.78rem;">
+                            Min: <strong>${st.minutos}'</strong> · PJ: <strong>${st.apariciones}</strong> (Tit: ${st.titularidades})
+                          </div>
+                          <div style="margin-top:2px; font-size:0.78rem;">
+                            Goles: <strong>${st.goles}</strong> · Asist: <strong>${st.asistencias}</strong> · Nota: <strong>${st.valoracion ? Number(st.valoracion).toFixed(2) : '-'}</strong>
+                          </div>
+                        </div>
+                      `).join('')}
+                    </div>
+                  </div>
+                </td>
+              </tr>
+            ` : ''}
           `;
         }).join('');
 
         app.innerHTML = cabeceraClub + `
           <div class="card">
-            <div class="card-head"><h2>Plantilla Oficial (${plantilla.length} jugadores)</h2></div>
+            <div class="card-head">
+              <h2>Plantilla y Rendimiento Individual (${procesados.length} jugadores · toca un jugador para abrir su ficha)</h2>
+            </div>
             <div style="overflow-x:auto;">
               <table>
                 <thead>
                   <tr>
                     <th>Jugador</th>
-                    <th class="num">Edad</th>
-                    <th class="num">Goles Liga</th>
-                    <th class="num">Asist. Liga</th>
+                    <th class="sortable" onclick="ordenarPlantilla('totMin')">Minutos ↕</th>
+                    <th class="num sortable" onclick="ordenarPlantilla('totAp')">PJ ↕</th>
+                    <th class="num sortable" onclick="ordenarPlantilla('totTit')">Tit. ↕</th>
+                    <th class="num sortable" onclick="ordenarPlantilla('totSup')">Sup. ↕</th>
+                    <th class="num sortable" onclick="ordenarPlantilla('totGol')">Goles ↕</th>
+                    <th class="num sortable" onclick="ordenarPlantilla('totAsis')">Asist. ↕</th>
+                    <th class="num sortable" onclick="ordenarPlantilla('ga90')">G+A/90' ↕</th>
                   </tr>
                 </thead>
                 <tbody>${filasJug}</tbody>
@@ -772,7 +995,19 @@
       }
     }
 
+    function ordenarPlantilla(col) {
+      if (ordenCol === col) ordenDir *= -1;
+      else { ordenCol = col; ordenDir = -1; }
+      renderVistaClub();
+    }
+
+    function toggleJugador(id) {
+      jugadorAbierto = jugadorAbierto === id ? null : id;
+      renderVistaClub();
+    }
+
     cargar();
+    setInterval(() => cargar(true), 60000);
   </script>
 </body>
 </html>
