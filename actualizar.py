@@ -14,14 +14,48 @@ FD_URL = "https://api.football-data.org/v4"
 AF_HEADERS = {"x-apisports-key": AF_KEY}
 AF_URL = "https://v3.football.api-sports.io"
 
-def normalizar(texto):
+# IDs oficiales exactos de los clubes españoles en API-Football (Liga 140)
+MAPA_IDS_AF = {
+    "real madrid": 541,
+    "barcelona": 529,
+    "atletico": 530,
+    "athletic": 531,
+    "valencia": 532,
+    "villarreal": 533,
+    "sevilla": 536,
+    "betis": 543,
+    "real sociedad": 548,
+    "celta": 538,
+    "getafe": 546,
+    "osasuna": 727,
+    "mallorca": 798,
+    "rayo": 728,
+    "girona": 547,
+    "alaves": 542,
+    "espanyol": 540,
+    "las palmas": 534,
+    "leganes": 537,
+    "valladolid": 720,
+    "elche": 797,
+    "levante": 539,
+    "oviedo": 718,
+    "granada": 715,
+    "cadiz": 724,
+    "almeria": 723
+}
+
+def limpiar(texto):
     if not texto:
         return ""
     s = unicodedata.normalize("NFD", texto.lower())
-    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
-    for palabra in ["cf", "fc", "cd", "ud", "rcd", "rc", "ca", "sad", "de", "real", "club", "balompie", "atletico"]:
-        s = s.replace(f" {palabra} ", " ").replace(f"{palabra} ", "").replace(f" {palabra}", "")
-    return "".join(c for c in s if c.isalnum())
+    return "".join(c for c in s if unicodedata.category(c) != "Mn")
+
+def buscar_id_af(nombre_club):
+    s = limpiar(nombre_club)
+    for clave, af_id in MAPA_IDS_AF.items():
+        if clave in s:
+            return af_id
+    return None
 
 def pedir_fd(endpoint):
     try:
@@ -47,26 +81,7 @@ def pedir_af(endpoint, params=None):
         print(f"Error AF {endpoint}: {e}")
         return {}
 
-def obtener_temporada_af():
-    resp = pedir_af("leagues", {"id": 140})
-    lista = resp.get("response") or []
-    if not lista:
-        return 2024
-    seasons = lista[0].get("seasons") or []
-    validas = [s["year"] for s in seasons if s.get("coverage", {}).get("players")]
-    return max(validas) if validas else 2024
-
-def mapear_equipos_af(temporada_af):
-    resp = pedir_af("teams", {"league": 140, "season": temporada_af})
-    mapa = {}
-    for item in resp.get("response") or []:
-        t = item.get("team", {})
-        clave = normalizar(t.get("name", ""))
-        if clave:
-            mapa[clave] = {"id": t.get("id"), "name": t.get("name"), "logo": t.get("logo")}
-    return mapa
-
-def descargar_stats_jugadores_af(af_team_id, temporada_af):
+def descargar_stats_jugadores_af(af_team_id, temporada_af=2024):
     jugadores_af = []
     for pagina in [1, 2]:
         resp = pedir_af("players", {"team": af_team_id, "season": temporada_af, "page": pagina})
@@ -89,18 +104,18 @@ def descargar_stats_jugadores_af(af_team_id, temporada_af):
 def emparejar_jugador(nombre_fd, lista_af):
     if not lista_af:
         return None
-    norm_fd = normalizar(nombre_fd)
-    partes_fd = [normalizar(x) for x in nombre_fd.split() if len(x) > 2]
-    apellido_fd = partes_fd[-1] if partes_fd else norm_fd
+    norm_fd = limpiar(nombre_fd)
+    palabras = [p for p in norm_fd.split() if len(p) > 2]
+    apellido = palabras[-1] if palabras else norm_fd
 
     for j in lista_af:
-        if normalizar(j["nombre"]) == norm_fd:
+        if limpiar(j["nombre"]) == norm_fd:
             return j
     for j in lista_af:
-        if apellido_fd and apellido_fd == normalizar(j["apellido"]):
+        if apellido and apellido in limpiar(j["apellido"]):
             return j
     for j in lista_af:
-        if apellido_fd and apellido_fd in normalizar(j["nombre"]):
+        if apellido and apellido in limpiar(j["nombre"]):
             return j
     return None
 
@@ -232,12 +247,11 @@ def main():
             equipos_lista,
             key=lambda eq: clubes_info.get(str(eq["id"]), {}).get("actualizado", "")
         )
-        pendientes = ordenados[:4]
+        pendientes = ordenados[:5]
     else:
-        pendientes = pendientes[:4]
+        pendientes = pendientes[:5]
 
-    temporada_af = obtener_temporada_af() if pendientes else 2024
-    mapa_af = mapear_equipos_af(temporada_af) if pendientes else {}
+    temporada_af = 2024
 
     for eq in pendientes:
         eq_id = str(eq["id"])
@@ -274,15 +288,8 @@ def main():
                 "goals": {"home": score_ft.get("home"), "away": score_ft.get("away")}
             })
 
-        clave_busqueda = normalizar(eq.get("fullName") or eq.get("name"))
-        af_match = mapa_af.get(clave_busqueda)
-        if not af_match:
-            for k, v in mapa_af.items():
-                if clave_busqueda and (clave_busqueda in k or k in clave_busqueda):
-                    af_match = v
-                    break
-
-        lista_jug_af = descargar_stats_jugadores_af(af_match["id"], temporada_af) if af_match else []
+        af_id = buscar_id_af(eq.get("fullName") or eq.get("name"))
+        lista_jug_af = descargar_stats_jugadores_af(af_id, temporada_af) if af_id else []
 
         jugadores = []
         for j in squad_raw:
@@ -375,7 +382,7 @@ def main():
     with open("datos.json", "w", encoding="utf-8") as f:
         json.dump(resultado, f, ensure_ascii=False, indent=2)
 
-    print(f"buen.futbol actualizado ({ahora}). Temporada {temporada}. Clubes con detalle: {sum(1 for c in clubes_info.values() if c.get('tiene_stats_detalladas'))}/20.")
+    print(f"buen.futbol actualizado ({ahora}). Clubes con stats: {sum(1 for c in clubes_info.values() if c.get('tiene_stats_detalladas'))}/20.")
 
 if __name__ == "__main__":
     main()
