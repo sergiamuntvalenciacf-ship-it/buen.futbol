@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-06 18:17 UTC",
+  "ultima_actualizacion": "2026-12-06 19:17 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -318,8 +318,8 @@
     },
     {
       "rank": 15,
-      "points": 14,
-      "goalsDiff": -11,
+      "points": 16,
+      "goalsDiff": -8,
       "form": "",
       "team": {
         "id": 95,
@@ -329,39 +329,17 @@
       },
       "all": {
         "played": 15,
-        "win": 3,
-        "draw": 5,
+        "win": 4,
+        "draw": 4,
         "lose": 7,
         "goals": {
-          "for": 10,
+          "for": 13,
           "against": 21
         }
       }
     },
     {
       "rank": 16,
-      "points": 14,
-      "goalsDiff": -13,
-      "form": "",
-      "team": {
-        "id": 82,
-        "name": "Getafe",
-        "fullName": "Getafe CF",
-        "logo": "https://crests.football-data.org/82.png"
-      },
-      "all": {
-        "played": 15,
-        "win": 3,
-        "draw": 5,
-        "lose": 7,
-        "goals": {
-          "for": 8,
-          "against": 21
-        }
-      }
-    },
-    {
-      "rank": 17,
       "points": 13,
       "goalsDiff": -5,
       "form": "",
@@ -379,6 +357,28 @@
         "goals": {
           "for": 13,
           "against": 18
+        }
+      }
+    },
+    {
+      "rank": 17,
+      "points": 13,
+      "goalsDiff": -16,
+      "form": "",
+      "team": {
+        "id": 82,
+        "name": "Getafe",
+        "fullName": "Getafe CF",
+        "logo": "https://crests.football-data.org/82.png"
+      },
+      "all": {
+        "played": 15,
+        "win": 3,
+        "draw": 4,
+        "lose": 8,
+        "goals": {
+          "for": 8,
+          "against": 24
         }
       }
     },
@@ -5956,11 +5956,11 @@
       },
       "goals": {
         "home": 0,
-        "away": 0
+        "away": 3
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
@@ -14639,7 +14639,7 @@
       "club": "Atleti",
       "clubId": 78,
       "escudo": "https://crests.football-data.org/78.png",
-      "partidos": 15,
+      "partidos": 16,
       "goles": 6,
       "asistencias": 4,
       "penaltis": 0
@@ -14683,7 +14683,7 @@
       "club": "Atleti",
       "clubId": 78,
       "escudo": "https://crests.football-data.org/78.png",
-      "partidos": 15,
+      "partidos": 16,
       "goles": 6,
       "asistencias": 2,
       "penaltis": 4
@@ -14760,7 +14760,7 @@
       "club": "Atleti",
       "clubId": 78,
       "escudo": "https://crests.football-data.org/78.png",
-      "partidos": 15,
+      "partidos": 16,
       "goles": 4,
       "asistencias": 2,
       "penaltis": 0
@@ -14815,7 +14815,7 @@
       "club": "Atleti",
       "clubId": 78,
       "escudo": "https://crests.football-data.org/78.png",
-      "partidos": 12,
+      "partidos": 13,
       "goles": 4,
       "asistencias": 2,
       "penaltis": 0
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-06 18:17 UTC",
+      "actualizado": "2026-12-06 19:17 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16974,7 +16974,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-06 18:17 UTC",
+      "actualizado": "2026-12-06 19:17 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19009,7 +19009,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-06 18:17 UTC",
+      "actualizado": "2026-12-06 19:17 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -20540,7 +20540,7 @@
             {
               "competicion": "Primera División",
               "posicion": "Defence",
-              "apariciones": 15,
+              "apariciones": 16,
               "titularidades": 0,
               "minutos": 0,
               "goles": 6,
@@ -20826,7 +20826,7 @@
             {
               "competicion": "Primera División",
               "posicion": "Offence",
-              "apariciones": 12,
+              "apariciones": 13,
               "titularidades": 0,
               "minutos": 0,
               "goles": 4,
@@ -20914,7 +20914,7 @@
             {
               "competicion": "Primera División",
               "posicion": "Offence",
-              "apariciones": 15,
+              "apariciones": 16,
               "titularidades": 0,
               "minutos": 0,
               "goles": 4,
