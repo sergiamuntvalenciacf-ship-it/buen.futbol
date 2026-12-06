@@ -14,7 +14,6 @@ FD_URL = "https://api.football-data.org/v4"
 AF_HEADERS = {"x-apisports-key": AF_KEY}
 AF_URL = "https://v3.football.api-sports.io"
 
-# IDs oficiales exactos de los clubes españoles en API-Football (Liga 140)
 MAPA_IDS_AF = {
     "real madrid": 541,
     "barcelona": 529,
@@ -38,10 +37,7 @@ MAPA_IDS_AF = {
     "valladolid": 720,
     "elche": 797,
     "levante": 539,
-    "oviedo": 718,
-    "granada": 715,
-    "cadiz": 724,
-    "almeria": 723
+    "oviedo": 718
 }
 
 def limpiar(texto):
@@ -89,6 +85,7 @@ def descargar_stats_jugadores_af(af_team_id, temporada_af=2024):
             p = item.get("player", {})
             stats = item.get("statistics") or []
             jugadores_af.append({
+                "id_af": p.get("id"),
                 "nombre": p.get("name", ""),
                 "apellido": p.get("lastname", ""),
                 "foto": p.get("photo", ""),
@@ -98,7 +95,7 @@ def descargar_stats_jugadores_af(af_team_id, temporada_af=2024):
         total_p = resp.get("paging", {}).get("total", 1)
         if pagina >= total_p:
             break
-        time.sleep(0.8)
+        time.sleep(0.6)
     return jugadores_af
 
 def emparejar_jugador(nombre_fd, lista_af):
@@ -128,9 +125,11 @@ def main():
         except Exception:
             datos_previos = {}
 
+    # 1. Clasificación y jornada actual oficial
     resp_clasif = pedir_fd("competitions/PD/standings")
     season_info = resp_clasif.get("season", {})
     temporada = int(season_info.get("startDate", "2026")[:4]) if season_info.get("startDate") else 2026
+    jornada_actual = season_info.get("currentMatchday")
 
     tabla_raw = []
     for st in resp_clasif.get("standings", []):
@@ -167,6 +166,8 @@ def main():
     if not clasificacion:
         clasificacion = datos_previos.get("clasificacion", [])
 
+    # 2. Todos los partidos de Primera División con detalles de descanso y árbitro
+    time.sleep(6.5)
     resp_partidos = pedir_fd("competitions/PD/matches")
     matches_raw = resp_partidos.get("matches", [])
 
@@ -185,9 +186,11 @@ def main():
         st_fd = m.get("status", "SCHEDULED")
         st_short = mapa_estado.get(st_fd, "NS")
         score_ft = m.get("score", {}).get("fullTime", {})
+        score_ht = m.get("score", {}).get("halfTime", {})
         home = m.get("homeTeam", {})
         away = m.get("awayTeam", {})
         jornada = m.get("matchday")
+        arbitros = [ref.get("name") for ref in (m.get("referees") or []) if ref.get("type") == "REFEREE"]
 
         minuto = m.get("minute")
         if minuto is None:
@@ -197,6 +200,7 @@ def main():
             "fixture": {
                 "id": m.get("id"),
                 "date": m.get("utcDate"),
+                "arbitro": arbitros[0] if arbitros else "",
                 "status": {
                     "short": st_short,
                     "elapsed": minuto
@@ -205,18 +209,22 @@ def main():
             "league": {
                 "id": 140,
                 "name": "Primera División",
+                "matchday": jornada,
                 "round": f"Regular Season - {jornada}" if jornada else "Liga"
             },
             "teams": {
                 "home": {"id": home.get("id"), "name": home.get("shortName") or home.get("name"), "logo": home.get("crest")},
                 "away": {"id": away.get("id"), "name": away.get("shortName") or away.get("name"), "logo": away.get("crest")}
             },
-            "goals": {"home": score_ft.get("home"), "away": score_ft.get("away")}
+            "goals": {"home": score_ft.get("home"), "away": score_ft.get("away")},
+            "halftime": {"home": score_ht.get("home"), "away": score_ht.get("away")}
         })
 
     if not partidos:
         partidos = datos_previos.get("partidos", [])
 
+    # 3. Goleadores y asistentes
+    time.sleep(6.5)
     resp_scorers = pedir_fd("competitions/PD/scorers?limit=30")
     goleadores_liga = []
     for sc in resp_scorers.get("scorers", []):
@@ -234,6 +242,7 @@ def main():
             "penaltis": sc.get("penalties") or 0
         })
 
+    # 4. Plantillas + fotos + estadísticas (3 clubes por ciclo para nunca exceder 10 req/min)
     clubes_info = datos_previos.get("clubes", {})
     equipos_lista = [f["team"] for f in clasificacion]
 
@@ -247,9 +256,9 @@ def main():
             equipos_lista,
             key=lambda eq: clubes_info.get(str(eq["id"]), {}).get("actualizado", "")
         )
-        pendientes = ordenados[:5]
+        pendientes = ordenados[:3]
     else:
-        pendientes = pendientes[:5]
+        pendientes = pendientes[:3]
 
     temporada_af = 2024
 
@@ -259,34 +268,11 @@ def main():
         detalle_eq = pedir_fd(f"teams/{eq_id}")
         squad_raw = detalle_eq.get("squad", [])
 
-        time.sleep(6.5)
-        fx_eq_resp = pedir_fd(f"teams/{eq_id}/matches?season={temporada}")
-        partidos_club = []
-        for m in fx_eq_resp.get("matches", []):
-            st_short = mapa_estado.get(m.get("status", "SCHEDULED"), "NS")
-            score_ft = m.get("score", {}).get("fullTime", {})
-            h = m.get("homeTeam", {})
-            a = m.get("awayTeam", {})
-            comp = m.get("competition", {})
-            minuto_c = m.get("minute")
-            if minuto_c is None:
-                minuto_c = 90 if st_short == "FT" else (45 if st_short == "HT" else (55 if st_short == "LIVE" else 0))
-            partidos_club.append({
-                "fixture": {
-                    "id": m.get("id"),
-                    "date": m.get("utcDate"),
-                    "status": {"short": st_short, "elapsed": minuto_c}
-                },
-                "league": {
-                    "name": comp.get("name") or "Competición",
-                    "round": f"Jornada {m.get('matchday')}" if m.get("matchday") else (m.get("stage") or "")
-                },
-                "teams": {
-                    "home": {"id": h.get("id"), "name": h.get("shortName") or h.get("name"), "logo": h.get("crest")},
-                    "away": {"id": a.get("id"), "name": a.get("shortName") or a.get("name"), "logo": a.get("crest")}
-                },
-                "goals": {"home": score_ft.get("home"), "away": score_ft.get("away")}
-            })
+        # Filtrar todos los partidos de este club desde la lista ya descargada (sin gastar peticiones extra)
+        partidos_club = [
+            p for p in partidos
+            if str(p["teams"]["home"]["id"]) == eq_id or str(p["teams"]["away"]["id"]) == eq_id
+        ]
 
         af_id = buscar_id_af(eq.get("fullName") or eq.get("name"))
         lista_jug_af = descargar_stats_jugadores_af(af_id, temporada_af) if af_id else []
@@ -302,6 +288,10 @@ def main():
                     edad = None
 
             match_jug = emparejar_jugador(j.get("name", ""), lista_jug_af)
+            foto_url = match_jug.get("foto", "") if match_jug else ""
+            if not foto_url and match_jug and match_jug.get("id_af"):
+                foto_url = f"https://media.api-sports.io/football/players/{match_jug['id_af']}.png"
+
             stats_comp = []
             if match_jug and match_jug.get("stats"):
                 for st in match_jug["stats"]:
@@ -346,7 +336,7 @@ def main():
                 "nombre": j.get("name"),
                 "edad": edad or (match_jug.get("edad") if match_jug else None),
                 "nacionalidad": j.get("nationality") or "",
-                "foto": match_jug.get("foto", "") if match_jug else "",
+                "foto": foto_url,
                 "temporada_stats": temporada_af if match_jug else temporada,
                 "estadisticas_competiciones": stats_comp
             })
@@ -368,7 +358,7 @@ def main():
         "marca": "buen.futbol",
         "ultima_actualizacion": ahora,
         "temporada": temporada,
-        "temporada_stats_jugadores": temporada_af,
+        "jornada_actual": jornada_actual,
         "liga": {
             "nombre": "Primera División",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/LaLiga_logo_2023.svg/512px-LaLiga_logo_2023.svg.png"
@@ -382,7 +372,7 @@ def main():
     with open("datos.json", "w", encoding="utf-8") as f:
         json.dump(resultado, f, ensure_ascii=False, indent=2)
 
-    print(f"buen.futbol actualizado ({ahora}). Clubes con stats: {sum(1 for c in clubes_info.values() if c.get('tiene_stats_detalladas'))}/20.")
+    print(f"buen.futbol actualizado ({ahora}). Jornada actual: {jornada_actual}. Clubes cargados: {len(clubes_info)}/20.")
 
 if __name__ == "__main__":
     main()
