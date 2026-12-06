@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-06 17:03 UTC",
+  "ultima_actualizacion": "2026-12-06 17:31 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -318,6 +318,50 @@
     },
     {
       "rank": 15,
+      "points": 14,
+      "goalsDiff": -11,
+      "form": "",
+      "team": {
+        "id": 95,
+        "name": "Valencia",
+        "fullName": "Valencia CF",
+        "logo": "https://crests.football-data.org/95.png"
+      },
+      "all": {
+        "played": 15,
+        "win": 3,
+        "draw": 5,
+        "lose": 7,
+        "goals": {
+          "for": 10,
+          "against": 21
+        }
+      }
+    },
+    {
+      "rank": 16,
+      "points": 14,
+      "goalsDiff": -13,
+      "form": "",
+      "team": {
+        "id": 82,
+        "name": "Getafe",
+        "fullName": "Getafe CF",
+        "logo": "https://crests.football-data.org/82.png"
+      },
+      "all": {
+        "played": 15,
+        "win": 3,
+        "draw": 5,
+        "lose": 7,
+        "goals": {
+          "for": 8,
+          "against": 21
+        }
+      }
+    },
+    {
+      "rank": 17,
       "points": 13,
       "goalsDiff": -5,
       "form": "",
@@ -335,50 +379,6 @@
         "goals": {
           "for": 13,
           "against": 18
-        }
-      }
-    },
-    {
-      "rank": 16,
-      "points": 13,
-      "goalsDiff": -11,
-      "form": "",
-      "team": {
-        "id": 95,
-        "name": "Valencia",
-        "fullName": "Valencia CF",
-        "logo": "https://crests.football-data.org/95.png"
-      },
-      "all": {
-        "played": 14,
-        "win": 3,
-        "draw": 4,
-        "lose": 7,
-        "goals": {
-          "for": 10,
-          "against": 21
-        }
-      }
-    },
-    {
-      "rank": 17,
-      "points": 13,
-      "goalsDiff": -13,
-      "form": "",
-      "team": {
-        "id": 82,
-        "name": "Getafe",
-        "fullName": "Getafe CF",
-        "logo": "https://crests.football-data.org/82.png"
-      },
-      "all": {
-        "played": 14,
-        "win": 3,
-        "draw": 4,
-        "lose": 7,
-        "goals": {
-          "for": 8,
-          "against": 21
         }
       }
     },
@@ -5895,8 +5895,8 @@
         "date": "2026-12-06T15:15:00Z",
         "arbitro": "Víctor García Verdura",
         "status": {
-          "short": "LIVE",
-          "elapsed": 55
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-06 17:03 UTC",
+      "actualizado": "2026-12-06 17:31 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16974,7 +16974,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-06 17:03 UTC",
+      "actualizado": "2026-12-06 17:31 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -17537,8 +17537,8 @@
             "date": "2026-12-06T15:15:00Z",
             "arbitro": "Víctor García Verdura",
             "status": {
-              "short": "LIVE",
-              "elapsed": 55
+              "short": "FT",
+              "elapsed": 90
             }
           },
           "league": {
@@ -19009,7 +19009,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-06 17:03 UTC",
+      "actualizado": "2026-12-06 17:31 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
