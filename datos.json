@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-06 16:40 UTC",
+  "ultima_actualizacion": "2026-12-06 16:52 UTC",
   "temporada": 2026,
   "temporada_stats_jugadores": 2024,
   "liga": {
@@ -32,8 +32,8 @@
     },
     {
       "rank": 2,
-      "points": 36,
-      "goalsDiff": 24,
+      "points": 37,
+      "goalsDiff": 25,
       "form": "",
       "team": {
         "id": 86,
@@ -44,10 +44,10 @@
       "all": {
         "played": 16,
         "win": 12,
-        "draw": 0,
-        "lose": 4,
+        "draw": 1,
+        "lose": 3,
         "goals": {
-          "for": 38,
+          "for": 39,
           "against": 14
         }
       }
@@ -99,28 +99,6 @@
     {
       "rank": 5,
       "points": 22,
-      "goalsDiff": 5,
-      "form": "",
-      "team": {
-        "id": 77,
-        "name": "Athletic",
-        "fullName": "Athletic Club",
-        "logo": "https://crests.football-data.org/77.png"
-      },
-      "all": {
-        "played": 14,
-        "win": 6,
-        "draw": 4,
-        "lose": 4,
-        "goals": {
-          "for": 20,
-          "against": 15
-        }
-      }
-    },
-    {
-      "rank": 6,
-      "points": 22,
       "goalsDiff": 0,
       "form": "",
       "team": {
@@ -141,7 +119,7 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 6,
       "points": 22,
       "goalsDiff": -8,
       "form": "",
@@ -163,7 +141,7 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 7,
       "points": 21,
       "goalsDiff": 4,
       "form": "",
@@ -181,6 +159,28 @@
         "goals": {
           "for": 24,
           "against": 20
+        }
+      }
+    },
+    {
+      "rank": 8,
+      "points": 20,
+      "goalsDiff": 4,
+      "form": "",
+      "team": {
+        "id": 77,
+        "name": "Athletic",
+        "fullName": "Athletic Club",
+        "logo": "https://crests.football-data.org/77.png"
+      },
+      "all": {
+        "played": 14,
+        "win": 5,
+        "draw": 5,
+        "lose": 4,
+        "goals": {
+          "for": 20,
+          "against": 16
         }
       }
     },
@@ -4857,8 +4857,8 @@
         "id": 564772,
         "date": "2026-12-05T13:00:00Z",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -4879,8 +4879,8 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 2
+        "home": null,
+        "away": null
       }
     },
     {
@@ -4888,8 +4888,8 @@
         "id": 564777,
         "date": "2026-12-05T15:15:00Z",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -4910,8 +4910,8 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
@@ -4919,8 +4919,8 @@
         "id": 564776,
         "date": "2026-12-05T17:30:00Z",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -4941,8 +4941,8 @@
         }
       },
       "goals": {
-        "home": 3,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
@@ -4950,8 +4950,8 @@
         "id": 564773,
         "date": "2026-12-05T20:00:00Z",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -4972,8 +4972,8 @@
         }
       },
       "goals": {
-        "home": 4,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
@@ -4981,8 +4981,8 @@
         "id": 564768,
         "date": "2026-12-06T13:00:00Z",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -5003,8 +5003,8 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 0
+        "home": null,
+        "away": null
       }
     },
     {
@@ -5012,8 +5012,8 @@
         "id": 564775,
         "date": "2026-12-06T15:15:00Z",
         "status": {
-          "short": "LIVE",
-          "elapsed": 55
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -5034,8 +5034,8 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 0
+        "home": null,
+        "away": null
       }
     },
     {
@@ -5784,163 +5784,8 @@
     },
     {
       "fixture": {
-        "id": 564807,
-        "date": "2027-01-02T13:00:00Z",
-        "status": {
-          "short": "NS",
-          "elapsed": 0
-        }
-      },
-      "league": {
-        "id": 140,
-        "name": "Primera División",
-        "round": "Regular Season - 18"
-      },
-      "teams": {
-        "home": {
-          "id": 87,
-          "name": "Rayo Vallecano",
-          "logo": "https://crests.football-data.org/87.png"
-        },
-        "away": {
-          "id": 78,
-          "name": "Atleti",
-          "logo": "https://crests.football-data.org/78.png"
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "fixture": {
-        "id": 564800,
-        "date": "2027-01-02T15:15:00Z",
-        "status": {
-          "short": "NS",
-          "elapsed": 0
-        }
-      },
-      "league": {
-        "id": 140,
-        "name": "Primera División",
-        "round": "Regular Season - 18"
-      },
-      "teams": {
-        "home": {
-          "id": 88,
-          "name": "Levante",
-          "logo": "https://crests.football-data.org/88.png"
-        },
-        "away": {
-          "id": 95,
-          "name": "Valencia",
-          "logo": "https://crests.football-data.org/95.png"
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "fixture": {
-        "id": 564799,
-        "date": "2027-01-02T17:30:00Z",
-        "status": {
-          "short": "NS",
-          "elapsed": 0
-        }
-      },
-      "league": {
-        "id": 140,
-        "name": "Primera División",
-        "round": "Regular Season - 18"
-      },
-      "teams": {
-        "home": {
-          "id": 92,
-          "name": "Real Sociedad",
-          "logo": "https://crests.football-data.org/92.png"
-        },
-        "away": {
-          "id": 79,
-          "name": "Osasuna",
-          "logo": "https://crests.football-data.org/79.png"
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "fixture": {
-        "id": 564805,
-        "date": "2027-01-02T20:00:00Z",
-        "status": {
-          "short": "NS",
-          "elapsed": 0
-        }
-      },
-      "league": {
-        "id": 140,
-        "name": "Primera División",
-        "round": "Regular Season - 18"
-      },
-      "teams": {
-        "home": {
-          "id": 80,
-          "name": "Espanyol",
-          "logo": "https://crests.football-data.org/80.png"
-        },
-        "away": {
-          "id": 81,
-          "name": "Barça",
-          "logo": "https://crests.football-data.org/81.png"
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "fixture": {
-        "id": 564806,
-        "date": "2027-01-03T13:00:00Z",
-        "status": {
-          "short": "NS",
-          "elapsed": 0
-        }
-      },
-      "league": {
-        "id": 140,
-        "name": "Primera División",
-        "round": "Regular Season - 18"
-      },
-      "teams": {
-        "home": {
-          "id": 94,
-          "name": "Villarreal",
-          "logo": "https://crests.football-data.org/94.png"
-        },
-        "away": {
-          "id": 559,
-          "name": "Sevilla FC",
-          "logo": "https://crests.football-data.org/559.png"
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "fixture": {
         "id": 564798,
-        "date": "2027-01-03T15:15:00Z",
+        "date": "2027-01-03T00:00:00Z",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -5970,8 +5815,70 @@
     },
     {
       "fixture": {
+        "id": 564799,
+        "date": "2027-01-03T00:00:00Z",
+        "status": {
+          "short": "NS",
+          "elapsed": 0
+        }
+      },
+      "league": {
+        "id": 140,
+        "name": "Primera División",
+        "round": "Regular Season - 18"
+      },
+      "teams": {
+        "home": {
+          "id": 92,
+          "name": "Real Sociedad",
+          "logo": "https://crests.football-data.org/92.png"
+        },
+        "away": {
+          "id": 79,
+          "name": "Osasuna",
+          "logo": "https://crests.football-data.org/79.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "fixture": {
+        "id": 564800,
+        "date": "2027-01-03T00:00:00Z",
+        "status": {
+          "short": "NS",
+          "elapsed": 0
+        }
+      },
+      "league": {
+        "id": 140,
+        "name": "Primera División",
+        "round": "Regular Season - 18"
+      },
+      "teams": {
+        "home": {
+          "id": 88,
+          "name": "Levante",
+          "logo": "https://crests.football-data.org/88.png"
+        },
+        "away": {
+          "id": 95,
+          "name": "Valencia",
+          "logo": "https://crests.football-data.org/95.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "fixture": {
         "id": 564801,
-        "date": "2027-01-03T17:30:00Z",
+        "date": "2027-01-03T00:00:00Z",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -6002,7 +5909,7 @@
     {
       "fixture": {
         "id": 564802,
-        "date": "2027-01-03T17:30:00Z",
+        "date": "2027-01-03T00:00:00Z",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -6032,8 +5939,39 @@
     },
     {
       "fixture": {
+        "id": 564803,
+        "date": "2027-01-03T00:00:00Z",
+        "status": {
+          "short": "NS",
+          "elapsed": 0
+        }
+      },
+      "league": {
+        "id": 140,
+        "name": "Primera División",
+        "round": "Regular Season - 18"
+      },
+      "teams": {
+        "home": {
+          "id": 90,
+          "name": "Real Betis",
+          "logo": "https://crests.football-data.org/90.png"
+        },
+        "away": {
+          "id": 263,
+          "name": "Alavés",
+          "logo": "https://crests.football-data.org/263.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "fixture": {
         "id": 564804,
-        "date": "2027-01-03T20:00:00Z",
+        "date": "2027-01-03T00:00:00Z",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -6063,8 +6001,8 @@
     },
     {
       "fixture": {
-        "id": 564803,
-        "date": "2027-01-04T20:00:00Z",
+        "id": 564805,
+        "date": "2027-01-03T00:00:00Z",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -6077,14 +6015,76 @@
       },
       "teams": {
         "home": {
-          "id": 90,
-          "name": "Real Betis",
-          "logo": "https://crests.football-data.org/90.png"
+          "id": 80,
+          "name": "Espanyol",
+          "logo": "https://crests.football-data.org/80.png"
         },
         "away": {
-          "id": 263,
-          "name": "Alavés",
-          "logo": "https://crests.football-data.org/263.png"
+          "id": 81,
+          "name": "Barça",
+          "logo": "https://crests.football-data.org/81.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "fixture": {
+        "id": 564806,
+        "date": "2027-01-03T00:00:00Z",
+        "status": {
+          "short": "NS",
+          "elapsed": 0
+        }
+      },
+      "league": {
+        "id": 140,
+        "name": "Primera División",
+        "round": "Regular Season - 18"
+      },
+      "teams": {
+        "home": {
+          "id": 94,
+          "name": "Villarreal",
+          "logo": "https://crests.football-data.org/94.png"
+        },
+        "away": {
+          "id": 559,
+          "name": "Sevilla FC",
+          "logo": "https://crests.football-data.org/559.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "fixture": {
+        "id": 564807,
+        "date": "2027-01-03T00:00:00Z",
+        "status": {
+          "short": "NS",
+          "elapsed": 0
+        }
+      },
+      "league": {
+        "id": 140,
+        "name": "Primera División",
+        "round": "Regular Season - 18"
+      },
+      "teams": {
+        "home": {
+          "id": 87,
+          "name": "Rayo Vallecano",
+          "logo": "https://crests.football-data.org/87.png"
+        },
+        "away": {
+          "id": 78,
+          "name": "Atleti",
+          "logo": "https://crests.football-data.org/78.png"
         }
       },
       "goals": {
@@ -12571,7 +12571,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-06 16:39 UTC",
+      "actualizado": "2026-12-06 16:51 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -14668,7 +14668,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-06 16:39 UTC",
+      "actualizado": "2026-12-06 16:51 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16677,7 +16677,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-06 16:40 UTC",
+      "actualizado": "2026-12-06 16:51 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18620,7 +18620,7 @@
       "estadio": "Estadio Benito Villamarín",
       "entrenador": "Manuel Pellegrini",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-06 16:40 UTC",
+      "actualizado": "2026-12-06 16:52 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -22283,6 +22283,1819 @@
           "id": 302105,
           "nombre": "Christian Imga",
           "edad": 17,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "-",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        }
+      ]
+    },
+    "559": {
+      "id": 559,
+      "nombre": "Sevilla FC",
+      "escudo": "https://crests.football-data.org/559.png",
+      "estadio": "Estadio Ramón Sánchez Pizjuán",
+      "entrenador": "Luís García",
+      "tiene_stats_detalladas": false,
+      "actualizado": "2026-12-06 16:52 UTC",
+      "partidos_todas_competiciones": [
+        {
+          "fixture": {
+            "id": 564633,
+            "date": "2026-08-15T19:30:00Z",
+            "status": {
+              "short": "FT",
+              "elapsed": 90
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 1"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 87,
+              "name": "Rayo Vallecano",
+              "logo": "https://crests.football-data.org/87.png"
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          }
+        },
+        {
+          "fixture": {
+            "id": 564641,
+            "date": "2026-08-22T15:00:00Z",
+            "status": {
+              "short": "FT",
+              "elapsed": 90
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 2"
+          },
+          "teams": {
+            "home": {
+              "id": 77,
+              "name": "Athletic",
+              "logo": "https://crests.football-data.org/77.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 3
+          }
+        },
+        {
+          "fixture": {
+            "id": 564649,
+            "date": "2026-08-29T19:30:00Z",
+            "status": {
+              "short": "FT",
+              "elapsed": 90
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 3"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 78,
+              "name": "Atleti",
+              "logo": "https://crests.football-data.org/78.png"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 3
+          }
+        },
+        {
+          "fixture": {
+            "id": 564661,
+            "date": "2026-09-06T19:00:00Z",
+            "status": {
+              "short": "FT",
+              "elapsed": 90
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 4"
+          },
+          "teams": {
+            "home": {
+              "id": 80,
+              "name": "Espanyol",
+              "logo": "https://crests.football-data.org/80.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          }
+        },
+        {
+          "fixture": {
+            "id": 564669,
+            "date": "2026-09-11T19:00:00Z",
+            "status": {
+              "short": "FT",
+              "elapsed": 90
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 5"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 95,
+              "name": "Valencia",
+              "logo": "https://crests.football-data.org/95.png"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          }
+        },
+        {
+          "fixture": {
+            "id": 564679,
+            "date": "2026-09-16T17:00:00Z",
+            "status": {
+              "short": "FT",
+              "elapsed": 90
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 6"
+          },
+          "teams": {
+            "home": {
+              "id": 560,
+              "name": "Deportivo",
+              "logo": "https://crests.football-data.org/560.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          }
+        },
+        {
+          "fixture": {
+            "id": 564690,
+            "date": "2026-09-19T19:00:00Z",
+            "status": {
+              "short": "FT",
+              "elapsed": 90
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 7"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 81,
+              "name": "Barça",
+              "logo": "https://crests.football-data.org/81.png"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 3
+          }
+        },
+        {
+          "fixture": {
+            "id": 564704,
+            "date": "2026-10-12T19:00:00Z",
+            "status": {
+              "short": "FT",
+              "elapsed": 90
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 8"
+          },
+          "teams": {
+            "home": {
+              "id": 88,
+              "name": "Levante",
+              "logo": "https://crests.football-data.org/88.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": 3,
+            "away": 3
+          }
+        },
+        {
+          "fixture": {
+            "id": 564709,
+            "date": "2026-10-18T19:00:00Z",
+            "status": {
+              "short": "FT",
+              "elapsed": 90
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 9"
+          },
+          "teams": {
+            "home": {
+              "id": 86,
+              "name": "Real Madrid",
+              "logo": "https://crests.football-data.org/86.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": 4,
+            "away": 1
+          }
+        },
+        {
+          "fixture": {
+            "id": 564721,
+            "date": "2026-10-26T20:00:00Z",
+            "status": {
+              "short": "FT",
+              "elapsed": 90
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 10"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 79,
+              "name": "Osasuna",
+              "logo": "https://crests.football-data.org/79.png"
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          }
+        },
+        {
+          "fixture": {
+            "id": 564733,
+            "date": "2026-11-01T13:00:00Z",
+            "status": {
+              "short": "FT",
+              "elapsed": 90
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 11"
+          },
+          "teams": {
+            "home": {
+              "id": 82,
+              "name": "Getafe",
+              "logo": "https://crests.football-data.org/82.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": 3,
+            "away": 1
+          }
+        },
+        {
+          "fixture": {
+            "id": 564740,
+            "date": "2026-11-06T20:00:00Z",
+            "status": {
+              "short": "FT",
+              "elapsed": 90
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 12"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 263,
+              "name": "Alavés",
+              "logo": "https://crests.football-data.org/263.png"
+            }
+          },
+          "goals": {
+            "home": 0,
+            "away": 0
+          }
+        },
+        {
+          "fixture": {
+            "id": 564756,
+            "date": "2026-11-21T17:30:00Z",
+            "status": {
+              "short": "FT",
+              "elapsed": 90
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 13"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 90,
+              "name": "Real Betis",
+              "logo": "https://crests.football-data.org/90.png"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          }
+        },
+        {
+          "fixture": {
+            "id": 564764,
+            "date": "2026-11-29T20:00:00Z",
+            "status": {
+              "short": "FT",
+              "elapsed": 90
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 14"
+          },
+          "teams": {
+            "home": {
+              "id": 92,
+              "name": "Real Sociedad",
+              "logo": "https://crests.football-data.org/92.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 4
+          }
+        },
+        {
+          "fixture": {
+            "id": 564769,
+            "date": "2026-12-07T20:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 15"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 84,
+              "name": "Málaga",
+              "logo": "https://crests.football-data.org/84.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564783,
+            "date": "2026-12-11T20:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 16"
+          },
+          "teams": {
+            "home": {
+              "id": 285,
+              "name": "Elche",
+              "logo": "https://crests.football-data.org/285.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564797,
+            "date": "2026-12-19T13:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 17"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 5335,
+              "name": "Santander",
+              "logo": "https://crests.football-data.org/5335.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564806,
+            "date": "2027-01-03T13:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 18"
+          },
+          "teams": {
+            "home": {
+              "id": 94,
+              "name": "Villarreal",
+              "logo": "https://crests.football-data.org/94.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564815,
+            "date": "2027-01-10T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 19"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 558,
+              "name": "Celta",
+              "logo": "https://crests.football-data.org/558.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564825,
+            "date": "2027-01-17T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 20"
+          },
+          "teams": {
+            "home": {
+              "id": 87,
+              "name": "Rayo Vallecano",
+              "logo": "https://crests.football-data.org/87.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564830,
+            "date": "2027-01-24T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 21"
+          },
+          "teams": {
+            "home": {
+              "id": 95,
+              "name": "Valencia",
+              "logo": "https://crests.football-data.org/95.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564845,
+            "date": "2027-01-31T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 22"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 77,
+              "name": "Athletic",
+              "logo": "https://crests.football-data.org/77.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564850,
+            "date": "2027-02-07T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 23"
+          },
+          "teams": {
+            "home": {
+              "id": 90,
+              "name": "Real Betis",
+              "logo": "https://crests.football-data.org/90.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564858,
+            "date": "2027-02-14T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 24"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 80,
+              "name": "Espanyol",
+              "logo": "https://crests.football-data.org/80.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564874,
+            "date": "2027-02-21T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 25"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 86,
+              "name": "Real Madrid",
+              "logo": "https://crests.football-data.org/86.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564881,
+            "date": "2027-02-28T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 26"
+          },
+          "teams": {
+            "home": {
+              "id": 79,
+              "name": "Osasuna",
+              "logo": "https://crests.football-data.org/79.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564892,
+            "date": "2027-03-07T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 27"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 92,
+              "name": "Real Sociedad",
+              "logo": "https://crests.football-data.org/92.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564900,
+            "date": "2027-03-14T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 28"
+          },
+          "teams": {
+            "home": {
+              "id": 263,
+              "name": "Alavés",
+              "logo": "https://crests.football-data.org/263.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564909,
+            "date": "2027-03-21T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 29"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 285,
+              "name": "Elche",
+              "logo": "https://crests.football-data.org/285.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564919,
+            "date": "2027-04-04T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 30"
+          },
+          "teams": {
+            "home": {
+              "id": 81,
+              "name": "Barça",
+              "logo": "https://crests.football-data.org/81.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564933,
+            "date": "2027-04-11T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 31"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 560,
+              "name": "Deportivo",
+              "logo": "https://crests.football-data.org/560.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564938,
+            "date": "2027-04-18T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 32"
+          },
+          "teams": {
+            "home": {
+              "id": 78,
+              "name": "Atleti",
+              "logo": "https://crests.football-data.org/78.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564956,
+            "date": "2027-04-21T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 33"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 88,
+              "name": "Levante",
+              "logo": "https://crests.football-data.org/88.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564959,
+            "date": "2027-05-02T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 34"
+          },
+          "teams": {
+            "home": {
+              "id": 558,
+              "name": "Celta",
+              "logo": "https://crests.football-data.org/558.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564972,
+            "date": "2027-05-09T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 35"
+          },
+          "teams": {
+            "home": {
+              "id": 5335,
+              "name": "Santander",
+              "logo": "https://crests.football-data.org/5335.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564979,
+            "date": "2027-05-16T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 36"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 94,
+              "name": "Villarreal",
+              "logo": "https://crests.football-data.org/94.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 564994,
+            "date": "2027-05-23T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 37"
+          },
+          "teams": {
+            "home": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            },
+            "away": {
+              "id": 82,
+              "name": "Getafe",
+              "logo": "https://crests.football-data.org/82.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        },
+        {
+          "fixture": {
+            "id": 565002,
+            "date": "2027-05-30T00:00:00Z",
+            "status": {
+              "short": "NS",
+              "elapsed": 0
+            }
+          },
+          "league": {
+            "name": "Primera Division",
+            "round": "Jornada 38"
+          },
+          "teams": {
+            "home": {
+              "id": 84,
+              "name": "Málaga",
+              "logo": "https://crests.football-data.org/84.png"
+            },
+            "away": {
+              "id": 559,
+              "name": "Sevilla FC",
+              "logo": "https://crests.football-data.org/559.png"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          }
+        }
+      ],
+      "plantilla": [
+        {
+          "id": 42871,
+          "nombre": "Odisseas Vlachodimos",
+          "edad": 32,
+          "nacionalidad": "Greece",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Goalkeeper",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 206826,
+          "nombre": "Fran Gonzalez",
+          "edad": 21,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Goalkeeper",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 21385,
+          "nombre": "Gabriel Suazo",
+          "edad": 29,
+          "nacionalidad": "Chile",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 34909,
+          "nombre": "Fábio Cardoso",
+          "edad": 32,
+          "nacionalidad": "Portugal",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 45449,
+          "nombre": "Marcão",
+          "edad": 30,
+          "nacionalidad": "Brazil",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 83351,
+          "nombre": "Juan Iglesias",
+          "edad": 28,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 157842,
+          "nombre": "Arouna Sangante",
+          "edad": 24,
+          "nacionalidad": "Senegal",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 171984,
+          "nombre": "Jose Angel Carmona",
+          "edad": 24,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 178107,
+          "nombre": "Kike Salas",
+          "edad": 24,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 180165,
+          "nombre": "Castrin",
+          "edad": 23,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 291147,
+          "nombre": "Julio Díaz",
+          "edad": 21,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 33092,
+          "nombre": "Jon Guridi",
+          "edad": 31,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 81299,
+          "nombre": "Youssouf Fofana",
+          "edad": 27,
+          "nacionalidad": "France",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 98223,
+          "nombre": "Lucien Agoume",
+          "edad": 24,
+          "nacionalidad": "France",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 144628,
+          "nombre": "Giorgi Kochorashvili",
+          "edad": 27,
+          "nacionalidad": "Georgia",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 190857,
+          "nombre": "Manu Bueno",
+          "edad": 22,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 295172,
+          "nombre": "Nicolás Guillén",
+          "edad": 18,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 31913,
+          "nombre": "Ruben Vargas",
+          "edad": 28,
+          "nacionalidad": "Switzerland",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 32324,
+          "nombre": "Alfonso González",
+          "edad": 27,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 38625,
+          "nombre": "Chidera Ejuke",
+          "edad": 28,
+          "nacionalidad": "Nigeria",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 127657,
+          "nombre": "Félix Correia",
+          "edad": 25,
+          "nacionalidad": "Portugal",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 185105,
+          "nombre": "Peque",
+          "edad": 24,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 187311,
+          "nombre": "Robbie Ure",
+          "edad": 22,
+          "nacionalidad": "Scotland",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 188897,
+          "nombre": "Lucas Stassin",
+          "edad": 22,
+          "nacionalidad": "Belgium",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 213043,
+          "nombre": "Isaac",
+          "edad": 26,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 13,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 4,
+              "asistencias": 2,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 226950,
+          "nombre": "Miguel Ángel Sierra",
+          "edad": 22,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 304412,
+          "nombre": "Adrián Pérez",
+          "edad": 19,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "-",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 304245,
+          "nombre": "Marc Scuri",
+          "edad": 21,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "-",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 304244,
+          "nombre": "Tamiou Kpebane",
+          "edad": 20,
+          "nacionalidad": "Germany",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "-",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 302465,
+          "nombre": "Jesús Morales",
+          "edad": 19,
           "nacionalidad": "Spain",
           "foto": "",
           "temporada_stats": 2026,
