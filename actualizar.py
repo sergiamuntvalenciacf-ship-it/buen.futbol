@@ -49,17 +49,17 @@ def pedir_af(endpoint, params=None):
 
 def obtener_temporada_af():
     resp = pedir_af("leagues", {"id": 140})
-    seasons = resp.get("response", [{}])[0].get("seasons", [])
-    # Buscar la temporada más reciente con cobertura de estadísticas de jugadores
+    lista = resp.get("response") or []
+    if not lista:
+        return 2024
+    seasons = lista[0].get("seasons") or []
     validas = [s["year"] for s in seasons if s.get("coverage", {}).get("players")]
-    if validas:
-        return max(validas)
-    return 2024
+    return max(validas) if validas else 2024
 
 def mapear_equipos_af(temporada_af):
     resp = pedir_af("teams", {"league": 140, "season": temporada_af})
     mapa = {}
-    for item in resp.get("response", []):
+    for item in resp.get("response") or []:
         t = item.get("team", {})
         clave = normalizar(t.get("name", ""))
         if clave:
@@ -70,9 +70,9 @@ def descargar_stats_jugadores_af(af_team_id, temporada_af):
     jugadores_af = []
     for pagina in [1, 2]:
         resp = pedir_af("players", {"team": af_team_id, "season": temporada_af, "page": pagina})
-        for item in resp.get("response", []):
+        for item in resp.get("response") or []:
             p = item.get("player", {})
-            stats = item.get("statistics", [])
+            stats = item.get("statistics") or []
             jugadores_af.append({
                 "nombre": p.get("name", ""),
                 "apellido": p.get("lastname", ""),
@@ -113,9 +113,7 @@ def main():
         except Exception:
             datos_previos = {}
 
-    # 1. Clasificación en vivo Primera División (Football-Data)
     resp_clasif = pedir_fd("competitions/PD/standings")
-    comp_info = resp_clasif.get("competition", {})
     season_info = resp_clasif.get("season", {})
     temporada = int(season_info.get("startDate", "2026")[:4]) if season_info.get("startDate") else 2026
 
@@ -154,7 +152,6 @@ def main():
     if not clasificacion:
         clasificacion = datos_previos.get("clasificacion", [])
 
-    # 2. Todos los partidos de la temporada 2026/27
     resp_partidos = pedir_fd("competitions/PD/matches")
     matches_raw = resp_partidos.get("matches", [])
 
@@ -177,13 +174,17 @@ def main():
         away = m.get("awayTeam", {})
         jornada = m.get("matchday")
 
+        minuto = m.get("minute")
+        if minuto is None:
+            minuto = 90 if st_short == "FT" else (45 if st_short == "HT" else (55 if st_short == "LIVE" else 0))
+
         partidos.append({
             "fixture": {
                 "id": m.get("id"),
                 "date": m.get("utcDate"),
                 "status": {
                     "short": st_short,
-                    "elapsed": 90 if st_short == "FT" else (45 if st_short == "HT" else (60 if st_short == "LIVE" else 0))
+                    "elapsed": minuto
                 }
             },
             "league": {
@@ -201,7 +202,6 @@ def main():
     if not partidos:
         partidos = datos_previos.get("partidos", [])
 
-    # 3. Goleadores oficiales temporada actual
     resp_scorers = pedir_fd("competitions/PD/scorers?limit=30")
     goleadores_liga = []
     for sc in resp_scorers.get("scorers", []):
@@ -219,11 +219,9 @@ def main():
             "penaltis": sc.get("penalties") or 0
         })
 
-    # 4. Plantillas + Estadísticas detalladas por jugador (rotación de 4 clubes por ejecución)
     clubes_info = datos_previos.get("clubes", {})
     equipos_lista = [f["team"] for f in clasificacion]
 
-    # Priorizar clubes sin plantilla o sin estadísticas detalladas todavía
     pendientes = [
         eq for eq in equipos_lista
         if str(eq["id"]) not in clubes_info
@@ -256,11 +254,14 @@ def main():
             h = m.get("homeTeam", {})
             a = m.get("awayTeam", {})
             comp = m.get("competition", {})
+            minuto_c = m.get("minute")
+            if minuto_c is None:
+                minuto_c = 90 if st_short == "FT" else (45 if st_short == "HT" else (55 if st_short == "LIVE" else 0))
             partidos_club.append({
                 "fixture": {
                     "id": m.get("id"),
                     "date": m.get("utcDate"),
-                    "status": {"short": st_short, "elapsed": 90 if st_short == "FT" else 0}
+                    "status": {"short": st_short, "elapsed": minuto_c}
                 },
                 "league": {
                     "name": comp.get("name") or "Competición",
@@ -273,7 +274,6 @@ def main():
                 "goals": {"home": score_ft.get("home"), "away": score_ft.get("away")}
             })
 
-        # Buscar estadísticas detalladas del club en API-Football
         clave_busqueda = normalizar(eq.get("fullName") or eq.get("name"))
         af_match = mapa_af.get(clave_busqueda)
         if not af_match:
