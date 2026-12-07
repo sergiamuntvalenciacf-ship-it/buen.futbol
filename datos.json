@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-07 22:43 UTC",
+  "ultima_actualizacion": "2026-12-07 23:38 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -14511,7 +14511,338 @@
       }
     }
   ],
-  "goleadores": [],
+  "goleadores": [
+    {
+      "id": 37428,
+      "nombre": "Raphinha",
+      "club": "Barça",
+      "clubId": 81,
+      "escudo": "https://crests.football-data.org/81.png",
+      "partidos": 15,
+      "goles": 21,
+      "asistencias": 2,
+      "penaltis": 4
+    },
+    {
+      "id": 3374,
+      "nombre": "Kylian Mbappé",
+      "club": "Real Madrid",
+      "clubId": 86,
+      "escudo": "https://crests.football-data.org/86.png",
+      "partidos": 16,
+      "goles": 14,
+      "asistencias": 3,
+      "penaltis": 3
+    },
+    {
+      "id": 265516,
+      "nombre": "Yassir Zabiri",
+      "club": "Santander",
+      "clubId": 5335,
+      "escudo": "https://crests.football-data.org/5335.png",
+      "partidos": 15,
+      "goles": 12,
+      "asistencias": 0,
+      "penaltis": 0
+    },
+    {
+      "id": 202283,
+      "nombre": "Lamine Yamal",
+      "club": "Barça",
+      "clubId": 81,
+      "escudo": "https://crests.football-data.org/81.png",
+      "partidos": 15,
+      "goles": 12,
+      "asistencias": 11,
+      "penaltis": 1
+    },
+    {
+      "id": 2237,
+      "nombre": "Ante Budimir",
+      "club": "Osasuna",
+      "clubId": 79,
+      "escudo": "https://crests.football-data.org/79.png",
+      "partidos": 15,
+      "goles": 10,
+      "asistencias": 0,
+      "penaltis": 5
+    },
+    {
+      "id": 180218,
+      "nombre": "Roberto Fernández",
+      "club": "Espanyol",
+      "clubId": 80,
+      "escudo": "https://crests.football-data.org/80.png",
+      "partidos": 15,
+      "goles": 8,
+      "asistencias": 0,
+      "penaltis": 0
+    },
+    {
+      "id": 214533,
+      "nombre": "Fermín López",
+      "club": "Barça",
+      "clubId": 81,
+      "escudo": "https://crests.football-data.org/81.png",
+      "partidos": 14,
+      "goles": 8,
+      "asistencias": 6,
+      "penaltis": 0
+    },
+    {
+      "id": 7801,
+      "nombre": "Pierre-Emerick Aubameyang",
+      "club": "Deportivo",
+      "clubId": 560,
+      "escudo": "https://crests.football-data.org/560.png",
+      "partidos": 12,
+      "goles": 7,
+      "asistencias": 2,
+      "penaltis": 0
+    },
+    {
+      "id": 213278,
+      "nombre": "Álex Baena",
+      "club": "Atleti",
+      "clubId": 78,
+      "escudo": "https://crests.football-data.org/78.png",
+      "partidos": 16,
+      "goles": 7,
+      "asistencias": 4,
+      "penaltis": 0
+    },
+    {
+      "id": 115175,
+      "nombre": "Sergio Camello",
+      "club": "Rayo Vallecano",
+      "clubId": 87,
+      "escudo": "https://crests.football-data.org/87.png",
+      "partidos": 14,
+      "goles": 7,
+      "asistencias": 2,
+      "penaltis": 0
+    },
+    {
+      "id": 11113,
+      "nombre": "Lucas Boyé",
+      "club": "Alavés",
+      "clubId": 263,
+      "escudo": "https://crests.football-data.org/263.png",
+      "partidos": 14,
+      "goles": 7,
+      "asistencias": 1,
+      "penaltis": 2
+    },
+    {
+      "id": 221308,
+      "nombre": "Adrián",
+      "club": "Málaga",
+      "clubId": 84,
+      "escudo": "https://crests.football-data.org/84.png",
+      "partidos": 11,
+      "goles": 7,
+      "asistencias": 1,
+      "penaltis": 0
+    },
+    {
+      "id": 16739,
+      "nombre": "Alejandro Grimaldo",
+      "club": "Atleti",
+      "clubId": 78,
+      "escudo": "https://crests.football-data.org/78.png",
+      "partidos": 16,
+      "goles": 7,
+      "asistencias": 2,
+      "penaltis": 5
+    },
+    {
+      "id": 136646,
+      "nombre": "Georges Mikautadze",
+      "club": "Villarreal",
+      "clubId": 94,
+      "escudo": "https://crests.football-data.org/94.png",
+      "partidos": 15,
+      "goles": 6,
+      "asistencias": 1,
+      "penaltis": 2
+    },
+    {
+      "id": 82516,
+      "nombre": "Luka Sučić",
+      "club": "Real Sociedad",
+      "clubId": 92,
+      "escudo": "https://crests.football-data.org/92.png",
+      "partidos": 16,
+      "goles": 6,
+      "asistencias": 0,
+      "penaltis": 0
+    },
+    {
+      "id": 214497,
+      "nombre": "Fer Niño",
+      "club": "Elche",
+      "clubId": 285,
+      "escudo": "https://crests.football-data.org/285.png",
+      "partidos": 15,
+      "goles": 6,
+      "asistencias": 0,
+      "penaltis": 1
+    },
+    {
+      "id": 213043,
+      "nombre": "Isaac",
+      "club": "Sevilla FC",
+      "clubId": 559,
+      "escudo": "https://crests.football-data.org/559.png",
+      "partidos": 14,
+      "goles": 5,
+      "asistencias": 2,
+      "penaltis": 0
+    },
+    {
+      "id": 125010,
+      "nombre": "Jude Bellingham",
+      "club": "Real Madrid",
+      "clubId": 86,
+      "escudo": "https://crests.football-data.org/86.png",
+      "partidos": 15,
+      "goles": 5,
+      "asistencias": 4,
+      "penaltis": 0
+    },
+    {
+      "id": 171964,
+      "nombre": "Giuliano Simeone",
+      "club": "Atleti",
+      "clubId": 78,
+      "escudo": "https://crests.football-data.org/78.png",
+      "partidos": 16,
+      "goles": 5,
+      "asistencias": 3,
+      "penaltis": 0
+    },
+    {
+      "id": 180282,
+      "nombre": "Brugui",
+      "club": "Levante",
+      "clubId": 88,
+      "escudo": "https://crests.football-data.org/88.png",
+      "partidos": 14,
+      "goles": 5,
+      "asistencias": 1,
+      "penaltis": 0
+    },
+    {
+      "id": 2294,
+      "nombre": "Álex Berenguer",
+      "club": "Athletic",
+      "clubId": 77,
+      "escudo": "https://crests.football-data.org/77.png",
+      "partidos": 15,
+      "goles": 5,
+      "asistencias": 5,
+      "penaltis": 2
+    },
+    {
+      "id": 8924,
+      "nombre": "Jonathan David",
+      "club": "Atleti",
+      "clubId": 78,
+      "escudo": "https://crests.football-data.org/78.png",
+      "partidos": 13,
+      "goles": 5,
+      "asistencias": 3,
+      "penaltis": 0
+    },
+    {
+      "id": 175941,
+      "nombre": "Abdessamad Ezzalzouli",
+      "club": "Real Betis",
+      "clubId": 90,
+      "escudo": "https://crests.football-data.org/90.png",
+      "partidos": 12,
+      "goles": 5,
+      "asistencias": 0,
+      "penaltis": 0
+    },
+    {
+      "id": 8474,
+      "nombre": "Mariano Díaz",
+      "club": "Alavés",
+      "clubId": 263,
+      "escudo": "https://crests.football-data.org/263.png",
+      "partidos": 15,
+      "goles": 4,
+      "asistencias": 5,
+      "penaltis": 0
+    },
+    {
+      "id": 32312,
+      "nombre": "Álvaro García",
+      "club": "Rayo Vallecano",
+      "clubId": 87,
+      "escudo": "https://crests.football-data.org/87.png",
+      "partidos": 14,
+      "goles": 4,
+      "asistencias": 2,
+      "penaltis": 0
+    },
+    {
+      "id": 274546,
+      "nombre": "Pablo García",
+      "club": "Santander",
+      "clubId": 5335,
+      "escudo": "https://crests.football-data.org/5335.png",
+      "partidos": 14,
+      "goles": 4,
+      "asistencias": 0,
+      "penaltis": 0
+    },
+    {
+      "id": 182319,
+      "nombre": "Orri Oskarsson",
+      "club": "Real Sociedad",
+      "clubId": 92,
+      "escudo": "https://crests.football-data.org/92.png",
+      "partidos": 14,
+      "goles": 4,
+      "asistencias": 0,
+      "penaltis": 0
+    },
+    {
+      "id": 169162,
+      "nombre": "Arda Guler",
+      "club": "Real Madrid",
+      "clubId": 86,
+      "escudo": "https://crests.football-data.org/86.png",
+      "partidos": 16,
+      "goles": 4,
+      "asistencias": 6,
+      "penaltis": 0
+    },
+    {
+      "id": 156746,
+      "nombre": "Iván Romero",
+      "club": "Levante",
+      "clubId": 88,
+      "escudo": "https://crests.football-data.org/88.png",
+      "partidos": 15,
+      "goles": 4,
+      "asistencias": 0,
+      "penaltis": 0
+    },
+    {
+      "id": 133276,
+      "nombre": "Jorge de Frutos",
+      "club": "Rayo Vallecano",
+      "clubId": 87,
+      "escudo": "https://crests.football-data.org/87.png",
+      "partidos": 13,
+      "goles": 4,
+      "asistencias": 2,
+      "penaltis": 0
+    }
+  ],
   "clubes": {
     "81": {
       "id": 81,
@@ -14520,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-07 22:43 UTC",
+      "actualizado": "2026-12-07 23:38 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16293,11 +16624,11 @@
             {
               "competicion": "Primera División",
               "posicion": "Midfield",
-              "apariciones": 0,
+              "apariciones": 14,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
+              "goles": 8,
+              "asistencias": 6,
               "amarillas": 0,
               "rojas": 0,
               "valoracion": null
@@ -16403,11 +16734,11 @@
             {
               "competicion": "Primera División",
               "posicion": "Offence",
-              "apariciones": 0,
+              "apariciones": 15,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
+              "goles": 21,
+              "asistencias": 2,
               "amarillas": 0,
               "rojas": 0,
               "valoracion": null
@@ -16469,11 +16800,11 @@
             {
               "competicion": "Primera División",
               "posicion": "Offence",
-              "apariciones": 0,
+              "apariciones": 15,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
+              "goles": 12,
+              "asistencias": 11,
               "amarillas": 0,
               "rojas": 0,
               "valoracion": null
@@ -16643,7 +16974,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-07 22:43 UTC",
+      "actualizado": "2026-12-07 23:38 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18416,11 +18747,11 @@
             {
               "competicion": "Primera División",
               "posicion": "Midfield",
-              "apariciones": 0,
+              "apariciones": 15,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
+              "goles": 5,
+              "asistencias": 4,
               "amarillas": 0,
               "rojas": 0,
               "valoracion": null
@@ -18438,11 +18769,11 @@
             {
               "competicion": "Primera División",
               "posicion": "Midfield",
-              "apariciones": 0,
+              "apariciones": 16,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
+              "goles": 4,
+              "asistencias": 6,
               "amarillas": 0,
               "rojas": 0,
               "valoracion": null
@@ -18548,11 +18879,11 @@
             {
               "competicion": "Primera División",
               "posicion": "Offence",
-              "apariciones": 0,
+              "apariciones": 16,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
+              "goles": 14,
+              "asistencias": 3,
               "amarillas": 0,
               "rojas": 0,
               "valoracion": null
@@ -18678,7 +19009,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-07 22:43 UTC",
+      "actualizado": "2026-12-07 23:38 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -20209,11 +20540,11 @@
             {
               "competicion": "Primera División",
               "posicion": "Defence",
-              "apariciones": 0,
+              "apariciones": 16,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
+              "goles": 7,
+              "asistencias": 2,
               "amarillas": 0,
               "rojas": 0,
               "valoracion": null
@@ -20495,11 +20826,11 @@
             {
               "competicion": "Primera División",
               "posicion": "Offence",
-              "apariciones": 0,
+              "apariciones": 13,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
+              "goles": 5,
+              "asistencias": 3,
               "amarillas": 0,
               "rojas": 0,
               "valoracion": null
@@ -20583,11 +20914,11 @@
             {
               "competicion": "Primera División",
               "posicion": "Offence",
-              "apariciones": 0,
+              "apariciones": 16,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
+              "goles": 5,
+              "asistencias": 3,
               "amarillas": 0,
               "rojas": 0,
               "valoracion": null
