@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-07 19:54 UTC",
+  "ultima_actualizacion": "2026-12-07 20:47 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -98,8 +98,8 @@
     },
     {
       "rank": 5,
-      "points": 22,
-      "goalsDiff": 0,
+      "points": 25,
+      "goalsDiff": 1,
       "form": "",
       "team": {
         "id": 559,
@@ -108,13 +108,13 @@
         "logo": "https://crests.football-data.org/559.png"
       },
       "all": {
-        "played": 14,
-        "win": 6,
+        "played": 15,
+        "win": 7,
         "draw": 4,
         "lose": 4,
         "goals": {
-          "for": 22,
-          "against": 22
+          "for": 24,
+          "against": 23
         }
       }
     },
@@ -429,7 +429,7 @@
     {
       "rank": 20,
       "points": 5,
-      "goalsDiff": -16,
+      "goalsDiff": -17,
       "form": "",
       "team": {
         "id": 84,
@@ -438,13 +438,13 @@
         "logo": "https://crests.football-data.org/84.png"
       },
       "all": {
-        "played": 14,
+        "played": 15,
         "win": 0,
         "draw": 5,
-        "lose": 9,
+        "lose": 10,
         "goals": {
-          "for": 12,
-          "against": 28
+          "for": 13,
+          "against": 30
         }
       }
     }
@@ -6006,8 +6006,8 @@
         "date": "2026-12-07T20:00:00Z",
         "arbitro": "Francisco Hernández Maeso",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "LIVE",
+          "elapsed": 55
         }
       },
       "league": {
@@ -6029,8 +6029,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "halftime": {
         "home": null,
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-07 19:53 UTC",
+      "actualizado": "2026-12-07 20:46 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16974,7 +16974,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-07 19:54 UTC",
+      "actualizado": "2026-12-07 20:46 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19009,7 +19009,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-07 19:54 UTC",
+      "actualizado": "2026-12-07 20:47 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
