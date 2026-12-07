@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-07 20:47 UTC",
+  "ultima_actualizacion": "2026-12-07 21:42 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -99,7 +99,7 @@
     {
       "rank": 5,
       "points": 25,
-      "goalsDiff": 1,
+      "goalsDiff": 3,
       "form": "",
       "team": {
         "id": 559,
@@ -113,7 +113,7 @@
         "draw": 4,
         "lose": 4,
         "goals": {
-          "for": 24,
+          "for": 26,
           "against": 23
         }
       }
@@ -429,7 +429,7 @@
     {
       "rank": 20,
       "points": 5,
-      "goalsDiff": -17,
+      "goalsDiff": -19,
       "form": "",
       "team": {
         "id": 84,
@@ -444,7 +444,7 @@
         "lose": 10,
         "goals": {
           "for": 13,
-          "against": 30
+          "against": 32
         }
       }
     }
@@ -6029,12 +6029,12 @@
         }
       },
       "goals": {
-        "home": 2,
+        "home": 4,
         "away": 1
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       }
     },
     {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-07 20:46 UTC",
+      "actualizado": "2026-12-07 21:42 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16974,7 +16974,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-07 20:46 UTC",
+      "actualizado": "2026-12-07 21:42 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19009,7 +19009,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-07 20:47 UTC",
+      "actualizado": "2026-12-07 21:42 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
