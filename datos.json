@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-08 17:43 UTC",
+  "ultima_actualizacion": "2026-12-08 18:35 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-08 17:43 UTC",
+      "actualizado": "2026-12-08 18:34 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16854,116 +16854,6 @@
               "valoracion": null
             }
           ]
-        },
-        {
-          "id": 304326,
-          "nombre": "Òscar Gistau",
-          "edad": 18,
-          "nacionalidad": "Spain",
-          "foto": "",
-          "temporada_stats": 2026,
-          "estadisticas_competiciones": [
-            {
-              "competicion": "Primera División",
-              "posicion": "-",
-              "apariciones": 0,
-              "titularidades": 0,
-              "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
-              "amarillas": 0,
-              "rojas": 0,
-              "valoracion": null
-            }
-          ]
-        },
-        {
-          "id": 302801,
-          "nombre": "Ebrima Tunkara",
-          "edad": 16,
-          "nacionalidad": "Spain",
-          "foto": "",
-          "temporada_stats": 2026,
-          "estadisticas_competiciones": [
-            {
-              "competicion": "Primera División",
-              "posicion": "-",
-              "apariciones": 0,
-              "titularidades": 0,
-              "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
-              "amarillas": 0,
-              "rojas": 0,
-              "valoracion": null
-            }
-          ]
-        },
-        {
-          "id": 302641,
-          "nombre": "Orian Goren",
-          "edad": 17,
-          "nacionalidad": "Israel",
-          "foto": "",
-          "temporada_stats": 2026,
-          "estadisticas_competiciones": [
-            {
-              "competicion": "Primera División",
-              "posicion": "-",
-              "apariciones": 0,
-              "titularidades": 0,
-              "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
-              "amarillas": 0,
-              "rojas": 0,
-              "valoracion": null
-            }
-          ]
-        },
-        {
-          "id": 302538,
-          "nombre": "Álex Campos",
-          "edad": 18,
-          "nacionalidad": "Spain",
-          "foto": "",
-          "temporada_stats": 2026,
-          "estadisticas_competiciones": [
-            {
-              "competicion": "Primera División",
-              "posicion": "-",
-              "apariciones": 0,
-              "titularidades": 0,
-              "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
-              "amarillas": 0,
-              "rojas": 0,
-              "valoracion": null
-            }
-          ]
-        },
-        {
-          "id": 301129,
-          "nombre": "Iker Rodríguez",
-          "edad": 18,
-          "nacionalidad": "Spain",
-          "foto": "",
-          "temporada_stats": 2026,
-          "estadisticas_competiciones": [
-            {
-              "competicion": "Primera División",
-              "posicion": "-",
-              "apariciones": 0,
-              "titularidades": 0,
-              "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
-              "amarillas": 0,
-              "rojas": 0,
-              "valoracion": null
-            }
-          ]
         }
       ]
     },
@@ -16974,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-08 17:43 UTC",
+      "actualizado": "2026-12-08 18:35 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18803,28 +18693,6 @@
           ]
         },
         {
-          "id": 289908,
-          "nombre": "Jorge Cestero",
-          "edad": 20,
-          "nacionalidad": "Spain",
-          "foto": "",
-          "temporada_stats": 2026,
-          "estadisticas_competiciones": [
-            {
-              "competicion": "Primera División",
-              "posicion": "Midfield",
-              "apariciones": 0,
-              "titularidades": 0,
-              "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
-              "amarillas": 0,
-              "rojas": 0,
-              "valoracion": null
-            }
-          ]
-        },
-        {
           "id": 1324,
           "nombre": "Rodrygo",
           "edad": 25,
@@ -18977,28 +18845,6 @@
               "valoracion": null
             }
           ]
-        },
-        {
-          "id": 302640,
-          "nombre": "Ilya Voloshyn",
-          "edad": 19,
-          "nacionalidad": "Ukraine",
-          "foto": "",
-          "temporada_stats": 2026,
-          "estadisticas_competiciones": [
-            {
-              "competicion": "Primera División",
-              "posicion": "-",
-              "apariciones": 0,
-              "titularidades": 0,
-              "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
-              "amarillas": 0,
-              "rojas": 0,
-              "valoracion": null
-            }
-          ]
         }
       ]
     },
@@ -19009,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-08 17:43 UTC",
+      "actualizado": "2026-12-08 18:35 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -20750,6 +20596,28 @@
           ]
         },
         {
+          "id": 177509,
+          "nombre": "Pablo Barrios",
+          "edad": 23,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
           "id": 189617,
           "nombre": "Rodrigo Mendoza",
           "edad": 21,
@@ -20929,28 +20797,6 @@
           "id": 172828,
           "nombre": "Arnau Ortiz",
           "edad": 25,
-          "nacionalidad": "Spain",
-          "foto": "",
-          "temporada_stats": 2026,
-          "estadisticas_competiciones": [
-            {
-              "competicion": "Primera División",
-              "posicion": "Offence",
-              "apariciones": 0,
-              "titularidades": 0,
-              "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
-              "amarillas": 0,
-              "rojas": 0,
-              "valoracion": null
-            }
-          ]
-        },
-        {
-          "id": 175937,
-          "nombre": "Carlos Martin",
-          "edad": 24,
           "nacionalidad": "Spain",
           "foto": "",
           "temporada_stats": 2026,
