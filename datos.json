@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-09 18:44 UTC",
+  "ultima_actualizacion": "2026-12-09 19:53 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -120,6 +120,28 @@
     },
     {
       "rank": 6,
+      "points": 23,
+      "goalsDiff": 6,
+      "form": "",
+      "team": {
+        "id": 77,
+        "name": "Athletic",
+        "fullName": "Athletic Club",
+        "logo": "https://crests.football-data.org/77.png"
+      },
+      "all": {
+        "played": 15,
+        "win": 6,
+        "draw": 5,
+        "lose": 4,
+        "goals": {
+          "for": 22,
+          "against": 16
+        }
+      }
+    },
+    {
+      "rank": 7,
       "points": 22,
       "goalsDiff": -8,
       "form": "",
@@ -141,7 +163,7 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "points": 21,
       "goalsDiff": 4,
       "form": "",
@@ -159,28 +181,6 @@
         "goals": {
           "for": 24,
           "against": 20
-        }
-      }
-    },
-    {
-      "rank": 8,
-      "points": 20,
-      "goalsDiff": 4,
-      "form": "",
-      "team": {
-        "id": 77,
-        "name": "Athletic",
-        "fullName": "Athletic Club",
-        "logo": "https://crests.football-data.org/77.png"
-      },
-      "all": {
-        "played": 14,
-        "win": 5,
-        "draw": 5,
-        "lose": 4,
-        "goals": {
-          "for": 20,
-          "against": 16
         }
       }
     },
@@ -275,7 +275,7 @@
     {
       "rank": 13,
       "points": 18,
-      "goalsDiff": -5,
+      "goalsDiff": -7,
       "form": "",
       "team": {
         "id": 87,
@@ -284,13 +284,13 @@
         "logo": "https://crests.football-data.org/87.png"
       },
       "all": {
-        "played": 14,
+        "played": 15,
         "win": 5,
         "draw": 3,
-        "lose": 6,
+        "lose": 7,
         "goals": {
           "for": 18,
-          "against": 23
+          "against": 25
         }
       }
     },
@@ -6043,8 +6043,8 @@
         "date": "2026-12-09T19:00:00Z",
         "arbitro": "José Sánchez Martínez",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "LIVE",
+          "elapsed": 55
         }
       },
       "league": {
@@ -6067,11 +6067,11 @@
       },
       "goals": {
         "home": 0,
-        "away": 0
+        "away": 2
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       }
     },
     {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-09 18:44 UTC",
+      "actualizado": "2026-12-09 19:52 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-09 18:44 UTC",
+      "actualizado": "2026-12-09 19:52 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-09 18:44 UTC",
+      "actualizado": "2026-12-09 19:53 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
