@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-09 19:53 UTC",
+  "ultima_actualizacion": "2026-12-09 20:56 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -121,7 +121,7 @@
     {
       "rank": 6,
       "points": 23,
-      "goalsDiff": 6,
+      "goalsDiff": 9,
       "form": "",
       "team": {
         "id": 77,
@@ -135,7 +135,7 @@
         "draw": 5,
         "lose": 4,
         "goals": {
-          "for": 22,
+          "for": 25,
           "against": 16
         }
       }
@@ -275,7 +275,7 @@
     {
       "rank": 13,
       "points": 18,
-      "goalsDiff": -7,
+      "goalsDiff": -10,
       "form": "",
       "team": {
         "id": 87,
@@ -290,7 +290,7 @@
         "lose": 7,
         "goals": {
           "for": 18,
-          "against": 25
+          "against": 28
         }
       }
     },
@@ -6043,8 +6043,8 @@
         "date": "2026-12-09T19:00:00Z",
         "arbitro": "José Sánchez Martínez",
         "status": {
-          "short": "LIVE",
-          "elapsed": 55
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6067,7 +6067,7 @@
       },
       "goals": {
         "home": 0,
-        "away": 2
+        "away": 5
       },
       "halftime": {
         "home": 0,
@@ -14689,6 +14689,17 @@
       "penaltis": 1
     },
     {
+      "id": 2294,
+      "nombre": "Álex Berenguer",
+      "club": "Athletic",
+      "clubId": 77,
+      "escudo": "https://crests.football-data.org/77.png",
+      "partidos": 15,
+      "goles": 6,
+      "asistencias": 6,
+      "penaltis": 2
+    },
+    {
       "id": 213043,
       "nombre": "Isaac",
       "club": "Sevilla FC",
@@ -14731,17 +14742,6 @@
       "goles": 5,
       "asistencias": 1,
       "penaltis": 0
-    },
-    {
-      "id": 2294,
-      "nombre": "Álex Berenguer",
-      "club": "Athletic",
-      "clubId": 77,
-      "escudo": "https://crests.football-data.org/77.png",
-      "partidos": 15,
-      "goles": 5,
-      "asistencias": 5,
-      "penaltis": 2
     },
     {
       "id": 8924,
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-09 19:52 UTC",
+      "actualizado": "2026-12-09 20:55 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-09 19:52 UTC",
+      "actualizado": "2026-12-09 20:55 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-09 19:53 UTC",
+      "actualizado": "2026-12-09 20:56 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
