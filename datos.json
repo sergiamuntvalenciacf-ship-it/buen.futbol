@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-11 21:55 UTC",
+  "ultima_actualizacion": "2026-12-11 22:55 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -6080,8 +6080,8 @@
         "date": "2026-12-11T20:00:00Z",
         "arbitro": "Jon González Esteban",
         "status": {
-          "short": "LIVE",
-          "elapsed": 55
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-11 21:55 UTC",
+      "actualizado": "2026-12-11 22:55 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-11 21:55 UTC",
+      "actualizado": "2026-12-11 22:55 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-11 21:55 UTC",
+      "actualizado": "2026-12-11 22:55 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
