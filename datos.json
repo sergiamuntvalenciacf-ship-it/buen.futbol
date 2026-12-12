@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-12 17:43 UTC",
+  "ultima_actualizacion": "2026-12-12 18:35 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -10,8 +10,8 @@
   "clasificacion": [
     {
       "rank": 1,
-      "points": 46,
-      "goalsDiff": 44,
+      "points": 48,
+      "goalsDiff": 47,
       "form": "",
       "team": {
         "id": 81,
@@ -21,11 +21,11 @@
       },
       "all": {
         "played": 17,
-        "win": 15,
-        "draw": 1,
+        "win": 16,
+        "draw": 0,
         "lose": 1,
         "goals": {
-          "for": 62,
+          "for": 65,
           "against": 18
         }
       }
@@ -428,8 +428,8 @@
     },
     {
       "rank": 20,
-      "points": 6,
-      "goalsDiff": -21,
+      "points": 5,
+      "goalsDiff": -24,
       "form": "",
       "team": {
         "id": 84,
@@ -440,11 +440,11 @@
       "all": {
         "played": 16,
         "win": 0,
-        "draw": 6,
-        "lose": 10,
+        "draw": 5,
+        "lose": 11,
         "goals": {
           "for": 13,
-          "against": 34
+          "against": 37
         }
       }
     }
@@ -6215,18 +6215,18 @@
       },
       "goals": {
         "home": 0,
-        "away": 0
+        "away": 3
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 3
       }
     },
     {
       "fixture": {
         "id": 564785,
         "date": "2026-12-12T20:00:00Z",
-        "arbitro": "",
+        "arbitro": "Miguel Ortiz Arias",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -14519,9 +14519,9 @@
       "clubId": 81,
       "escudo": "https://crests.football-data.org/81.png",
       "partidos": 16,
-      "goles": 21,
-      "asistencias": 2,
-      "penaltis": 4
+      "goles": 22,
+      "asistencias": 3,
+      "penaltis": 5
     },
     {
       "id": 3374,
@@ -14557,6 +14557,17 @@
       "penaltis": 1
     },
     {
+      "id": 214533,
+      "nombre": "Fermín López",
+      "club": "Barça",
+      "clubId": 81,
+      "escudo": "https://crests.football-data.org/81.png",
+      "partidos": 15,
+      "goles": 10,
+      "asistencias": 6,
+      "penaltis": 0
+    },
+    {
       "id": 2237,
       "nombre": "Ante Budimir",
       "club": "Osasuna",
@@ -14576,17 +14587,6 @@
       "partidos": 15,
       "goles": 8,
       "asistencias": 0,
-      "penaltis": 0
-    },
-    {
-      "id": 214533,
-      "nombre": "Fermín López",
-      "club": "Barça",
-      "clubId": 81,
-      "escudo": "https://crests.football-data.org/81.png",
-      "partidos": 15,
-      "goles": 8,
-      "asistencias": 6,
       "penaltis": 0
     },
     {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 17:43 UTC",
+      "actualizado": "2026-12-12 18:35 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -15475,11 +15475,11 @@
           },
           "goals": {
             "home": 0,
-            "away": 0
+            "away": 3
           },
           "halftime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 3
           }
         },
         {
@@ -16627,7 +16627,7 @@
               "apariciones": 15,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 8,
+              "goles": 10,
               "asistencias": 6,
               "amarillas": 0,
               "rojas": 0,
@@ -16737,8 +16737,8 @@
               "apariciones": 16,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 21,
-              "asistencias": 2,
+              "goles": 22,
+              "asistencias": 3,
               "amarillas": 0,
               "rojas": 0,
               "valoracion": null
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 17:43 UTC",
+      "actualizado": "2026-12-12 18:35 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 17:43 UTC",
+      "actualizado": "2026-12-12 18:35 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
