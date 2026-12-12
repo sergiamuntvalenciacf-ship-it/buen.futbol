@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-12 12:10 UTC",
+  "ultima_actualizacion": "2026-12-12 13:25 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -187,7 +187,7 @@
     {
       "rank": 9,
       "points": 20,
-      "goalsDiff": 1,
+      "goalsDiff": 0,
       "form": "",
       "team": {
         "id": 263,
@@ -196,13 +196,13 @@
         "logo": "https://crests.football-data.org/263.png"
       },
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 5,
         "draw": 5,
-        "lose": 5,
+        "lose": 6,
         "goals": {
           "for": 22,
-          "against": 21
+          "against": 22
         }
       }
     },
@@ -340,6 +340,28 @@
     },
     {
       "rank": 16,
+      "points": 15,
+      "goalsDiff": -7,
+      "form": "",
+      "team": {
+        "id": 88,
+        "name": "Levante",
+        "fullName": "Levante UD",
+        "logo": "https://crests.football-data.org/88.png"
+      },
+      "all": {
+        "played": 16,
+        "win": 3,
+        "draw": 6,
+        "lose": 7,
+        "goals": {
+          "for": 20,
+          "against": 27
+        }
+      }
+    },
+    {
+      "rank": 17,
       "points": 13,
       "goalsDiff": -5,
       "form": "",
@@ -361,7 +383,7 @@
       }
     },
     {
-      "rank": 17,
+      "rank": 18,
       "points": 13,
       "goalsDiff": -16,
       "form": "",
@@ -379,28 +401,6 @@
         "goals": {
           "for": 8,
           "against": 24
-        }
-      }
-    },
-    {
-      "rank": 18,
-      "points": 12,
-      "goalsDiff": -8,
-      "form": "",
-      "team": {
-        "id": 88,
-        "name": "Levante",
-        "fullName": "Levante UD",
-        "logo": "https://crests.football-data.org/88.png"
-      },
-      "all": {
-        "played": 15,
-        "win": 2,
-        "draw": 6,
-        "lose": 7,
-        "goals": {
-          "for": 19,
-          "against": 27
         }
       }
     },
@@ -6117,8 +6117,8 @@
         "date": "2026-12-12T13:00:00Z",
         "arbitro": "Mateo Busquets Ferrer",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "LIVE",
+          "elapsed": 55
         }
       },
       "league": {
@@ -6140,8 +6140,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "halftime": {
         "home": null,
@@ -6152,7 +6152,7 @@
       "fixture": {
         "id": 564784,
         "date": "2026-12-12T15:15:00Z",
-        "arbitro": "",
+        "arbitro": "Javier Alberola Rojas",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 12:09 UTC",
+      "actualizado": "2026-12-12 13:25 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 12:10 UTC",
+      "actualizado": "2026-12-12 13:25 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 12:10 UTC",
+      "actualizado": "2026-12-12 13:25 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
