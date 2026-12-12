@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-12 16:43 UTC",
+  "ultima_actualizacion": "2026-12-12 17:43 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -10,7 +10,7 @@
   "clasificacion": [
     {
       "rank": 1,
-      "points": 45,
+      "points": 46,
       "goalsDiff": 44,
       "form": "",
       "team": {
@@ -20,9 +20,9 @@
         "logo": "https://crests.football-data.org/81.png"
       },
       "all": {
-        "played": 16,
+        "played": 17,
         "win": 15,
-        "draw": 0,
+        "draw": 1,
         "lose": 1,
         "goals": {
           "for": 62,
@@ -121,7 +121,7 @@
     {
       "rank": 6,
       "points": 24,
-      "goalsDiff": 5,
+      "goalsDiff": 6,
       "form": "",
       "team": {
         "id": 94,
@@ -135,7 +135,7 @@
         "draw": 3,
         "lose": 6,
         "goals": {
-          "for": 25,
+          "for": 26,
           "against": 20
         }
       }
@@ -275,7 +275,7 @@
     {
       "rank": 13,
       "points": 18,
-      "goalsDiff": -11,
+      "goalsDiff": -12,
       "form": "",
       "team": {
         "id": 87,
@@ -290,7 +290,7 @@
         "lose": 8,
         "goals": {
           "for": 18,
-          "against": 29
+          "against": 30
         }
       }
     },
@@ -428,7 +428,7 @@
     },
     {
       "rank": 20,
-      "points": 5,
+      "points": 6,
       "goalsDiff": -21,
       "form": "",
       "team": {
@@ -438,9 +438,9 @@
         "logo": "https://crests.football-data.org/84.png"
       },
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 0,
-        "draw": 5,
+        "draw": 6,
         "lose": 10,
         "goals": {
           "for": 13,
@@ -6080,8 +6080,8 @@
         "date": "2026-12-11T20:00:00Z",
         "arbitro": "Jon González Esteban",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6103,12 +6103,12 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
@@ -6154,8 +6154,8 @@
         "date": "2026-12-12T15:15:00Z",
         "arbitro": "Javier Alberola Rojas",
         "status": {
-          "short": "LIVE",
-          "elapsed": 55
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6177,7 +6177,7 @@
         }
       },
       "goals": {
-        "home": 1,
+        "home": 2,
         "away": 0
       },
       "halftime": {
@@ -6191,8 +6191,8 @@
         "date": "2026-12-12T17:30:00Z",
         "arbitro": "Miguel Sesma Espinosa",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "LIVE",
+          "elapsed": 55
         }
       },
       "league": {
@@ -6214,8 +6214,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "halftime": {
         "home": null,
@@ -14639,7 +14639,7 @@
       "club": "Málaga",
       "clubId": 84,
       "escudo": "https://crests.football-data.org/84.png",
-      "partidos": 11,
+      "partidos": 12,
       "goles": 7,
       "asistencias": 1,
       "penaltis": 0
@@ -14799,6 +14799,17 @@
       "penaltis": 0
     },
     {
+      "id": 633,
+      "nombre": "Pape Gueye",
+      "club": "Villarreal",
+      "clubId": 94,
+      "escudo": "https://crests.football-data.org/94.png",
+      "partidos": 15,
+      "goles": 4,
+      "asistencias": 1,
+      "penaltis": 1
+    },
+    {
       "id": 274546,
       "nombre": "Pablo García",
       "club": "Santander",
@@ -14830,17 +14841,6 @@
       "goles": 4,
       "asistencias": 6,
       "penaltis": 0
-    },
-    {
-      "id": 156746,
-      "nombre": "Iván Romero",
-      "club": "Levante",
-      "clubId": 88,
-      "escudo": "https://crests.football-data.org/88.png",
-      "partidos": 16,
-      "goles": 4,
-      "asistencias": 0,
-      "penaltis": 0
     }
   ],
   "clubes": {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 16:43 UTC",
+      "actualizado": "2026-12-12 17:43 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -15451,8 +15451,8 @@
             "date": "2026-12-12T17:30:00Z",
             "arbitro": "Miguel Sesma Espinosa",
             "status": {
-              "short": "NS",
-              "elapsed": 0
+              "short": "LIVE",
+              "elapsed": 55
             }
           },
           "league": {
@@ -15474,8 +15474,8 @@
             }
           },
           "goals": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           },
           "halftime": {
             "home": null,
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 16:43 UTC",
+      "actualizado": "2026-12-12 17:43 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 16:43 UTC",
+      "actualizado": "2026-12-12 17:43 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
