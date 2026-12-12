@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-12 15:43 UTC",
+  "ultima_actualizacion": "2026-12-12 16:43 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -6181,8 +6181,8 @@
         "away": 0
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
@@ -14518,7 +14518,7 @@
       "club": "Barça",
       "clubId": 81,
       "escudo": "https://crests.football-data.org/81.png",
-      "partidos": 15,
+      "partidos": 16,
       "goles": 21,
       "asistencias": 2,
       "penaltis": 4
@@ -14584,7 +14584,7 @@
       "club": "Barça",
       "clubId": 81,
       "escudo": "https://crests.football-data.org/81.png",
-      "partidos": 14,
+      "partidos": 15,
       "goles": 8,
       "asistencias": 6,
       "penaltis": 0
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 15:42 UTC",
+      "actualizado": "2026-12-12 16:43 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16624,7 +16624,7 @@
             {
               "competicion": "Primera División",
               "posicion": "Midfield",
-              "apariciones": 14,
+              "apariciones": 15,
               "titularidades": 0,
               "minutos": 0,
               "goles": 8,
@@ -16734,7 +16734,7 @@
             {
               "competicion": "Primera División",
               "posicion": "Offence",
-              "apariciones": 15,
+              "apariciones": 16,
               "titularidades": 0,
               "minutos": 0,
               "goles": 21,
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 15:43 UTC",
+      "actualizado": "2026-12-12 16:43 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 15:43 UTC",
+      "actualizado": "2026-12-12 16:43 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
