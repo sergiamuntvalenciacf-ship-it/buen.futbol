@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-12 18:35 UTC",
+  "ultima_actualizacion": "2026-12-12 19:53 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -11,7 +11,7 @@
     {
       "rank": 1,
       "points": 48,
-      "goalsDiff": 47,
+      "goalsDiff": 50,
       "form": "",
       "team": {
         "id": 81,
@@ -25,7 +25,7 @@
         "draw": 0,
         "lose": 1,
         "goals": {
-          "for": 65,
+          "for": 68,
           "against": 18
         }
       }
@@ -429,7 +429,7 @@
     {
       "rank": 20,
       "points": 5,
-      "goalsDiff": -24,
+      "goalsDiff": -27,
       "form": "",
       "team": {
         "id": 84,
@@ -444,7 +444,7 @@
         "lose": 11,
         "goals": {
           "for": 13,
-          "against": 37
+          "against": 40
         }
       }
     }
@@ -6080,8 +6080,8 @@
         "date": "2026-12-11T20:00:00Z",
         "arbitro": "Jon González Esteban",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6103,12 +6103,12 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 0,
-        "away": 0
+        "home": null,
+        "away": null
       }
     },
     {
@@ -6191,8 +6191,8 @@
         "date": "2026-12-12T17:30:00Z",
         "arbitro": "Miguel Sesma Espinosa",
         "status": {
-          "short": "LIVE",
-          "elapsed": 55
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6215,7 +6215,7 @@
       },
       "goals": {
         "home": 0,
-        "away": 3
+        "away": 6
       },
       "halftime": {
         "home": 0,
@@ -14540,7 +14540,7 @@
       "club": "Santander",
       "clubId": 5335,
       "escudo": "https://crests.football-data.org/5335.png",
-      "partidos": 15,
+      "partidos": 16,
       "goles": 12,
       "asistencias": 0,
       "penaltis": 0
@@ -14755,12 +14755,23 @@
       "penaltis": 0
     },
     {
+      "id": 3236,
+      "nombre": "Gabriel Jesus",
+      "club": "Barça",
+      "clubId": 81,
+      "escudo": "https://crests.football-data.org/81.png",
+      "partidos": 14,
+      "goles": 5,
+      "asistencias": 1,
+      "penaltis": 0
+    },
+    {
       "id": 175941,
       "nombre": "Abdessamad Ezzalzouli",
       "club": "Real Betis",
       "clubId": 90,
       "escudo": "https://crests.football-data.org/90.png",
-      "partidos": 12,
+      "partidos": 13,
       "goles": 5,
       "asistencias": 0,
       "penaltis": 0
@@ -14830,17 +14841,6 @@
       "goles": 4,
       "asistencias": 0,
       "penaltis": 0
-    },
-    {
-      "id": 169162,
-      "nombre": "Arda Guler",
-      "club": "Real Madrid",
-      "clubId": 86,
-      "escudo": "https://crests.football-data.org/86.png",
-      "partidos": 16,
-      "goles": 4,
-      "asistencias": 6,
-      "penaltis": 0
     }
   ],
   "clubes": {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 18:35 UTC",
+      "actualizado": "2026-12-12 19:53 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -15451,8 +15451,8 @@
             "date": "2026-12-12T17:30:00Z",
             "arbitro": "Miguel Sesma Espinosa",
             "status": {
-              "short": "LIVE",
-              "elapsed": 55
+              "short": "FT",
+              "elapsed": 90
             }
           },
           "league": {
@@ -15475,7 +15475,7 @@
           },
           "goals": {
             "home": 0,
-            "away": 3
+            "away": 6
           },
           "halftime": {
             "home": 0,
@@ -16690,11 +16690,11 @@
             {
               "competicion": "Primera División",
               "posicion": "Offence",
-              "apariciones": 0,
+              "apariciones": 14,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
+              "goles": 5,
+              "asistencias": 1,
               "amarillas": 0,
               "rojas": 0,
               "valoracion": null
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 18:35 UTC",
+      "actualizado": "2026-12-12 19:53 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18659,11 +18659,11 @@
             {
               "competicion": "Primera División",
               "posicion": "Midfield",
-              "apariciones": 16,
+              "apariciones": 0,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 4,
-              "asistencias": 6,
+              "goles": 0,
+              "asistencias": 0,
               "amarillas": 0,
               "rojas": 0,
               "valoracion": null
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 18:35 UTC",
+      "actualizado": "2026-12-12 19:53 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
