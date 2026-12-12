@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-12 11:05 UTC",
+  "ultima_actualizacion": "2026-12-12 12:10 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -14628,7 +14628,7 @@
       "club": "Alavés",
       "clubId": 263,
       "escudo": "https://crests.football-data.org/263.png",
-      "partidos": 14,
+      "partidos": 15,
       "goles": 7,
       "asistencias": 1,
       "penaltis": 2
@@ -14738,7 +14738,7 @@
       "club": "Levante",
       "clubId": 88,
       "escudo": "https://crests.football-data.org/88.png",
-      "partidos": 14,
+      "partidos": 15,
       "goles": 5,
       "asistencias": 1,
       "penaltis": 0
@@ -14771,7 +14771,7 @@
       "club": "Alavés",
       "clubId": 263,
       "escudo": "https://crests.football-data.org/263.png",
-      "partidos": 15,
+      "partidos": 16,
       "goles": 4,
       "asistencias": 5,
       "penaltis": 0
@@ -14826,7 +14826,7 @@
       "club": "Levante",
       "clubId": 88,
       "escudo": "https://crests.football-data.org/88.png",
-      "partidos": 15,
+      "partidos": 16,
       "goles": 4,
       "asistencias": 0,
       "penaltis": 0
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 11:04 UTC",
+      "actualizado": "2026-12-12 12:09 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 11:05 UTC",
+      "actualizado": "2026-12-12 12:10 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 11:05 UTC",
+      "actualizado": "2026-12-12 12:10 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
