@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-12 19:53 UTC",
+  "ultima_actualizacion": "2026-12-12 20:51 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -77,7 +77,7 @@
     {
       "rank": 4,
       "points": 30,
-      "goalsDiff": 5,
+      "goalsDiff": 4,
       "form": "",
       "team": {
         "id": 90,
@@ -86,13 +86,13 @@
         "logo": "https://crests.football-data.org/90.png"
       },
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 9,
         "draw": 3,
-        "lose": 3,
+        "lose": 4,
         "goals": {
           "for": 27,
-          "against": 22
+          "against": 23
         }
       }
     },
@@ -164,6 +164,28 @@
     },
     {
       "rank": 8,
+      "points": 23,
+      "goalsDiff": -10,
+      "form": "",
+      "team": {
+        "id": 5335,
+        "name": "Santander",
+        "fullName": "Real Racing Club de Santander",
+        "logo": "https://crests.football-data.org/5335.png"
+      },
+      "all": {
+        "played": 16,
+        "win": 7,
+        "draw": 2,
+        "lose": 7,
+        "goals": {
+          "for": 25,
+          "against": 35
+        }
+      }
+    },
+    {
+      "rank": 9,
       "points": 22,
       "goalsDiff": -8,
       "form": "",
@@ -185,7 +207,7 @@
       }
     },
     {
-      "rank": 9,
+      "rank": 10,
       "points": 21,
       "goalsDiff": 1,
       "form": "",
@@ -203,28 +225,6 @@
         "goals": {
           "for": 25,
           "against": 24
-        }
-      }
-    },
-    {
-      "rank": 10,
-      "points": 20,
-      "goalsDiff": -11,
-      "form": "",
-      "team": {
-        "id": 5335,
-        "name": "Santander",
-        "fullName": "Real Racing Club de Santander",
-        "logo": "https://crests.football-data.org/5335.png"
-      },
-      "all": {
-        "played": 15,
-        "win": 6,
-        "draw": 2,
-        "lose": 7,
-        "goals": {
-          "for": 24,
-          "against": 35
         }
       }
     },
@@ -6228,8 +6228,8 @@
         "date": "2026-12-12T20:00:00Z",
         "arbitro": "Miguel Ortiz Arias",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "LIVE",
+          "elapsed": 55
         }
       },
       "league": {
@@ -6251,8 +6251,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "halftime": {
         "home": null,
@@ -14541,7 +14541,7 @@
       "clubId": 5335,
       "escudo": "https://crests.football-data.org/5335.png",
       "partidos": 16,
-      "goles": 12,
+      "goles": 13,
       "asistencias": 0,
       "penaltis": 0
     },
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 19:53 UTC",
+      "actualizado": "2026-12-12 20:51 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 19:53 UTC",
+      "actualizado": "2026-12-12 20:51 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-12 19:53 UTC",
+      "actualizado": "2026-12-12 20:51 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
