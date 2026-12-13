@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-13 15:54 UTC",
+  "ultima_actualizacion": "2026-12-13 16:52 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -6329,8 +6329,8 @@
         "away": 0
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
@@ -14672,7 +14672,7 @@
       "club": "Real Sociedad",
       "clubId": 92,
       "escudo": "https://crests.football-data.org/92.png",
-      "partidos": 16,
+      "partidos": 17,
       "goles": 6,
       "asistencias": 0,
       "penaltis": 0
@@ -14837,7 +14837,7 @@
       "club": "Real Sociedad",
       "clubId": 92,
       "escudo": "https://crests.football-data.org/92.png",
-      "partidos": 14,
+      "partidos": 15,
       "goles": 4,
       "asistencias": 0,
       "penaltis": 0
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 15:54 UTC",
+      "actualizado": "2026-12-13 16:52 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 15:54 UTC",
+      "actualizado": "2026-12-13 16:52 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 15:54 UTC",
+      "actualizado": "2026-12-13 16:52 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
