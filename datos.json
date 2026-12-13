@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-13 18:46 UTC",
+  "ultima_actualizacion": "2026-12-13 20:00 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -32,7 +32,7 @@
     },
     {
       "rank": 2,
-      "points": 37,
+      "points": 38,
       "goalsDiff": 25,
       "form": "",
       "team": {
@@ -42,9 +42,9 @@
         "logo": "https://crests.football-data.org/86.png"
       },
       "all": {
-        "played": 16,
+        "played": 17,
         "win": 12,
-        "draw": 1,
+        "draw": 2,
         "lose": 3,
         "goals": {
           "for": 39,
@@ -121,7 +121,7 @@
     {
       "rank": 6,
       "points": 25,
-      "goalsDiff": -7,
+      "goalsDiff": -6,
       "form": "",
       "team": {
         "id": 92,
@@ -135,7 +135,7 @@
         "draw": 1,
         "lose": 8,
         "goals": {
-          "for": 27,
+          "for": 28,
           "against": 34
         }
       }
@@ -230,6 +230,28 @@
     },
     {
       "rank": 11,
+      "points": 20,
+      "goalsDiff": -8,
+      "form": "",
+      "team": {
+        "id": 79,
+        "name": "Osasuna",
+        "fullName": "CA Osasuna",
+        "logo": "https://crests.football-data.org/79.png"
+      },
+      "all": {
+        "played": 16,
+        "win": 5,
+        "draw": 5,
+        "lose": 6,
+        "goals": {
+          "for": 16,
+          "against": 24
+        }
+      }
+    },
+    {
+      "rank": 12,
       "points": 19,
       "goalsDiff": -4,
       "form": "",
@@ -246,28 +268,6 @@
         "lose": 5,
         "goals": {
           "for": 20,
-          "against": 24
-        }
-      }
-    },
-    {
-      "rank": 12,
-      "points": 19,
-      "goalsDiff": -8,
-      "form": "",
-      "team": {
-        "id": 79,
-        "name": "Osasuna",
-        "fullName": "CA Osasuna",
-        "logo": "https://crests.football-data.org/79.png"
-      },
-      "all": {
-        "played": 15,
-        "win": 5,
-        "draw": 4,
-        "lose": 6,
-        "goals": {
-          "for": 16,
           "against": 24
         }
       }
@@ -385,7 +385,7 @@
     {
       "rank": 18,
       "points": 13,
-      "goalsDiff": -17,
+      "goalsDiff": -18,
       "form": "",
       "team": {
         "id": 82,
@@ -400,7 +400,7 @@
         "lose": 9,
         "goals": {
           "for": 8,
-          "against": 25
+          "against": 26
         }
       }
     },
@@ -6339,8 +6339,8 @@
         "date": "2026-12-13T17:30:00Z",
         "arbitro": "Luis Bestard Servera",
         "status": {
-          "short": "LIVE",
-          "elapsed": 55
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6362,7 +6362,7 @@
         }
       },
       "goals": {
-        "home": 1,
+        "home": 2,
         "away": 0
       },
       "halftime": {
@@ -14529,7 +14529,7 @@
       "club": "Real Madrid",
       "clubId": 86,
       "escudo": "https://crests.football-data.org/86.png",
-      "partidos": 16,
+      "partidos": 17,
       "goles": 14,
       "asistencias": 3,
       "penaltis": 3
@@ -14573,7 +14573,7 @@
       "club": "Osasuna",
       "clubId": 79,
       "escudo": "https://crests.football-data.org/79.png",
-      "partidos": 15,
+      "partidos": 16,
       "goles": 10,
       "asistencias": 0,
       "penaltis": 5
@@ -14716,7 +14716,7 @@
       "club": "Real Madrid",
       "clubId": 86,
       "escudo": "https://crests.football-data.org/86.png",
-      "partidos": 15,
+      "partidos": 16,
       "goles": 5,
       "asistencias": 4,
       "penaltis": 0
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 18:46 UTC",
+      "actualizado": "2026-12-13 20:00 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 18:46 UTC",
+      "actualizado": "2026-12-13 20:00 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18637,7 +18637,7 @@
             {
               "competicion": "Primera División",
               "posicion": "Midfield",
-              "apariciones": 15,
+              "apariciones": 16,
               "titularidades": 0,
               "minutos": 0,
               "goles": 5,
@@ -18747,7 +18747,7 @@
             {
               "competicion": "Primera División",
               "posicion": "Offence",
-              "apariciones": 16,
+              "apariciones": 17,
               "titularidades": 0,
               "minutos": 0,
               "goles": 14,
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 18:46 UTC",
+      "actualizado": "2026-12-13 20:00 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
