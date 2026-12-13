@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-13 22:50 UTC",
+  "ultima_actualizacion": "2026-12-13 23:44 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -6265,8 +6265,8 @@
         "date": "2026-12-13T13:00:00Z",
         "arbitro": "Isidro Díaz de Mera",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6288,12 +6288,12 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       }
     },
     {
@@ -6302,8 +6302,8 @@
         "date": "2026-12-13T15:15:00Z",
         "arbitro": "Carlos Muñiz Muñoz",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6325,12 +6325,12 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
@@ -6339,8 +6339,8 @@
         "date": "2026-12-13T17:30:00Z",
         "arbitro": "Luis Bestard Servera",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6362,12 +6362,12 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
@@ -6376,8 +6376,8 @@
         "date": "2026-12-13T20:00:00Z",
         "arbitro": "Alejandro Quintero González",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6399,12 +6399,12 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 5,
+        "away": 0
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 22:50 UTC",
+      "actualizado": "2026-12-13 23:43 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 22:50 UTC",
+      "actualizado": "2026-12-13 23:44 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -17464,8 +17464,8 @@
             "date": "2026-12-13T20:00:00Z",
             "arbitro": "Alejandro Quintero González",
             "status": {
-              "short": "NS",
-              "elapsed": 0
+              "short": "FT",
+              "elapsed": 90
             }
           },
           "league": {
@@ -17487,12 +17487,12 @@
             }
           },
           "goals": {
-            "home": null,
-            "away": null
+            "home": 5,
+            "away": 0
           },
           "halftime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 0
           }
         },
         {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 22:50 UTC",
+      "actualizado": "2026-12-13 23:44 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19455,8 +19455,8 @@
             "date": "2026-12-13T13:00:00Z",
             "arbitro": "Isidro Díaz de Mera",
             "status": {
-              "short": "NS",
-              "elapsed": 0
+              "short": "FT",
+              "elapsed": 90
             }
           },
           "league": {
@@ -19478,12 +19478,12 @@
             }
           },
           "goals": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 2
           },
           "halftime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 2
           }
         },
         {
