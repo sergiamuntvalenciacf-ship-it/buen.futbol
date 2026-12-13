@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-13 20:52 UTC",
+  "ultima_actualizacion": "2026-12-13 21:50 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -33,7 +33,7 @@
     {
       "rank": 2,
       "points": 40,
-      "goalsDiff": 26,
+      "goalsDiff": 29,
       "form": "",
       "team": {
         "id": 86,
@@ -47,7 +47,7 @@
         "draw": 1,
         "lose": 3,
         "goals": {
-          "for": 40,
+          "for": 43,
           "against": 14
         }
       }
@@ -253,7 +253,7 @@
     {
       "rank": 12,
       "points": 19,
-      "goalsDiff": -9,
+      "goalsDiff": -12,
       "form": "",
       "team": {
         "id": 79,
@@ -268,7 +268,7 @@
         "lose": 7,
         "goals": {
           "for": 16,
-          "against": 25
+          "against": 28
         }
       }
     },
@@ -6399,12 +6399,12 @@
         }
       },
       "goals": {
-        "home": 1,
+        "home": 4,
         "away": 0
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
@@ -14718,7 +14718,7 @@
       "escudo": "https://crests.football-data.org/86.png",
       "partidos": 16,
       "goles": 5,
-      "asistencias": 4,
+      "asistencias": 6,
       "penaltis": 0
     },
     {
@@ -14741,6 +14741,17 @@
       "partidos": 15,
       "goles": 5,
       "asistencias": 1,
+      "penaltis": 0
+    },
+    {
+      "id": 169162,
+      "nombre": "Arda Guler",
+      "club": "Real Madrid",
+      "clubId": 86,
+      "escudo": "https://crests.football-data.org/86.png",
+      "partidos": 17,
+      "goles": 5,
+      "asistencias": 7,
       "penaltis": 0
     },
     {
@@ -14830,17 +14841,6 @@
       "goles": 4,
       "asistencias": 0,
       "penaltis": 0
-    },
-    {
-      "id": 182319,
-      "nombre": "Orri Oskarsson",
-      "club": "Real Sociedad",
-      "clubId": 92,
-      "escudo": "https://crests.football-data.org/92.png",
-      "partidos": 15,
-      "goles": 4,
-      "asistencias": 1,
-      "penaltis": 0
     }
   ],
   "clubes": {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 20:52 UTC",
+      "actualizado": "2026-12-13 21:49 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 20:52 UTC",
+      "actualizado": "2026-12-13 21:50 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -17487,12 +17487,12 @@
             }
           },
           "goals": {
-            "home": 1,
+            "home": 4,
             "away": 0
           },
           "halftime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 0
           }
         },
         {
@@ -18641,7 +18641,7 @@
               "titularidades": 0,
               "minutos": 0,
               "goles": 5,
-              "asistencias": 4,
+              "asistencias": 6,
               "amarillas": 0,
               "rojas": 0,
               "valoracion": null
@@ -18659,11 +18659,11 @@
             {
               "competicion": "Primera División",
               "posicion": "Midfield",
-              "apariciones": 0,
+              "apariciones": 17,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 0,
-              "asistencias": 0,
+              "goles": 5,
+              "asistencias": 7,
               "amarillas": 0,
               "rojas": 0,
               "valoracion": null
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 20:52 UTC",
+      "actualizado": "2026-12-13 21:50 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
