@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-13 20:00 UTC",
+  "ultima_actualizacion": "2026-12-13 20:52 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -32,8 +32,8 @@
     },
     {
       "rank": 2,
-      "points": 38,
-      "goalsDiff": 25,
+      "points": 40,
+      "goalsDiff": 26,
       "form": "",
       "team": {
         "id": 86,
@@ -43,11 +43,11 @@
       },
       "all": {
         "played": 17,
-        "win": 12,
-        "draw": 2,
+        "win": 13,
+        "draw": 1,
         "lose": 3,
         "goals": {
-          "for": 39,
+          "for": 40,
           "against": 14
         }
       }
@@ -230,28 +230,6 @@
     },
     {
       "rank": 11,
-      "points": 20,
-      "goalsDiff": -8,
-      "form": "",
-      "team": {
-        "id": 79,
-        "name": "Osasuna",
-        "fullName": "CA Osasuna",
-        "logo": "https://crests.football-data.org/79.png"
-      },
-      "all": {
-        "played": 16,
-        "win": 5,
-        "draw": 5,
-        "lose": 6,
-        "goals": {
-          "for": 16,
-          "against": 24
-        }
-      }
-    },
-    {
-      "rank": 12,
       "points": 19,
       "goalsDiff": -4,
       "form": "",
@@ -269,6 +247,28 @@
         "goals": {
           "for": 20,
           "against": 24
+        }
+      }
+    },
+    {
+      "rank": 12,
+      "points": 19,
+      "goalsDiff": -9,
+      "form": "",
+      "team": {
+        "id": 79,
+        "name": "Osasuna",
+        "fullName": "CA Osasuna",
+        "logo": "https://crests.football-data.org/79.png"
+      },
+      "all": {
+        "played": 16,
+        "win": 5,
+        "draw": 4,
+        "lose": 7,
+        "goals": {
+          "for": 16,
+          "against": 25
         }
       }
     },
@@ -6376,8 +6376,8 @@
         "date": "2026-12-13T20:00:00Z",
         "arbitro": "Alejandro Quintero González",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "LIVE",
+          "elapsed": 55
         }
       },
       "league": {
@@ -6399,8 +6399,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "halftime": {
         "home": null,
@@ -14530,9 +14530,9 @@
       "clubId": 86,
       "escudo": "https://crests.football-data.org/86.png",
       "partidos": 17,
-      "goles": 14,
+      "goles": 15,
       "asistencias": 3,
-      "penaltis": 3
+      "penaltis": 4
     },
     {
       "id": 265516,
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 20:00 UTC",
+      "actualizado": "2026-12-13 20:52 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 20:00 UTC",
+      "actualizado": "2026-12-13 20:52 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -17464,8 +17464,8 @@
             "date": "2026-12-13T20:00:00Z",
             "arbitro": "Alejandro Quintero González",
             "status": {
-              "short": "NS",
-              "elapsed": 0
+              "short": "LIVE",
+              "elapsed": 55
             }
           },
           "league": {
@@ -17487,8 +17487,8 @@
             }
           },
           "goals": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 0
           },
           "halftime": {
             "home": null,
@@ -18750,7 +18750,7 @@
               "apariciones": 17,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 14,
+              "goles": 15,
               "asistencias": 3,
               "amarillas": 0,
               "rojas": 0,
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 20:00 UTC",
+      "actualizado": "2026-12-13 20:52 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
