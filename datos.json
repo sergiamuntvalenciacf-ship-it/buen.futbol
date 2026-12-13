@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-13 16:52 UTC",
+  "ultima_actualizacion": "2026-12-13 17:50 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -121,6 +121,28 @@
     {
       "rank": 6,
       "points": 24,
+      "goalsDiff": 9,
+      "form": "",
+      "team": {
+        "id": 77,
+        "name": "Athletic",
+        "fullName": "Athletic Club",
+        "logo": "https://crests.football-data.org/77.png"
+      },
+      "all": {
+        "played": 16,
+        "win": 6,
+        "draw": 6,
+        "lose": 4,
+        "goals": {
+          "for": 26,
+          "against": 17
+        }
+      }
+    },
+    {
+      "rank": 7,
+      "points": 24,
       "goalsDiff": 6,
       "form": "",
       "team": {
@@ -141,30 +163,8 @@
       }
     },
     {
-      "rank": 7,
-      "points": 23,
-      "goalsDiff": 8,
-      "form": "",
-      "team": {
-        "id": 77,
-        "name": "Athletic",
-        "fullName": "Athletic Club",
-        "logo": "https://crests.football-data.org/77.png"
-      },
-      "all": {
-        "played": 16,
-        "win": 6,
-        "draw": 5,
-        "lose": 5,
-        "goals": {
-          "for": 25,
-          "against": 17
-        }
-      }
-    },
-    {
       "rank": 8,
-      "points": 22,
+      "points": 23,
       "goalsDiff": -8,
       "form": "",
       "team": {
@@ -174,9 +174,9 @@
         "logo": "https://crests.football-data.org/92.png"
       },
       "all": {
-        "played": 16,
+        "played": 17,
         "win": 7,
-        "draw": 1,
+        "draw": 2,
         "lose": 8,
         "goals": {
           "for": 26,
@@ -209,28 +209,6 @@
     {
       "rank": 10,
       "points": 21,
-      "goalsDiff": -3,
-      "form": "",
-      "team": {
-        "id": 560,
-        "name": "Deportivo",
-        "fullName": "RC Deportivo La Coruña",
-        "logo": "https://crests.football-data.org/560.png"
-      },
-      "all": {
-        "played": 16,
-        "win": 5,
-        "draw": 6,
-        "lose": 5,
-        "goals": {
-          "for": 20,
-          "against": 23
-        }
-      }
-    },
-    {
-      "rank": 11,
-      "points": 21,
       "goalsDiff": -11,
       "form": "",
       "team": {
@@ -247,6 +225,28 @@
         "goals": {
           "for": 25,
           "against": 36
+        }
+      }
+    },
+    {
+      "rank": 11,
+      "points": 19,
+      "goalsDiff": -4,
+      "form": "",
+      "team": {
+        "id": 560,
+        "name": "Deportivo",
+        "fullName": "RC Deportivo La Coruña",
+        "logo": "https://crests.football-data.org/560.png"
+      },
+      "all": {
+        "played": 16,
+        "win": 4,
+        "draw": 7,
+        "lose": 5,
+        "goals": {
+          "for": 20,
+          "against": 24
         }
       }
     },
@@ -340,6 +340,28 @@
     },
     {
       "rank": 16,
+      "points": 14,
+      "goalsDiff": -16,
+      "form": "",
+      "team": {
+        "id": 82,
+        "name": "Getafe",
+        "fullName": "Getafe CF",
+        "logo": "https://crests.football-data.org/82.png"
+      },
+      "all": {
+        "played": 16,
+        "win": 3,
+        "draw": 5,
+        "lose": 8,
+        "goals": {
+          "for": 8,
+          "against": 24
+        }
+      }
+    },
+    {
+      "rank": 17,
       "points": 13,
       "goalsDiff": -5,
       "form": "",
@@ -361,7 +383,7 @@
       }
     },
     {
-      "rank": 17,
+      "rank": 18,
       "points": 13,
       "goalsDiff": -8,
       "form": "",
@@ -379,28 +401,6 @@
         "goals": {
           "for": 22,
           "against": 30
-        }
-      }
-    },
-    {
-      "rank": 18,
-      "points": 13,
-      "goalsDiff": -16,
-      "form": "",
-      "team": {
-        "id": 82,
-        "name": "Getafe",
-        "fullName": "Getafe CF",
-        "logo": "https://crests.football-data.org/82.png"
-      },
-      "all": {
-        "played": 15,
-        "win": 3,
-        "draw": 4,
-        "lose": 8,
-        "goals": {
-          "for": 8,
-          "against": 24
         }
       }
     },
@@ -6265,8 +6265,8 @@
         "date": "2026-12-13T13:00:00Z",
         "arbitro": "Isidro Díaz de Mera",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6288,12 +6288,12 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 2,
-        "away": 2
+        "home": null,
+        "away": null
       }
     },
     {
@@ -6302,8 +6302,8 @@
         "date": "2026-12-13T15:15:00Z",
         "arbitro": "Carlos Muñiz Muñoz",
         "status": {
-          "short": "LIVE",
-          "elapsed": 55
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6325,12 +6325,12 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 1,
-        "away": 0
+        "home": null,
+        "away": null
       }
     },
     {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 16:52 UTC",
+      "actualizado": "2026-12-13 17:50 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 16:52 UTC",
+      "actualizado": "2026-12-13 17:50 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 16:52 UTC",
+      "actualizado": "2026-12-13 17:50 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19455,8 +19455,8 @@
             "date": "2026-12-13T13:00:00Z",
             "arbitro": "Isidro Díaz de Mera",
             "status": {
-              "short": "FT",
-              "elapsed": 90
+              "short": "NS",
+              "elapsed": 0
             }
           },
           "league": {
@@ -19478,12 +19478,12 @@
             }
           },
           "goals": {
-            "home": 2,
-            "away": 2
+            "home": null,
+            "away": null
           },
           "halftime": {
-            "home": 2,
-            "away": 2
+            "home": null,
+            "away": null
           }
         },
         {
