@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-13 13:54 UTC",
+  "ultima_actualizacion": "2026-12-13 14:55 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -6265,8 +6265,8 @@
         "date": "2026-12-13T13:00:00Z",
         "arbitro": "Isidro Díaz de Mera",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "LIVE",
+          "elapsed": 55
         }
       },
       "league": {
@@ -6288,12 +6288,12 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       }
     },
     {
@@ -14606,7 +14606,7 @@
       "club": "Deportivo",
       "clubId": 560,
       "escudo": "https://crests.football-data.org/560.png",
-      "partidos": 12,
+      "partidos": 13,
       "goles": 7,
       "asistencias": 2,
       "penaltis": 0
@@ -14694,7 +14694,7 @@
       "club": "Athletic",
       "clubId": 77,
       "escudo": "https://crests.football-data.org/77.png",
-      "partidos": 15,
+      "partidos": 16,
       "goles": 6,
       "asistencias": 6,
       "penaltis": 2
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 13:54 UTC",
+      "actualizado": "2026-12-13 14:55 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 13:54 UTC",
+      "actualizado": "2026-12-13 14:55 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 13:54 UTC",
+      "actualizado": "2026-12-13 14:55 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19455,8 +19455,8 @@
             "date": "2026-12-13T13:00:00Z",
             "arbitro": "Isidro Díaz de Mera",
             "status": {
-              "short": "NS",
-              "elapsed": 0
+              "short": "LIVE",
+              "elapsed": 55
             }
           },
           "league": {
@@ -19478,12 +19478,12 @@
             }
           },
           "goals": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 2
           },
           "halftime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 2
           }
         },
         {
