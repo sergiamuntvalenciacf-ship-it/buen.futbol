@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-13 11:23 UTC",
+  "ultima_actualizacion": "2026-12-13 12:25 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -6263,7 +6263,7 @@
       "fixture": {
         "id": 564787,
         "date": "2026-12-13T13:00:00Z",
-        "arbitro": "",
+        "arbitro": "Isidro Díaz de Mera",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -14650,7 +14650,7 @@
       "club": "Atleti",
       "clubId": 78,
       "escudo": "https://crests.football-data.org/78.png",
-      "partidos": 16,
+      "partidos": 17,
       "goles": 7,
       "asistencias": 2,
       "penaltis": 5
@@ -14727,7 +14727,7 @@
       "club": "Atleti",
       "clubId": 78,
       "escudo": "https://crests.football-data.org/78.png",
-      "partidos": 16,
+      "partidos": 17,
       "goles": 5,
       "asistencias": 3,
       "penaltis": 0
@@ -14749,7 +14749,7 @@
       "club": "Atleti",
       "clubId": 78,
       "escudo": "https://crests.football-data.org/78.png",
-      "partidos": 13,
+      "partidos": 14,
       "goles": 5,
       "asistencias": 3,
       "penaltis": 0
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 11:22 UTC",
+      "actualizado": "2026-12-13 12:25 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 11:23 UTC",
+      "actualizado": "2026-12-13 12:25 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 11:23 UTC",
+      "actualizado": "2026-12-13 12:25 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19453,7 +19453,7 @@
           "fixture": {
             "id": 564787,
             "date": "2026-12-13T13:00:00Z",
-            "arbitro": "",
+            "arbitro": "Isidro Díaz de Mera",
             "status": {
               "short": "NS",
               "elapsed": 0
@@ -20386,7 +20386,7 @@
             {
               "competicion": "Primera División",
               "posicion": "Defence",
-              "apariciones": 16,
+              "apariciones": 17,
               "titularidades": 0,
               "minutos": 0,
               "goles": 7,
@@ -20694,7 +20694,7 @@
             {
               "competicion": "Primera División",
               "posicion": "Offence",
-              "apariciones": 13,
+              "apariciones": 14,
               "titularidades": 0,
               "minutos": 0,
               "goles": 5,
@@ -20782,7 +20782,7 @@
             {
               "competicion": "Primera División",
               "posicion": "Offence",
-              "apariciones": 16,
+              "apariciones": 17,
               "titularidades": 0,
               "minutos": 0,
               "goles": 5,
