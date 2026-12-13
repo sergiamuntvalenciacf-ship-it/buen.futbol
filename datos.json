@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-13 12:25 UTC",
+  "ultima_actualizacion": "2026-12-13 13:54 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -54,7 +54,7 @@
     },
     {
       "rank": 3,
-      "points": 34,
+      "points": 35,
       "goalsDiff": 15,
       "form": "",
       "team": {
@@ -64,13 +64,13 @@
         "logo": "https://crests.football-data.org/78.png"
       },
       "all": {
-        "played": 16,
+        "played": 17,
         "win": 11,
-        "draw": 1,
+        "draw": 2,
         "lose": 4,
         "goals": {
-          "for": 35,
-          "against": 20
+          "for": 37,
+          "against": 22
         }
       }
     },
@@ -318,7 +318,7 @@
     },
     {
       "rank": 15,
-      "points": 16,
+      "points": 17,
       "goalsDiff": -8,
       "form": "",
       "team": {
@@ -328,13 +328,13 @@
         "logo": "https://crests.football-data.org/95.png"
       },
       "all": {
-        "played": 15,
+        "played": 16,
         "win": 4,
-        "draw": 4,
+        "draw": 5,
         "lose": 7,
         "goals": {
-          "for": 13,
-          "against": 21
+          "for": 15,
+          "against": 23
         }
       }
     },
@@ -6300,7 +6300,7 @@
       "fixture": {
         "id": 564781,
         "date": "2026-12-13T15:15:00Z",
-        "arbitro": "",
+        "arbitro": "Carlos Muñiz Muñoz",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -14590,6 +14590,17 @@
       "penaltis": 0
     },
     {
+      "id": 16739,
+      "nombre": "Alejandro Grimaldo",
+      "club": "Atleti",
+      "clubId": 78,
+      "escudo": "https://crests.football-data.org/78.png",
+      "partidos": 17,
+      "goles": 8,
+      "asistencias": 2,
+      "penaltis": 5
+    },
+    {
       "id": 7801,
       "nombre": "Pierre-Emerick Aubameyang",
       "club": "Deportivo",
@@ -14643,17 +14654,6 @@
       "goles": 7,
       "asistencias": 1,
       "penaltis": 0
-    },
-    {
-      "id": 16739,
-      "nombre": "Alejandro Grimaldo",
-      "club": "Atleti",
-      "clubId": 78,
-      "escudo": "https://crests.football-data.org/78.png",
-      "partidos": 17,
-      "goles": 7,
-      "asistencias": 2,
-      "penaltis": 5
     },
     {
       "id": 136646,
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 12:25 UTC",
+      "actualizado": "2026-12-13 13:54 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 12:25 UTC",
+      "actualizado": "2026-12-13 13:54 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 12:25 UTC",
+      "actualizado": "2026-12-13 13:54 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -20389,7 +20389,7 @@
               "apariciones": 17,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 7,
+              "goles": 8,
               "asistencias": 2,
               "amarillas": 0,
               "rojas": 0,
