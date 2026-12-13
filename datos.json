@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-13 17:50 UTC",
+  "ultima_actualizacion": "2026-12-13 18:46 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -120,6 +120,28 @@
     },
     {
       "rank": 6,
+      "points": 25,
+      "goalsDiff": -7,
+      "form": "",
+      "team": {
+        "id": 92,
+        "name": "Real Sociedad",
+        "fullName": "Real Sociedad de Fútbol",
+        "logo": "https://crests.football-data.org/92.png"
+      },
+      "all": {
+        "played": 17,
+        "win": 8,
+        "draw": 1,
+        "lose": 8,
+        "goals": {
+          "for": 27,
+          "against": 34
+        }
+      }
+    },
+    {
+      "rank": 7,
       "points": 24,
       "goalsDiff": 9,
       "form": "",
@@ -141,7 +163,7 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "points": 24,
       "goalsDiff": 6,
       "form": "",
@@ -159,28 +181,6 @@
         "goals": {
           "for": 26,
           "against": 20
-        }
-      }
-    },
-    {
-      "rank": 8,
-      "points": 23,
-      "goalsDiff": -8,
-      "form": "",
-      "team": {
-        "id": 92,
-        "name": "Real Sociedad",
-        "fullName": "Real Sociedad de Fútbol",
-        "logo": "https://crests.football-data.org/92.png"
-      },
-      "all": {
-        "played": 17,
-        "win": 7,
-        "draw": 2,
-        "lose": 8,
-        "goals": {
-          "for": 26,
-          "against": 34
         }
       }
     },
@@ -340,28 +340,6 @@
     },
     {
       "rank": 16,
-      "points": 14,
-      "goalsDiff": -16,
-      "form": "",
-      "team": {
-        "id": 82,
-        "name": "Getafe",
-        "fullName": "Getafe CF",
-        "logo": "https://crests.football-data.org/82.png"
-      },
-      "all": {
-        "played": 16,
-        "win": 3,
-        "draw": 5,
-        "lose": 8,
-        "goals": {
-          "for": 8,
-          "against": 24
-        }
-      }
-    },
-    {
-      "rank": 17,
       "points": 13,
       "goalsDiff": -5,
       "form": "",
@@ -383,7 +361,7 @@
       }
     },
     {
-      "rank": 18,
+      "rank": 17,
       "points": 13,
       "goalsDiff": -8,
       "form": "",
@@ -401,6 +379,28 @@
         "goals": {
           "for": 22,
           "against": 30
+        }
+      }
+    },
+    {
+      "rank": 18,
+      "points": 13,
+      "goalsDiff": -17,
+      "form": "",
+      "team": {
+        "id": 82,
+        "name": "Getafe",
+        "fullName": "Getafe CF",
+        "logo": "https://crests.football-data.org/82.png"
+      },
+      "all": {
+        "played": 16,
+        "win": 3,
+        "draw": 4,
+        "lose": 9,
+        "goals": {
+          "for": 8,
+          "against": 25
         }
       }
     },
@@ -6265,8 +6265,8 @@
         "date": "2026-12-13T13:00:00Z",
         "arbitro": "Isidro Díaz de Mera",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6288,12 +6288,12 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       }
     },
     {
@@ -6302,8 +6302,8 @@
         "date": "2026-12-13T15:15:00Z",
         "arbitro": "Carlos Muñiz Muñoz",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6325,12 +6325,12 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
@@ -6339,8 +6339,8 @@
         "date": "2026-12-13T17:30:00Z",
         "arbitro": "Luis Bestard Servera",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "LIVE",
+          "elapsed": 55
         }
       },
       "league": {
@@ -6362,19 +6362,19 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
       "fixture": {
         "id": 564780,
         "date": "2026-12-13T20:00:00Z",
-        "arbitro": "",
+        "arbitro": "Alejandro Quintero González",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -14839,7 +14839,7 @@
       "escudo": "https://crests.football-data.org/92.png",
       "partidos": 15,
       "goles": 4,
-      "asistencias": 0,
+      "asistencias": 1,
       "penaltis": 0
     }
   ],
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 17:50 UTC",
+      "actualizado": "2026-12-13 18:46 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 17:50 UTC",
+      "actualizado": "2026-12-13 18:46 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -17462,7 +17462,7 @@
           "fixture": {
             "id": 564780,
             "date": "2026-12-13T20:00:00Z",
-            "arbitro": "",
+            "arbitro": "Alejandro Quintero González",
             "status": {
               "short": "NS",
               "elapsed": 0
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-13 17:50 UTC",
+      "actualizado": "2026-12-13 18:46 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19455,8 +19455,8 @@
             "date": "2026-12-13T13:00:00Z",
             "arbitro": "Isidro Díaz de Mera",
             "status": {
-              "short": "NS",
-              "elapsed": 0
+              "short": "FT",
+              "elapsed": 90
             }
           },
           "league": {
@@ -19478,12 +19478,12 @@
             }
           },
           "goals": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 2
           },
           "halftime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 2
           }
         },
         {
