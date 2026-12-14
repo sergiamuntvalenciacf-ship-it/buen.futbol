@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-14 21:29 UTC",
+  "ultima_actualizacion": "2026-12-14 22:45 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -230,28 +230,6 @@
     },
     {
       "rank": 11,
-      "points": 20,
-      "goalsDiff": 1,
-      "form": "",
-      "team": {
-        "id": 80,
-        "name": "Espanyol",
-        "fullName": "RCD Espanyol de Barcelona",
-        "logo": "https://crests.football-data.org/80.png"
-      },
-      "all": {
-        "played": 16,
-        "win": 5,
-        "draw": 5,
-        "lose": 6,
-        "goals": {
-          "for": 17,
-          "against": 16
-        }
-      }
-    },
-    {
-      "rank": 12,
       "points": 19,
       "goalsDiff": -4,
       "form": "",
@@ -273,7 +251,7 @@
       }
     },
     {
-      "rank": 13,
+      "rank": 12,
       "points": 19,
       "goalsDiff": -13,
       "form": "",
@@ -291,6 +269,28 @@
         "goals": {
           "for": 16,
           "against": 29
+        }
+      }
+    },
+    {
+      "rank": 13,
+      "points": 18,
+      "goalsDiff": 0,
+      "form": "",
+      "team": {
+        "id": 80,
+        "name": "Espanyol",
+        "fullName": "RCD Espanyol de Barcelona",
+        "logo": "https://crests.football-data.org/80.png"
+      },
+      "all": {
+        "played": 16,
+        "win": 4,
+        "draw": 6,
+        "lose": 6,
+        "goals": {
+          "for": 17,
+          "against": 17
         }
       }
     },
@@ -340,8 +340,8 @@
     },
     {
       "rank": 16,
-      "points": 13,
-      "goalsDiff": -6,
+      "points": 14,
+      "goalsDiff": -5,
       "form": "",
       "team": {
         "id": 558,
@@ -352,10 +352,10 @@
       "all": {
         "played": 16,
         "win": 2,
-        "draw": 7,
-        "lose": 7,
+        "draw": 8,
+        "lose": 6,
         "goals": {
-          "for": 13,
+          "for": 14,
           "against": 19
         }
       }
@@ -6413,8 +6413,8 @@
         "date": "2026-12-14T20:00:00Z",
         "arbitro": "César Soto Grado",
         "status": {
-          "short": "LIVE",
-          "elapsed": 55
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6437,7 +6437,7 @@
       },
       "goals": {
         "home": 1,
-        "away": 0
+        "away": 1
       },
       "halftime": {
         "home": 1,
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-14 21:28 UTC",
+      "actualizado": "2026-12-14 22:45 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-14 21:29 UTC",
+      "actualizado": "2026-12-14 22:45 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-14 21:29 UTC",
+      "actualizado": "2026-12-14 22:45 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
