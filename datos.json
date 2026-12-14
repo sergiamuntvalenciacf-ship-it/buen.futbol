@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-14 17:48 UTC",
+  "ultima_actualizacion": "2026-12-14 19:03 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -6411,7 +6411,7 @@
       "fixture": {
         "id": 564778,
         "date": "2026-12-14T20:00:00Z",
-        "arbitro": "",
+        "arbitro": "César Soto Grado",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -14584,7 +14584,7 @@
       "club": "Espanyol",
       "clubId": 80,
       "escudo": "https://crests.football-data.org/80.png",
-      "partidos": 15,
+      "partidos": 16,
       "goles": 8,
       "asistencias": 0,
       "penaltis": 0
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-14 17:47 UTC",
+      "actualizado": "2026-12-14 19:03 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-14 17:47 UTC",
+      "actualizado": "2026-12-14 19:03 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-14 17:48 UTC",
+      "actualizado": "2026-12-14 19:03 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
