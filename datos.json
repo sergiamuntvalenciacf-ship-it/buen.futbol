@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-16 20:23 UTC",
+  "ultima_actualizacion": "2026-12-16 21:00 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -7186,267 +7186,8 @@
     },
     {
       "fixture": {
-        "id": 564809,
-        "date": "2027-01-08T20:00:00Z",
-        "arbitro": "",
-        "status": {
-          "short": "NS",
-          "elapsed": 0
-        }
-      },
-      "league": {
-        "id": 140,
-        "name": "Primera División",
-        "matchday": 19,
-        "round": "Regular Season - 19"
-      },
-      "teams": {
-        "home": {
-          "id": 285,
-          "name": "Elche",
-          "logo": "https://crests.football-data.org/285.png"
-        },
-        "away": {
-          "id": 82,
-          "name": "Getafe",
-          "logo": "https://crests.football-data.org/82.png"
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "halftime": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "fixture": {
-        "id": 564813,
-        "date": "2027-01-09T13:00:00Z",
-        "arbitro": "",
-        "status": {
-          "short": "NS",
-          "elapsed": 0
-        }
-      },
-      "league": {
-        "id": 140,
-        "name": "Primera División",
-        "matchday": 19,
-        "round": "Regular Season - 19"
-      },
-      "teams": {
-        "home": {
-          "id": 78,
-          "name": "Atleti",
-          "logo": "https://crests.football-data.org/78.png"
-        },
-        "away": {
-          "id": 5335,
-          "name": "Santander",
-          "logo": "https://crests.football-data.org/5335.png"
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "halftime": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "fixture": {
-        "id": 564812,
-        "date": "2027-01-09T15:15:00Z",
-        "arbitro": "",
-        "status": {
-          "short": "NS",
-          "elapsed": 0
-        }
-      },
-      "league": {
-        "id": 140,
-        "name": "Primera División",
-        "matchday": 19,
-        "round": "Regular Season - 19"
-      },
-      "teams": {
-        "home": {
-          "id": 560,
-          "name": "Deportivo",
-          "logo": "https://crests.football-data.org/560.png"
-        },
-        "away": {
-          "id": 87,
-          "name": "Rayo Vallecano",
-          "logo": "https://crests.football-data.org/87.png"
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "halftime": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "fixture": {
-        "id": 564817,
-        "date": "2027-01-09T17:30:00Z",
-        "arbitro": "",
-        "status": {
-          "short": "NS",
-          "elapsed": 0
-        }
-      },
-      "league": {
-        "id": 140,
-        "name": "Primera División",
-        "matchday": 19,
-        "round": "Regular Season - 19"
-      },
-      "teams": {
-        "home": {
-          "id": 95,
-          "name": "Valencia",
-          "logo": "https://crests.football-data.org/95.png"
-        },
-        "away": {
-          "id": 84,
-          "name": "Málaga",
-          "logo": "https://crests.football-data.org/84.png"
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "halftime": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "fixture": {
-        "id": 564810,
-        "date": "2027-01-09T20:00:00Z",
-        "arbitro": "",
-        "status": {
-          "short": "NS",
-          "elapsed": 0
-        }
-      },
-      "league": {
-        "id": 140,
-        "name": "Primera División",
-        "matchday": 19,
-        "round": "Regular Season - 19"
-      },
-      "teams": {
-        "home": {
-          "id": 86,
-          "name": "Real Madrid",
-          "logo": "https://crests.football-data.org/86.png"
-        },
-        "away": {
-          "id": 88,
-          "name": "Levante",
-          "logo": "https://crests.football-data.org/88.png"
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "halftime": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "fixture": {
-        "id": 564814,
-        "date": "2027-01-10T13:00:00Z",
-        "arbitro": "",
-        "status": {
-          "short": "NS",
-          "elapsed": 0
-        }
-      },
-      "league": {
-        "id": 140,
-        "name": "Primera División",
-        "matchday": 19,
-        "round": "Regular Season - 19"
-      },
-      "teams": {
-        "home": {
-          "id": 263,
-          "name": "Alavés",
-          "logo": "https://crests.football-data.org/263.png"
-        },
-        "away": {
-          "id": 92,
-          "name": "Real Sociedad",
-          "logo": "https://crests.football-data.org/92.png"
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "halftime": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "fixture": {
-        "id": 564816,
-        "date": "2027-01-10T15:15:00Z",
-        "arbitro": "",
-        "status": {
-          "short": "NS",
-          "elapsed": 0
-        }
-      },
-      "league": {
-        "id": 140,
-        "name": "Primera División",
-        "matchday": 19,
-        "round": "Regular Season - 19"
-      },
-      "teams": {
-        "home": {
-          "id": 80,
-          "name": "Espanyol",
-          "logo": "https://crests.football-data.org/80.png"
-        },
-        "away": {
-          "id": 90,
-          "name": "Real Betis",
-          "logo": "https://crests.football-data.org/90.png"
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "halftime": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "fixture": {
         "id": 564808,
-        "date": "2027-01-10T17:30:00Z",
+        "date": "2027-01-10T00:00:00Z",
         "arbitro": "",
         "status": {
           "short": "NS",
@@ -7482,8 +7223,82 @@
     },
     {
       "fixture": {
+        "id": 564809,
+        "date": "2027-01-10T00:00:00Z",
+        "arbitro": "",
+        "status": {
+          "short": "NS",
+          "elapsed": 0
+        }
+      },
+      "league": {
+        "id": 140,
+        "name": "Primera División",
+        "matchday": 19,
+        "round": "Regular Season - 19"
+      },
+      "teams": {
+        "home": {
+          "id": 285,
+          "name": "Elche",
+          "logo": "https://crests.football-data.org/285.png"
+        },
+        "away": {
+          "id": 82,
+          "name": "Getafe",
+          "logo": "https://crests.football-data.org/82.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "halftime": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "fixture": {
+        "id": 564810,
+        "date": "2027-01-10T00:00:00Z",
+        "arbitro": "",
+        "status": {
+          "short": "NS",
+          "elapsed": 0
+        }
+      },
+      "league": {
+        "id": 140,
+        "name": "Primera División",
+        "matchday": 19,
+        "round": "Regular Season - 19"
+      },
+      "teams": {
+        "home": {
+          "id": 86,
+          "name": "Real Madrid",
+          "logo": "https://crests.football-data.org/86.png"
+        },
+        "away": {
+          "id": 88,
+          "name": "Levante",
+          "logo": "https://crests.football-data.org/88.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "halftime": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "fixture": {
         "id": 564811,
-        "date": "2027-01-10T20:00:00Z",
+        "date": "2027-01-10T00:00:00Z",
         "arbitro": "",
         "status": {
           "short": "NS",
@@ -7519,8 +7334,119 @@
     },
     {
       "fixture": {
+        "id": 564812,
+        "date": "2027-01-10T00:00:00Z",
+        "arbitro": "",
+        "status": {
+          "short": "NS",
+          "elapsed": 0
+        }
+      },
+      "league": {
+        "id": 140,
+        "name": "Primera División",
+        "matchday": 19,
+        "round": "Regular Season - 19"
+      },
+      "teams": {
+        "home": {
+          "id": 560,
+          "name": "Deportivo",
+          "logo": "https://crests.football-data.org/560.png"
+        },
+        "away": {
+          "id": 87,
+          "name": "Rayo Vallecano",
+          "logo": "https://crests.football-data.org/87.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "halftime": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "fixture": {
+        "id": 564813,
+        "date": "2027-01-10T00:00:00Z",
+        "arbitro": "",
+        "status": {
+          "short": "NS",
+          "elapsed": 0
+        }
+      },
+      "league": {
+        "id": 140,
+        "name": "Primera División",
+        "matchday": 19,
+        "round": "Regular Season - 19"
+      },
+      "teams": {
+        "home": {
+          "id": 78,
+          "name": "Atleti",
+          "logo": "https://crests.football-data.org/78.png"
+        },
+        "away": {
+          "id": 5335,
+          "name": "Santander",
+          "logo": "https://crests.football-data.org/5335.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "halftime": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "fixture": {
+        "id": 564814,
+        "date": "2027-01-10T00:00:00Z",
+        "arbitro": "",
+        "status": {
+          "short": "NS",
+          "elapsed": 0
+        }
+      },
+      "league": {
+        "id": 140,
+        "name": "Primera División",
+        "matchday": 19,
+        "round": "Regular Season - 19"
+      },
+      "teams": {
+        "home": {
+          "id": 263,
+          "name": "Alavés",
+          "logo": "https://crests.football-data.org/263.png"
+        },
+        "away": {
+          "id": 92,
+          "name": "Real Sociedad",
+          "logo": "https://crests.football-data.org/92.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "halftime": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "fixture": {
         "id": 564815,
-        "date": "2027-01-11T20:00:00Z",
+        "date": "2027-01-10T00:00:00Z",
         "arbitro": "",
         "status": {
           "short": "NS",
@@ -7543,6 +7469,80 @@
           "id": 558,
           "name": "Celta",
           "logo": "https://crests.football-data.org/558.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "halftime": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "fixture": {
+        "id": 564816,
+        "date": "2027-01-10T00:00:00Z",
+        "arbitro": "",
+        "status": {
+          "short": "NS",
+          "elapsed": 0
+        }
+      },
+      "league": {
+        "id": 140,
+        "name": "Primera División",
+        "matchday": 19,
+        "round": "Regular Season - 19"
+      },
+      "teams": {
+        "home": {
+          "id": 80,
+          "name": "Espanyol",
+          "logo": "https://crests.football-data.org/80.png"
+        },
+        "away": {
+          "id": 90,
+          "name": "Real Betis",
+          "logo": "https://crests.football-data.org/90.png"
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "halftime": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "fixture": {
+        "id": 564817,
+        "date": "2027-01-10T00:00:00Z",
+        "arbitro": "",
+        "status": {
+          "short": "NS",
+          "elapsed": 0
+        }
+      },
+      "league": {
+        "id": 140,
+        "name": "Primera División",
+        "matchday": 19,
+        "round": "Regular Season - 19"
+      },
+      "teams": {
+        "home": {
+          "id": 95,
+          "name": "Valencia",
+          "logo": "https://crests.football-data.org/95.png"
+        },
+        "away": {
+          "id": 84,
+          "name": "Málaga",
+          "logo": "https://crests.football-data.org/84.png"
         }
       },
       "goals": {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-16 20:22 UTC",
+      "actualizado": "2026-12-16 21:00 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -15559,7 +15559,7 @@
         {
           "fixture": {
             "id": 564811,
-            "date": "2027-01-10T20:00:00Z",
+            "date": "2027-01-10T00:00:00Z",
             "arbitro": "",
             "status": {
               "short": "NS",
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-16 20:23 UTC",
+      "actualizado": "2026-12-16 21:00 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -17572,7 +17572,7 @@
         {
           "fixture": {
             "id": 564810,
-            "date": "2027-01-09T20:00:00Z",
+            "date": "2027-01-10T00:00:00Z",
             "arbitro": "",
             "status": {
               "short": "NS",
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-16 20:23 UTC",
+      "actualizado": "2026-12-16 21:00 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19563,7 +19563,7 @@
         {
           "fixture": {
             "id": 564813,
-            "date": "2027-01-09T13:00:00Z",
+            "date": "2027-01-10T00:00:00Z",
             "arbitro": "",
             "status": {
               "short": "NS",
