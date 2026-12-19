@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-19 15:03 UTC",
+  "ultima_actualizacion": "2026-12-19 15:33 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -209,6 +209,28 @@
     {
       "rank": 10,
       "points": 21,
+      "goalsDiff": 1,
+      "form": "",
+      "team": {
+        "id": 80,
+        "name": "Espanyol",
+        "fullName": "RCD Espanyol de Barcelona",
+        "logo": "https://crests.football-data.org/80.png"
+      },
+      "all": {
+        "played": 17,
+        "win": 5,
+        "draw": 6,
+        "lose": 6,
+        "goals": {
+          "for": 18,
+          "against": 17
+        }
+      }
+    },
+    {
+      "rank": 11,
+      "points": 21,
       "goalsDiff": -15,
       "form": "",
       "team": {
@@ -229,7 +251,7 @@
       }
     },
     {
-      "rank": 11,
+      "rank": 12,
       "points": 19,
       "goalsDiff": -4,
       "form": "",
@@ -251,7 +273,7 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 13,
       "points": 19,
       "goalsDiff": -13,
       "form": "",
@@ -269,28 +291,6 @@
         "goals": {
           "for": 16,
           "against": 29
-        }
-      }
-    },
-    {
-      "rank": 13,
-      "points": 18,
-      "goalsDiff": 0,
-      "form": "",
-      "team": {
-        "id": 80,
-        "name": "Espanyol",
-        "fullName": "RCD Espanyol de Barcelona",
-        "logo": "https://crests.football-data.org/80.png"
-      },
-      "all": {
-        "played": 16,
-        "win": 4,
-        "draw": 6,
-        "lose": 6,
-        "goals": {
-          "for": 17,
-          "against": 17
         }
       }
     },
@@ -319,7 +319,7 @@
     {
       "rank": 15,
       "points": 17,
-      "goalsDiff": -8,
+      "goalsDiff": -9,
       "form": "",
       "team": {
         "id": 95,
@@ -328,13 +328,13 @@
         "logo": "https://crests.football-data.org/95.png"
       },
       "all": {
-        "played": 16,
+        "played": 17,
         "win": 4,
         "draw": 5,
-        "lose": 7,
+        "lose": 8,
         "goals": {
           "for": 15,
-          "against": 23
+          "against": 24
         }
       }
     },
@@ -6487,8 +6487,8 @@
         "date": "2026-12-19T15:15:00Z",
         "arbitro": "Ricardo de Burgos",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "LIVE",
+          "elapsed": 55
         }
       },
       "league": {
@@ -6510,8 +6510,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "halftime": {
         "home": null,
@@ -6522,7 +6522,7 @@
       "fixture": {
         "id": 564792,
         "date": "2026-12-19T17:30:00Z",
-        "arbitro": "",
+        "arbitro": "Manuel Orellana Cid",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -14585,7 +14585,7 @@
       "clubId": 80,
       "escudo": "https://crests.football-data.org/80.png",
       "partidos": 17,
-      "goles": 8,
+      "goles": 9,
       "asistencias": 1,
       "penaltis": 0
     },
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 15:03 UTC",
+      "actualizado": "2026-12-19 15:33 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 15:03 UTC",
+      "actualizado": "2026-12-19 15:33 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 15:03 UTC",
+      "actualizado": "2026-12-19 15:33 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
