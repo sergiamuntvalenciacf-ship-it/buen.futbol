@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-19 19:42 UTC",
+  "ultima_actualizacion": "2026-12-19 20:09 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -10,7 +10,7 @@
   "clasificacion": [
     {
       "rank": 1,
-      "points": 48,
+      "points": 49,
       "goalsDiff": 50,
       "form": "",
       "team": {
@@ -20,9 +20,9 @@
         "logo": "https://crests.football-data.org/81.png"
       },
       "all": {
-        "played": 17,
+        "played": 18,
         "win": 16,
-        "draw": 0,
+        "draw": 1,
         "lose": 1,
         "goals": {
           "for": 68,
@@ -142,7 +142,7 @@
     },
     {
       "rank": 7,
-      "points": 25,
+      "points": 26,
       "goalsDiff": -6,
       "form": "",
       "team": {
@@ -152,9 +152,9 @@
         "logo": "https://crests.football-data.org/92.png"
       },
       "all": {
-        "played": 17,
+        "played": 18,
         "win": 8,
-        "draw": 1,
+        "draw": 2,
         "lose": 8,
         "goals": {
           "for": 28,
@@ -6561,8 +6561,8 @@
         "date": "2026-12-19T20:00:00Z",
         "arbitro": "Francisco Hernández Maeso",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "LIVE",
+          "elapsed": 55
         }
       },
       "league": {
@@ -6584,8 +6584,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "halftime": {
         "home": null,
@@ -14519,7 +14519,7 @@
       "clubId": 81,
       "escudo": "https://crests.football-data.org/81.png",
       "partidos": 17,
-      "goles": 22,
+      "goles": 23,
       "asistencias": 3,
       "penaltis": 5
     },
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 19:42 UTC",
+      "actualizado": "2026-12-19 20:09 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -15488,8 +15488,8 @@
             "date": "2026-12-19T20:00:00Z",
             "arbitro": "Francisco Hernández Maeso",
             "status": {
-              "short": "NS",
-              "elapsed": 0
+              "short": "LIVE",
+              "elapsed": 55
             }
           },
           "league": {
@@ -15511,8 +15511,8 @@
             }
           },
           "goals": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           },
           "halftime": {
             "home": null,
@@ -16737,7 +16737,7 @@
               "apariciones": 17,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 22,
+              "goles": 23,
               "asistencias": 3,
               "amarillas": 0,
               "rojas": 0,
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 19:42 UTC",
+      "actualizado": "2026-12-19 20:09 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 19:42 UTC",
+      "actualizado": "2026-12-19 20:09 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
