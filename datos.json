@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-19 17:58 UTC",
+  "ultima_actualizacion": "2026-12-19 18:28 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -120,8 +120,8 @@
     },
     {
       "rank": 6,
-      "points": 25,
-      "goalsDiff": 6,
+      "points": 27,
+      "goalsDiff": 7,
       "form": "",
       "team": {
         "id": 94,
@@ -131,12 +131,12 @@
       },
       "all": {
         "played": 17,
-        "win": 7,
-        "draw": 4,
+        "win": 8,
+        "draw": 3,
         "lose": 6,
         "goals": {
-          "for": 27,
-          "against": 21
+          "for": 29,
+          "against": 22
         }
       }
     },
@@ -252,28 +252,6 @@
     },
     {
       "rank": 12,
-      "points": 20,
-      "goalsDiff": -13,
-      "form": "",
-      "team": {
-        "id": 79,
-        "name": "Osasuna",
-        "fullName": "CA Osasuna",
-        "logo": "https://crests.football-data.org/79.png"
-      },
-      "all": {
-        "played": 17,
-        "win": 5,
-        "draw": 5,
-        "lose": 7,
-        "goals": {
-          "for": 17,
-          "against": 30
-        }
-      }
-    },
-    {
-      "rank": 13,
       "points": 19,
       "goalsDiff": -4,
       "form": "",
@@ -291,6 +269,28 @@
         "goals": {
           "for": 20,
           "against": 24
+        }
+      }
+    },
+    {
+      "rank": 13,
+      "points": 19,
+      "goalsDiff": -14,
+      "form": "",
+      "team": {
+        "id": 79,
+        "name": "Osasuna",
+        "fullName": "CA Osasuna",
+        "logo": "https://crests.football-data.org/79.png"
+      },
+      "all": {
+        "played": 17,
+        "win": 5,
+        "draw": 4,
+        "lose": 8,
+        "goals": {
+          "for": 18,
+          "against": 32
         }
       }
     },
@@ -6547,19 +6547,19 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 1
+        "home": 2,
+        "away": 3
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
       "fixture": {
         "id": 564793,
         "date": "2026-12-19T20:00:00Z",
-        "arbitro": "",
+        "arbitro": "Francisco Hernández Maeso",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -14590,6 +14590,17 @@
       "penaltis": 0
     },
     {
+      "id": 136646,
+      "nombre": "Georges Mikautadze",
+      "club": "Villarreal",
+      "clubId": 94,
+      "escudo": "https://crests.football-data.org/94.png",
+      "partidos": 17,
+      "goles": 8,
+      "asistencias": 1,
+      "penaltis": 2
+    },
+    {
       "id": 16739,
       "nombre": "Alejandro Grimaldo",
       "club": "Atleti",
@@ -14654,17 +14665,6 @@
       "goles": 7,
       "asistencias": 1,
       "penaltis": 0
-    },
-    {
-      "id": 136646,
-      "nombre": "Georges Mikautadze",
-      "club": "Villarreal",
-      "clubId": 94,
-      "escudo": "https://crests.football-data.org/94.png",
-      "partidos": 17,
-      "goles": 6,
-      "asistencias": 1,
-      "penaltis": 2
     },
     {
       "id": 82516,
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 17:58 UTC",
+      "actualizado": "2026-12-19 18:28 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -15486,7 +15486,7 @@
           "fixture": {
             "id": 564793,
             "date": "2026-12-19T20:00:00Z",
-            "arbitro": "",
+            "arbitro": "Francisco Hernández Maeso",
             "status": {
               "short": "NS",
               "elapsed": 0
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 17:58 UTC",
+      "actualizado": "2026-12-19 18:28 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 17:58 UTC",
+      "actualizado": "2026-12-19 18:28 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
