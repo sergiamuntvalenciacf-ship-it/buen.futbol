@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-19 17:33 UTC",
+  "ultima_actualizacion": "2026-12-19 17:58 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -135,8 +135,8 @@
         "draw": 4,
         "lose": 6,
         "goals": {
-          "for": 26,
-          "against": 20
+          "for": 27,
+          "against": 21
         }
       }
     },
@@ -267,8 +267,8 @@
         "draw": 5,
         "lose": 7,
         "goals": {
-          "for": 16,
-          "against": 29
+          "for": 17,
+          "against": 30
         }
       }
     },
@@ -6450,8 +6450,8 @@
         "date": "2026-12-19T13:00:00Z",
         "arbitro": "César Soto Grado",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6473,12 +6473,12 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 0
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     },
     {
@@ -6487,8 +6487,8 @@
         "date": "2026-12-19T15:15:00Z",
         "arbitro": "Ricardo de Burgos",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6510,12 +6510,12 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       }
     },
     {
@@ -6524,8 +6524,8 @@
         "date": "2026-12-19T17:30:00Z",
         "arbitro": "Manuel Orellana Cid",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "LIVE",
+          "elapsed": 55
         }
       },
       "league": {
@@ -6547,8 +6547,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "halftime": {
         "home": null,
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 17:32 UTC",
+      "actualizado": "2026-12-19 17:58 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 17:32 UTC",
+      "actualizado": "2026-12-19 17:58 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 17:33 UTC",
+      "actualizado": "2026-12-19 17:58 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
