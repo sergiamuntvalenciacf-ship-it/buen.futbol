@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-19 11:44 UTC",
+  "ultima_actualizacion": "2026-12-19 12:14 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -14540,7 +14540,7 @@
       "club": "Santander",
       "clubId": 5335,
       "escudo": "https://crests.football-data.org/5335.png",
-      "partidos": 16,
+      "partidos": 17,
       "goles": 13,
       "asistencias": 0,
       "penaltis": 0
@@ -14705,7 +14705,7 @@
       "club": "Sevilla FC",
       "clubId": 559,
       "escudo": "https://crests.football-data.org/559.png",
-      "partidos": 15,
+      "partidos": 16,
       "goles": 5,
       "asistencias": 2,
       "penaltis": 0
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 11:44 UTC",
+      "actualizado": "2026-12-19 12:14 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 11:44 UTC",
+      "actualizado": "2026-12-19 12:14 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 11:44 UTC",
+      "actualizado": "2026-12-19 12:14 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
