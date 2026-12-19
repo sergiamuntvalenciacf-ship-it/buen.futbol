@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-19 20:09 UTC",
+  "ultima_actualizacion": "2026-12-19 20:40 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -10,8 +10,8 @@
   "clasificacion": [
     {
       "rank": 1,
-      "points": 49,
-      "goalsDiff": 50,
+      "points": 51,
+      "goalsDiff": 52,
       "form": "",
       "team": {
         "id": 81,
@@ -21,11 +21,11 @@
       },
       "all": {
         "played": 18,
-        "win": 16,
-        "draw": 1,
+        "win": 17,
+        "draw": 0,
         "lose": 1,
         "goals": {
-          "for": 68,
+          "for": 70,
           "against": 18
         }
       }
@@ -142,8 +142,8 @@
     },
     {
       "rank": 7,
-      "points": 26,
-      "goalsDiff": -6,
+      "points": 25,
+      "goalsDiff": -8,
       "form": "",
       "team": {
         "id": 92,
@@ -154,11 +154,11 @@
       "all": {
         "played": 18,
         "win": 8,
-        "draw": 2,
-        "lose": 8,
+        "draw": 1,
+        "lose": 9,
         "goals": {
           "for": 28,
-          "against": 34
+          "against": 36
         }
       }
     },
@@ -6584,7 +6584,7 @@
         }
       },
       "goals": {
-        "home": 0,
+        "home": 2,
         "away": 0
       },
       "halftime": {
@@ -14519,7 +14519,7 @@
       "clubId": 81,
       "escudo": "https://crests.football-data.org/81.png",
       "partidos": 17,
-      "goles": 23,
+      "goles": 24,
       "asistencias": 3,
       "penaltis": 5
     },
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 20:09 UTC",
+      "actualizado": "2026-12-19 20:39 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -15511,7 +15511,7 @@
             }
           },
           "goals": {
-            "home": 0,
+            "home": 2,
             "away": 0
           },
           "halftime": {
@@ -16737,7 +16737,7 @@
               "apariciones": 17,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 23,
+              "goles": 24,
               "asistencias": 3,
               "amarillas": 0,
               "rojas": 0,
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 20:09 UTC",
+      "actualizado": "2026-12-19 20:40 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 20:09 UTC",
+      "actualizado": "2026-12-19 20:40 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
