@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-19 14:35 UTC",
+  "ultima_actualizacion": "2026-12-19 15:03 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -99,7 +99,7 @@
     {
       "rank": 5,
       "points": 29,
-      "goalsDiff": 7,
+      "goalsDiff": 9,
       "form": "",
       "team": {
         "id": 559,
@@ -113,7 +113,7 @@
         "draw": 5,
         "lose": 4,
         "goals": {
-          "for": 30,
+          "for": 32,
           "against": 23
         }
       }
@@ -209,7 +209,7 @@
     {
       "rank": 10,
       "points": 21,
-      "goalsDiff": -13,
+      "goalsDiff": -15,
       "form": "",
       "team": {
         "id": 5335,
@@ -224,7 +224,7 @@
         "lose": 8,
         "goals": {
           "for": 25,
-          "against": 38
+          "against": 40
         }
       }
     },
@@ -6450,8 +6450,8 @@
         "date": "2026-12-19T13:00:00Z",
         "arbitro": "César Soto Grado",
         "status": {
-          "short": "LIVE",
-          "elapsed": 55
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6473,7 +6473,7 @@
         }
       },
       "goals": {
-        "home": 2,
+        "home": 4,
         "away": 0
       },
       "halftime": {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 14:35 UTC",
+      "actualizado": "2026-12-19 15:03 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 14:35 UTC",
+      "actualizado": "2026-12-19 15:03 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-19 14:35 UTC",
+      "actualizado": "2026-12-19 15:03 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
