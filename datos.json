@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-20 19:27 UTC",
+  "ultima_actualizacion": "2026-12-20 19:57 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -340,6 +340,28 @@
     },
     {
       "rank": 16,
+      "points": 16,
+      "goalsDiff": -17,
+      "form": "",
+      "team": {
+        "id": 82,
+        "name": "Getafe",
+        "fullName": "Getafe CF",
+        "logo": "https://crests.football-data.org/82.png"
+      },
+      "all": {
+        "played": 17,
+        "win": 4,
+        "draw": 4,
+        "lose": 9,
+        "goals": {
+          "for": 9,
+          "against": 26
+        }
+      }
+    },
+    {
+      "rank": 17,
       "points": 14,
       "goalsDiff": -7,
       "form": "",
@@ -361,9 +383,9 @@
       }
     },
     {
-      "rank": 17,
-      "points": 14,
-      "goalsDiff": -8,
+      "rank": 18,
+      "points": 13,
+      "goalsDiff": -9,
       "form": "",
       "team": {
         "id": 88,
@@ -374,33 +396,11 @@
       "all": {
         "played": 17,
         "win": 2,
-        "draw": 8,
-        "lose": 7,
+        "draw": 7,
+        "lose": 8,
         "goals": {
           "for": 22,
-          "against": 30
-        }
-      }
-    },
-    {
-      "rank": 18,
-      "points": 14,
-      "goalsDiff": -18,
-      "form": "",
-      "team": {
-        "id": 82,
-        "name": "Getafe",
-        "fullName": "Getafe CF",
-        "logo": "https://crests.football-data.org/82.png"
-      },
-      "all": {
-        "played": 17,
-        "win": 3,
-        "draw": 5,
-        "lose": 9,
-        "goals": {
-          "for": 8,
-          "against": 26
+          "against": 31
         }
       }
     },
@@ -6598,8 +6598,8 @@
         "date": "2026-12-20T13:00:00Z",
         "arbitro": "Adrián Cordero Vega",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6621,12 +6621,12 @@
         }
       },
       "goals": {
-        "home": 3,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 1,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
@@ -6635,8 +6635,8 @@
         "date": "2026-12-20T15:15:00Z",
         "arbitro": "Juan Martínez Munuera",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6658,12 +6658,12 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 0,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
@@ -6672,8 +6672,8 @@
         "date": "2026-12-20T17:30:00Z",
         "arbitro": "José Munuera Montero",
         "status": {
-          "short": "LIVE",
-          "elapsed": 55
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6695,12 +6695,12 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 0,
-        "away": 0
+        "home": null,
+        "away": null
       }
     },
     {
@@ -6709,8 +6709,8 @@
         "date": "2026-12-20T17:30:00Z",
         "arbitro": "José Sánchez Martínez",
         "status": {
-          "short": "LIVE",
-          "elapsed": 55
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6732,12 +6732,12 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 0,
-        "away": 0
+        "home": null,
+        "away": null
       }
     },
     {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 19:27 UTC",
+      "actualizado": "2026-12-20 19:57 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 19:27 UTC",
+      "actualizado": "2026-12-20 19:57 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 19:27 UTC",
+      "actualizado": "2026-12-20 19:57 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19492,8 +19492,8 @@
             "date": "2026-12-20T15:15:00Z",
             "arbitro": "Juan Martínez Munuera",
             "status": {
-              "short": "FT",
-              "elapsed": 90
+              "short": "NS",
+              "elapsed": 0
             }
           },
           "league": {
@@ -19515,12 +19515,12 @@
             }
           },
           "goals": {
-            "home": 0,
-            "away": 2
+            "home": null,
+            "away": null
           },
           "halftime": {
-            "home": 0,
-            "away": 1
+            "home": null,
+            "away": null
           }
         },
         {
