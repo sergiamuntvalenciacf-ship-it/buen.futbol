@@ -431,15 +431,50 @@
     }
 
     .notice { padding: 2rem 1.25rem; text-align: center; color: var(--muted); font-weight: 600; }
+    .competition-switch { display:flex; gap:.65rem; align-items:center; flex-wrap:wrap; padding:.7rem 0 0; }
+    .competition-switch label { font-size:.86rem; font-weight:700; color:var(--muted); }
+    .selector { min-height:44px; border:1px solid var(--border); border-radius:10px; padding:.45rem .7rem; background:var(--surface); color:var(--text); font:inherit; }
+    .of-tab { border:0; border-bottom:3px solid transparent; background:none; font-family:inherit; text-align:center; min-height:44px; cursor:pointer; }
+    .of-tab.active { border-bottom-color:var(--liga-primary); }
+    .match-meta { padding:.85rem 1rem; color:var(--muted); font-size:.9rem; }
+    .match-meta a { color:var(--liga-dark); }
+    .cup-controls { display:flex; align-items:center; flex-wrap:wrap; gap:.7rem; padding:.65rem 1rem; border-bottom:1px solid var(--border); }
+    .team-link { color:inherit; border:0; background:none; text-align:inherit; font:inherit; cursor:pointer; text-decoration:underline; text-decoration-color:var(--border); text-underline-offset:3px; }
+    .detail-button { background:var(--surface); border:1px solid var(--border); border-radius:7px; color:var(--text); padding:.26rem .55rem; min-height:36px; font:inherit; cursor:pointer; }
+    .mini-source { color:var(--muted); font-size:.85rem; }
+    .draw-row { display:grid; grid-template-columns:1fr auto 1fr; gap:.65rem; align-items:center; border-top:1px solid var(--border); padding:.75rem 1rem; }
+    .draw-row strong:last-child { text-align:right; }
+    .draw-vs { color:var(--muted); font-size:.83rem; }
+    .table-scroll { overflow-x:auto; }
+    .table-scroll table :is(td,th):first-child { position:sticky; left:0; background:var(--surface); z-index:1; }
+    :focus-visible { outline:3px solid #285ac5; outline-offset:2px; }
+    @media (max-width:620px) {
+      body { overflow-wrap:anywhere; }
+      .topbar,.comp-inner { padding-left:.75rem; padding-right:.75rem; }
+      .topbar { gap:.45rem; }
+      .live-pill { min-height:44px; font-size:.71rem; padding:.2rem .48rem; }
+      .comp-identity { gap:.6rem; margin:.6rem 0; }
+      .comp-logo-box { width:42px; height:42px; flex:none; }
+      .of-tabs { gap:0; display:flex; overflow-x:auto; }
+      .of-tab { flex:1 0 auto; padding:.65rem .6rem; font-size:.87rem; }
+      .match-grid { grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); gap:.5rem; }
+      .match-grid .m-team { min-width:0; gap:.35rem; font-size:.83rem; }
+      .match-grid .m-team img { width:23px; height:23px; flex:none; }
+      .match-top { align-items:center; gap:.45rem; }
+      .jornada-bar { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr); gap:.35rem; padding:.65rem; }
+      .jornada-bar .btn-nav,.jornada-select { min-width:0; min-height:44px; padding:.35rem; font-size:.8rem; }
+      .club-top { flex-wrap:wrap; }
+      .table-scroll th,.table-scroll td { white-space:nowrap; }
+    }
   </style>
 </head>
 <body>
 
   <header>
     <div class="topbar">
-      <div class="brand" onclick="irALiga('partidos')">
+      <button class="brand team-link" onclick="cambiarCompeticion('PD')">
         <span>buen<span class="dot">.</span>futbol</span>
-      </div>
+      </button>
       <button class="live-pill" onclick="cargar(true)" title="Pulsa para actualizar datos ahora">
         <span class="pulse-dot"></span>
         <span id="tag-act">Cargando...</span>
@@ -461,6 +496,86 @@
     let ordenDir = -1;
     let jugadorAbierto = null;
     let partidoAbierto = null;
+    let competicionActiva = 'PD';
+    let filtroCopa = 'todos';
+    let limiteCopa = 24;
+    const COPAS = { CDR: 'Copa del Rey', CL: 'Champions League', EL: 'Europa League', UCL: 'Conference League' };
+    const SORTEO_COPA = [
+      ['CE Europa','Real Madrid'], ['Sporting de Gijón','Barcelona'], ['Rayo Majadahonda','Atlético de Madrid'],
+      ['Antequera','Real Sociedad'], ['Tenerife','Sevilla'], ['Castellón','Real Betis'],
+      ['Valencia','Alavés'], ['Athletic Club','Deportivo de La Coruña']
+    ];
+    const textoSeguro = (valor) => String(valor ?? '').replace(/[&<>"']/g, c => ({
+      '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
+    }[c]));
+    const termina = (p) => ['FT', 'AET', 'PEN', 'AWD'].includes(p.fixture?.status?.short);
+    const anulado = (p) => ['CANC', 'ABD'].includes(p.fixture?.status?.short);
+    const tiempoPartido = (p) => Date.parse(p.fixture?.date || '') || 0;
+    const valor = (n) => Number.isFinite(n) ? n : '—';
+    const minValor = (n) => Number.isFinite(n) ? n + "'" : '—';
+    const suma = (...n) => n.every(Number.isFinite) ? n.reduce((a,b) => a+b,0) : null;
+
+    function todasCopas(codigo) {
+      const datos = DATOS.competiciones?.[codigo];
+      if (datos?.partidos?.length) return datos;
+      if (codigo === 'CL') {
+        const parciales = Object.values(DATOS.clubes || {}).flatMap(c => c.partidos_todas_competiciones || [])
+          .filter(p => /champions/i.test(p.league?.name || '') && Number.isInteger(p.fixture?.id));
+        const partidos = [...new Map(parciales.map(p => [p.fixture.id,p])).values()];
+        if (partidos.length) return { estado:'parcial', partidos };
+      }
+      return {estado:'sin_datos', partidos:[]};
+    }
+
+    function cambiarCompeticion(codigo) {
+      if (!DATOS) return;
+      if (codigo !== 'PD' && !Object.hasOwn(COPAS,codigo)) return;
+      competicionActiva = codigo;
+      filtroCopa = 'todos';
+      limiteCopa = 24;
+      partidoAbierto = null;
+      irALiga('partidos');
+      document.getElementById('comp-select')?.focus();
+    }
+
+    function filtrarCopa(filtro) {
+      filtroCopa = filtro;
+      limiteCopa = 24;
+      partidoAbierto = null;
+      renderContenidoLiga();
+      document.getElementById('filtro-copa')?.focus();
+    }
+
+    function renderCopa() {
+      const datos = todasCopas(competicionActiva);
+      const app = document.getElementById('app');
+      if (!datos.partidos.length && competicionActiva === 'CDR' && DATOS.temporada === 2026) {
+        app.innerHTML = `<section class="card"><div class="card-head"><h2>Octavos de final · Sorteo</h2></div>
+          <p class="match-meta">5–7 de enero de 2027 · Sin resultados. Esta vista muestra el sorteo del 18 de diciembre, no un marcador en directo.
+          <a href="https://elpais.com/deportes/futbol/2026-12-18/el-sorteo-de-los-octavos-de-la-copa-del-rey-en-directo.html">Fuente del sorteo</a> ·
+          <a href="https://rfef.es/es/noticias/la-copa-del-rey-mapfre-sorteara-sus-octavos-de-final-el-18-de-diciembre">Fechas de la RFEF</a></p>
+          ${SORTEO_COPA.map(([local,visita])=>`<div class="draw-row"><strong>${local}</strong><span class="draw-vs">vs</span><strong>${visita}</strong></div>`).join('')}</section>`;
+        return;
+      }
+      if (!datos.partidos.length) {
+        app.innerHTML = '<div class="card"><div class="notice">Aún no hay partidos disponibles en nuestra fuente para esta competición.</div></div>';
+        return;
+      }
+      const lista = datos.partidos.filter(p => filtroCopa === 'todos' ||
+        (filtroCopa === 'finalizados' ? termina(p) : !termina(p) && !anulado(p)));
+      lista.sort((a,b) => filtroCopa === 'finalizados' ? tiempoPartido(b) - tiempoPartido(a) :
+        (Number(termina(a) || anulado(a)) - Number(termina(b) || anulado(b))) ||
+        (termina(a) ? tiempoPartido(b) - tiempoPartido(a) : (tiempoPartido(a) || Infinity) - (tiempoPartido(b) || Infinity)));
+      const aviso = datos.estado === 'parcial' ? 'Cobertura parcial: partidos disponibles en las fichas de clubes.' :
+        datos.estado === 'copia' ? 'Se muestra la última copia disponible.' : '';
+      app.innerHTML = `<section class="card">
+        <div class="cup-controls"><label for="filtro-copa">Partidos</label><select class="selector" id="filtro-copa" onchange="filtrarCopa(this.value)">
+        ${[['todos','Todos'],['pendientes','Pendientes o en juego'],['finalizados','Finalizados']].map(([id,t]) => `<option value="${id}" ${filtroCopa === id ? 'selected' : ''}>${t}</option>`).join('')}</select>
+        <span class="mini-source">${lista.length} · ${textoSeguro(aviso || datos.actualizado || '')}</span></div>
+        ${lista.length ? lista.slice(0,limiteCopa).map(renderTarjetaPartido).join('') : '<p class="notice">No hay partidos para este filtro.</p>'}
+        ${lista.length > limiteCopa ? '<div class="match-meta"><button class="btn-nav" onclick="limiteCopa += 24; renderContenidoLiga()">Ver más partidos</button></div>' : ''}
+      </section>`;
+    }
 
     function iniciales(nombre) {
       return (nombre || 'J').split(' ').map(x => x[0]).slice(0, 2).join('').toUpperCase();
@@ -477,48 +592,48 @@
       if (manual) document.getElementById('tag-act').textContent = 'Refrescando...';
       try {
         const res = await fetch('datos.json?v=' + Date.now(), { cache: 'no-store' });
-        DATOS = await res.json();
+        if (!res.ok) throw new Error('No se pudieron cargar los datos');
+        const datos = await res.json();
+        if (!Array.isArray(datos.partidos)) throw new Error('Datos de partidos no válidos');
+        DATOS = datos;
         const horaLocal = new Date().toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' });
-        document.getElementById('tag-act').textContent = `Actualizado (${horaLocal}) · Datos: ${DATOS.ultima_actualizacion || '--'} ↻`;
+        document.getElementById('tag-act').textContent = `Consultado ${horaLocal} · Datos: ${DATOS.liga_actualizada || DATOS.ultima_actualizacion || 'sin fecha'} ↻`;
 
         const setJ = new Set();
         (DATOS.partidos || []).forEach(p => {
           if (p.league && p.league.round) setJ.add(p.league.round);
         });
-        jornadas = Array.from(setJ);
+        jornadas = Array.from(setJ).sort((a, b) => {
+          const numero = (j) => Number(j.match(/\d+$/)?.[0] || Infinity);
+          return numero(a) === numero(b) ? a.localeCompare(b, 'es') : numero(a) - numero(b);
+        });
 
-        // Seleccionar exactamente la jornada actual oficial (currentMatchday) o por fecha de hoy
         if (indiceJornada === -1) {
-          if (DATOS.jornada_actual) {
-            const buscada = `Regular Season - ${DATOS.jornada_actual}`;
-            const idxOficial = jornadas.indexOf(buscada);
-            if (idxOficial >= 0) indiceJornada = idxOficial;
-          }
-          if (indiceJornada === -1) {
-            const hoyMs = Date.now();
-            let mejorIdx = 0;
-            let menorDif = Infinity;
-            (DATOS.partidos || []).forEach(p => {
-              const fMs = p.fixture?.date ? new Date(p.fixture.date).getTime() : 0;
-              const dif = Math.abs(fMs - hoyMs);
-              if (fMs && dif < menorDif) {
-                menorDif = dif;
-                const jIdx = jornadas.indexOf(p.league?.round);
-                if (jIdx >= 0) mejorIdx = jIdx;
-              }
-            });
-            indiceJornada = mejorIdx;
-          }
+          // Un partido adelantado no convierte su jornada en la que se disputa hoy.
+          const hoyMs = Date.now();
+          const calendario = (DATOS.partidos || []).filter(p => !anulado(p) && p.fixture?.status?.short !== 'PST');
+          const oficial = `Regular Season - ${DATOS.jornada_actual}`;
+          const cercanos = calendario.filter(p => p.league?.round === oficial && tiempoPartido(p) &&
+            Math.abs(tiempoPartido(p) - hoyMs) <= 5*86400000);
+          const masCercano = calendario.reduce((best,p) => {
+            const t = tiempoPartido(p);
+            if (!t) return best;
+            const score = Math.abs(t-hoyMs);
+            return score < best.score ? {score, round:p.league?.round} : best;
+          }, {score:Infinity,round:null});
+          indiceJornada = Math.max(0, jornadas.indexOf(cercanos.length ? oficial : masCercano.round));
         }
 
         if (clubId) renderVistaClub();
         else irALiga(tabLiga);
       } catch (e) {
-        document.getElementById('app').innerHTML = `<div class="card"><div class="notice">Error al cargar datos.json.</div></div>`;
+        document.getElementById('tag-act').textContent = DATOS ? 'Sin actualización · Reintentar' : 'Datos no disponibles · Reintentar';
+        if (!DATOS) document.getElementById('app').innerHTML = `<div class="card"><div class="notice">No se han podido cargar los partidos. <button class="btn-nav" onclick="cargar(true)">Reintentar</button></div></div>`;
       }
     }
 
     function irALiga(tab = 'partidos') {
+      if (!DATOS) return;
       clubId = null;
       tabLiga = tab;
       jugadorAbierto = null;
@@ -528,6 +643,7 @@
 
     function irAClub(id, tab = 'partidos', ev = null) {
       if (ev) ev.stopPropagation();
+      if (!(DATOS?.clasificacion || []).some(f => String(f.team.id) === String(id))) return;
       clubId = String(id);
       tabClub = tab;
       jugadorAbierto = null;
@@ -539,26 +655,29 @@
     function renderBannerLiga() {
       const temp = DATOS.temporada ? `${DATOS.temporada}/${String(DATOS.temporada + 1).slice(-2)}` : '';
       const logoLiga = 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/LaLiga_logo_2023.svg/512px-LaLiga_logo_2023.svg.png';
-      const nombreLiga = DATOS.liga?.nombre || 'Primera División';
+      const nombreLiga = COPAS[competicionActiva] || DATOS.liga?.nombre || 'Primera División';
 
       document.getElementById('sub-header').innerHTML = `
         <div class="comp-banner">
           <div class="comp-inner">
+            <div class="competition-switch"><label for="comp-select">Competición</label>
+              <select id="comp-select" class="selector" onchange="cambiarCompeticion(this.value)">
+                ${Object.entries({PD:'LaLiga', ...COPAS}).map(([id,nombre])=>`<option value="${id}" ${competicionActiva===id?'selected':''}>${nombre}</option>`).join('')}
+              </select>
+            </div>
             <div class="comp-identity">
-              <div class="comp-logo-box">
-                <img src="${logoLiga}" alt="${nombreLiga}">
-              </div>
+              ${competicionActiva === 'PD' ? `<div class="comp-logo-box"><img src="${logoLiga}" alt=""></div>` : ''}
               <div>
                 <h1>${nombreLiga}</h1>
-                <p>España · Temporada ${temp} · Competición favorita</p>
+                <p>Temporada ${temp}</p>
               </div>
             </div>
-            <div class="of-tabs">
-              <div class="of-tab ${tabLiga === 'partidos' ? 'active' : ''}" onclick="irALiga('partidos')">Partidos</div>
-              <div class="of-tab ${tabLiga === 'clasificacion' ? 'active' : ''}" onclick="irALiga('clasificacion')">Clasificación</div>
-              <div class="of-tab ${tabLiga === 'equipos' ? 'active' : ''}" onclick="irALiga('equipos')">Equipos</div>
-              <div class="of-tab ${tabLiga === 'estadisticas' ? 'active' : ''}" onclick="irALiga('estadisticas')">Estadísticas</div>
-            </div>
+            ${competicionActiva === 'PD' ? `<nav class="of-tabs" aria-label="Secciones de LaLiga">
+              <button type="button" class="of-tab ${tabLiga === 'partidos' ? 'active' : ''}" onclick="irALiga('partidos')">Partidos</button>
+              <button type="button" class="of-tab ${tabLiga === 'clasificacion' ? 'active' : ''}" onclick="irALiga('clasificacion')">Clasificación</button>
+              <button type="button" class="of-tab ${tabLiga === 'equipos' ? 'active' : ''}" onclick="irALiga('equipos')">Equipos</button>
+              <button type="button" class="of-tab ${tabLiga === 'estadisticas' ? 'active' : ''}" onclick="irALiga('estadisticas')">Estadísticas</button>
+            </nav>` : ''}
           </div>
         </div>
       `;
@@ -566,21 +685,18 @@
 
     function calcularBarraMinutos(fixture) {
       const st = fixture.status?.short || 'NS';
-      const startMs = fixture.date ? new Date(fixture.date).getTime() : 0;
-      const diffMin = startMs ? Math.floor((Date.now() - startMs) / 60000) : 0;
-
-      if (['FT', 'AET', 'PEN'].includes(st) || (startMs && diffMin > 125)) {
-        return { pct: 100, label: '90\' · Final', live: false };
+      if (['FT', 'AET', 'PEN'].includes(st)) {
+        return { pct: 100, label: st === 'PEN' ? 'Final · Penaltis' : st === 'AET' ? 'Final · Prórroga' : 'Final', live: false };
       }
-      if (['1H', 'HT', '2H', 'ET', 'LIVE'].includes(st) || (startMs && diffMin >= 0 && diffMin <= 115)) {
-        let minReal = fixture.status?.elapsed || diffMin;
-        if (diffMin > 45 && diffMin <= 60) minReal = 45;
-        else if (diffMin > 60) minReal = Math.min(90, diffMin - 15);
-        minReal = Math.max(1, Math.min(90, minReal));
-        const pct = Math.min(100, Math.round((minReal / 90) * 100));
-        return { pct, label: `${minReal}' · En juego`, live: true };
+      if (st === 'HT') return { pct: 50, label: 'Descanso', live: true };
+      if (['1H', '2H', 'ET', 'LIVE'].includes(st)) {
+        const minuto = fixture.status?.elapsed;
+        if (fixture.status?.minuto_confirmado !== true || !Number.isFinite(minuto) || minuto <= 0) return { pct: 0, label: 'En juego · Sin minuto confirmado', live: true };
+        return { pct: Math.min(100, Math.round(minuto / 90 * 100)), label: `${minuto}' · En juego`, live: true };
       }
-      return { pct: 0, label: '0\' · Próximo', live: false };
+      const estados = { PST: 'Aplazado', CANC: 'Cancelado', SUSP: 'Suspendido', ABD: 'Abandonado', AWD: 'Resultado asignado', TBD: 'Por determinar' };
+      const horaPasada = fixture.date && new Date(fixture.date).getTime() <= Date.now();
+      return { pct: 0, label: estados[st] || (horaPasada ? 'Estado por confirmar' : 'Próximo'), live: false };
     }
 
     function togglePartido(id) {
@@ -595,30 +711,39 @@
       const away = p.teams?.away || {};
       const goals = p.goals || {};
       const ht = p.halftime || {};
-      const fecha = fx.date ? new Date(fx.date).toLocaleString('es-ES', { weekday: 'short', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' }) : '';
+      const estado = fx.status?.short;
+      const horaConfirmada = fx.hora_confirmada ??
+        !(estado === 'NS' && /T00:00:00(?:Z|\+00:00)$/.test(fx.date || ''));
+      const fecha = fx.date ? new Date(fx.date).toLocaleString('es-ES', {
+        weekday:'short', day:'2-digit', month:'short', ...(horaConfirmada ? {hour:'2-digit',minute:'2-digit'} : {})
+      }) : '';
       const barra = calcularBarraMinutos(fx);
-      const marcador = (goals.home !== null && goals.home !== undefined)
+      const marcador = (Number.isFinite(goals.home) && Number.isFinite(goals.away))
         ? `${goals.home} - ${goals.away}`
-        : (fx.date ? new Date(fx.date).toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' }) : 'vs');
+        : (fx.date && horaConfirmada && !['PST','CANC','SUSP'].includes(estado) ?
+          new Date(fx.date).toLocaleTimeString('es-ES', { hour:'2-digit', minute:'2-digit' }) : 'vs');
       const abierto = partidoAbierto === fx.id;
+      const linkEquipo = (t) => Number.isInteger(t.id) && (DATOS.clasificacion || []).some(f => f.team.id === t.id)
+        ? `<button class="team-link" onclick="irAClub(${t.id}, 'partidos', event)">${textoSeguro(t.name)}</button>`
+        : `<span>${textoSeguro(t.name)}</span>`;
 
       const clubLocal = (DATOS.clubes || {})[String(home.id)];
       const clubVisit = (DATOS.clubes || {})[String(away.id)];
 
       return `
-        <div class="match-row" onclick="togglePartido(${fx.id})">
+        <div class="match-row">
           <div class="match-top">
             <span>${p.league?.name || 'Primera División'} · ${(p.league?.round || '').replace('Regular Season - ', 'Jornada ')}</span>
-            <span>${fecha} · ▾ Detalles</span>
+            <button type="button" class="detail-button" aria-expanded="${abierto}" onclick="togglePartido(${fx.id})">${fecha ? fecha + (!horaConfirmada ? ' · Hora por confirmar · ' : ' · ') : ''}Detalles</button>
           </div>
           <div class="match-grid">
-            <div class="m-team" onclick="irAClub(${home.id}, 'partidos', event)">
+            <div class="m-team">
               <img src="${home.logo || ''}" alt="">
-              <span>${home.name || ''}</span>
+              ${linkEquipo(home)}
             </div>
             <div class="m-score ${barra.live ? 'live' : ''}">${marcador}</div>
-            <div class="m-team away" onclick="irAClub(${away.id}, 'partidos', event)">
-              <span>${away.name || ''}</span>
+            <div class="m-team away">
+              ${linkEquipo(away)}
               <img src="${away.logo || ''}" alt="">
             </div>
           </div>
@@ -633,7 +758,7 @@
               <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
                 <span><strong>Descanso:</strong> ${(ht.home !== null && ht.home !== undefined) ? `${ht.home} - ${ht.away}` : 'Pendiente'}</span>
                 <span><strong>Estadio:</strong> ${clubLocal?.estadio || 'Por confirmar'}</span>
-                <span><strong>Árbitro:</strong> ${fx.arbitro || 'Designado por RFEF'}</span>
+                <span><strong>Árbitro:</strong> ${textoSeguro(fx.arbitro || 'Por confirmar')}</span>
               </div>
               <div style="display:grid; grid-template-columns: 1fr 1fr; gap:0.75rem; border-top:1px solid var(--border); padding-top:0.55rem; margin-top:0.4rem;">
                 <div>
@@ -655,6 +780,7 @@
 
     function renderContenidoLiga() {
       const app = document.getElementById('app');
+      if (competicionActiva !== 'PD') return renderCopa();
 
       if (tabLiga === 'partidos') {
         const jornadaActual = jornadas[indiceJornada] || '';
@@ -665,7 +791,7 @@
           <div class="card">
             <div class="jornada-bar">
               <button class="btn-nav" ${indiceJornada <= 0 ? 'disabled' : ''} onclick="cambiarJornada(-1)">← Anterior</button>
-              <select class="jornada-select" onchange="seleccionarJornada(this.value)">${opciones}</select>
+              <select class="jornada-select" aria-label="Jornada" onchange="seleccionarJornada(this.value)">${opciones}</select>
               <button class="btn-nav" ${indiceJornada >= jornadas.length - 1 ? 'disabled' : ''} onclick="cambiarJornada(1)">Siguiente →</button>
             </div>
             ${lista.length ? lista.map(renderTarjetaPartido).join('') : '<div class="notice">No hay partidos en esta jornada.</div>'}
@@ -844,9 +970,9 @@
             <button class="btn-nav" onclick="irALiga('partidos')">← Volver a la Liga</button>
           </div>
           <div class="of-tabs">
-            <div class="of-tab ${tabClub === 'partidos' ? 'active' : ''}" onclick="irAClub('${clubId}', 'partidos')">Partidos</div>
-            <div class="of-tab ${tabClub === 'plantilla' ? 'active' : ''}" onclick="irAClub('${clubId}', 'plantilla')">Plantilla y Stats</div>
-            <div class="of-tab ${tabClub === 'clasificacion' ? 'active' : ''}" onclick="irAClub('${clubId}', 'clasificacion')">Clasificación</div>
+            <button type="button" class="of-tab ${tabClub === 'partidos' ? 'active' : ''}" onclick="irAClub('${clubId}', 'partidos')">Partidos</button>
+            <button type="button" class="of-tab ${tabClub === 'plantilla' ? 'active' : ''}" onclick="irAClub('${clubId}', 'plantilla')">Plantilla y Stats</button>
+            <button type="button" class="of-tab ${tabClub === 'clasificacion' ? 'active' : ''}" onclick="irAClub('${clubId}', 'clasificacion')">Clasificación</button>
           </div>
         </div>
       `;
@@ -857,9 +983,11 @@
       }
 
       if (tabClub === 'partidos') {
-        const listaPartidos = (clubExtra?.partidos_todas_competiciones?.length)
-          ? clubExtra.partidos_todas_competiciones
-          : (DATOS.partidos || []).filter(p => String(p.teams?.home?.id) === clubId || String(p.teams?.away?.id) === clubId);
+        const todos = [...(DATOS.partidos || []),
+          ...Object.keys(COPAS).flatMap(codigo => todasCopas(codigo).partidos)];
+        const listaPartidos = [...new Map(todos
+          .filter(p => [p.teams?.home?.id, p.teams?.away?.id].some(id => String(id) === clubId))
+          .map(p => [p.fixture.id,p])).values()].sort((a,b)=>tiempoPartido(a)-tiempoPartido(b));
 
         app.innerHTML = cabeceraClub + `
           <div class="card">
@@ -875,31 +1003,38 @@
         if (!plantilla.length) {
           app.innerHTML = cabeceraClub + `
             <div class="card">
-              <div class="notice">La plantilla de ${nombre} se está descargando automáticamente en ciclos de 5 minutos (3 clubes por ciclo para no saturar la API).</div>
+              <div class="notice">Todavía no hay una plantilla disponible para ${textoSeguro(nombre)}. Se irá incorporando conforme la fuente devuelva los datos.</div>
             </div>
           `;
           return;
         }
 
         const procesados = plantilla.map(j => {
-          const stats = j.estadisticas_competiciones || [];
-          const totMin = stats.reduce((s, x) => s + (x.minutos || 0), 0);
-          const totAp = stats.reduce((s, x) => s + (x.apariciones || 0), 0);
-          const totTit = stats.reduce((s, x) => s + (x.titularidades || 0), 0);
-          const totSup = Math.max(0, totAp - totTit);
-          const totGol = stats.reduce((s, x) => s + (x.goles || 0), 0);
-          const totAsis = stats.reduce((s, x) => s + (x.asistencias || 0), 0);
-          const totAmar = stats.reduce((s, x) => s + (x.amarillas || 0), 0);
-          const totRoja = stats.reduce((s, x) => s + (x.rojas || 0), 0);
-          const promMin = totAp > 0 ? Math.round(totMin / totAp) : 0;
-          const ga90 = totMin >= 90 ? (((totGol + totAsis) / totMin) * 90).toFixed(2) : '0.00';
-          const pos = stats[0]?.posicion || '-';
-          return { ...j, totMin, totAp, totTit, totSup, totGol, totAsis, totAmar, totRoja, promMin, ga90, pos };
+          const detalle = j.temporada_stats === DATOS.temporada && j.fuente_stats === 'api-football';
+          const goleador = (DATOS.goleadores || []).find(g => g.id === j.id && String(g.clubId) === clubId);
+          const stats = detalle ? j.estadisticas_competiciones || [] : (goleador ? [{
+            competicion: 'Primera División', apariciones: goleador.partidos,
+            goles: goleador.goles, asistencias: goleador.asistencias
+          }] : []);
+          const tot = (k) => stats.length ? suma(...stats.map(x => x[k])) : null;
+          const totMin = tot('minutos'), totAp = tot('apariciones'), totTit = tot('titularidades');
+          const totSup = Number.isFinite(totAp) && Number.isFinite(totTit) ? Math.max(0,totAp-totTit) : null;
+          const totGol = tot('goles'), totAsis = tot('asistencias');
+          const totAmar = tot('amarillas'), totRoja = tot('rojas');
+          const promMin = totMin !== null && totAp > 0 ? Math.round(totMin/totAp) : null;
+          const totalGA = suma(totGol,totAsis);
+          const ga90 = totMin >= 90 && totalGA !== null ? totalGA / totMin * 90 : null;
+          const pos = traducirPos(j.posicion || j.estadisticas_competiciones?.[0]?.posicion);
+          return { ...j, stats, detalle, totMin, totAp, totTit, totSup, totGol, totAsis, totAmar, totRoja, promMin, ga90, pos };
         });
-
-        procesados.sort((a, b) => (Number(b[ordenCol]) - Number(a[ordenCol])) * (ordenDir === -1 ? 1 : -1));
-        const maxMinClub = Math.max(...procesados.map(x => x.totMin), 1);
-
+        procesados.sort((a,b)=> {
+          const av=a[ordenCol], bv=b[ordenCol];
+          if (av===null && bv===null) return (a.nombre || '').localeCompare(b.nombre || '', 'es');
+          if (av===null) return 1;
+          if (bv===null) return -1;
+          return (av-bv)*ordenDir;
+        });
+        const maxMinClub = Math.max(...procesados.map(x => x.totMin || 0), 1);
         const filasJug = procesados.map(j => {
           const abierto = jugadorAbierto === j.id;
           return `
@@ -908,26 +1043,26 @@
                 <div class="m-team">
                   ${renderAvatar(j.foto, j.nombre, 34)}
                   <div>
-                    <div>${j.nombre}</div>
+                    <button class="team-link" type="button" aria-expanded="${abierto}" onclick="event.stopPropagation(); toggleJugador(${j.id})">${textoSeguro(j.nombre)}</button>
                     <div style="font-size:0.74rem; color:var(--muted);">${j.pos}${j.edad ? ' · ' + j.edad + ' años' : ''}</div>
                   </div>
                 </div>
               </td>
               <td style="min-width:135px;">
                 <div style="display:flex; justify-content:space-between; font-size:0.78rem; font-weight:800; margin-bottom:4px;">
-                  <span>${j.totMin}'</span>
-                  <span style="color:var(--muted);">${j.promMin}'/p</span>
+                  <span>${minValor(j.totMin)}</span>
+                  <span style="color:var(--muted);">${minValor(j.promMin)}/p</span>
                 </div>
                 <div class="minute-track">
                   <div class="minute-fill" style="width:${Math.round((j.totMin / maxMinClub) * 100)}%"></div>
                 </div>
               </td>
-              <td class="num">${j.totAp}</td>
-              <td class="num">${j.totTit}</td>
-              <td class="num">${j.totSup}</td>
-              <td class="num pts">${j.totGol}</td>
-              <td class="num">${j.totAsis}</td>
-              <td class="num"><strong>${j.ga90}</strong></td>
+              <td class="num">${valor(j.totAp)}</td>
+              <td class="num">${valor(j.totTit)}</td>
+              <td class="num">${valor(j.totSup)}</td>
+              <td class="num pts">${valor(j.totGol)}</td>
+              <td class="num">${valor(j.totAsis)}</td>
+              <td class="num"><strong>${j.ga90?.toFixed(2) ?? '—'}</strong></td>
             </tr>
             ${abierto ? `
               <tr>
@@ -940,23 +1075,24 @@
                         <div style="color:var(--muted); font-size:0.78rem;">${j.pos} · ${j.nacionalidad || ''} ${j.edad ? '· ' + j.edad + ' años' : ''}</div>
                       </div>
                     </div>
+                    <p class="mini-source">${j.detalle ? 'Estadísticas de temporada' : j.stats.length ? 'Ranking de goleadores de LaLiga · cobertura parcial' : 'Sin estadísticas publicadas'}</p>
                     <div class="stats-kpi-grid">
-                      <div class="kpi-box"><span>Minutos totales</span><strong>${j.totMin}'</strong></div>
-                      <div class="kpi-box"><span>Media min/partido</span><strong>${j.promMin}'</strong></div>
-                      <div class="kpi-box"><span>Partidos (Tit / Sup)</span><strong>${j.totAp} (${j.totTit}/${j.totSup})</strong></div>
-                      <div class="kpi-box"><span>Goles + Asist.</span><strong>${j.totGol + j.totAsis}</strong></div>
-                      <div class="kpi-box"><span>G+A cada 90'</span><strong>${j.ga90}</strong></div>
-                      <div class="kpi-box"><span>Tarjetas (A / R)</span><strong>${j.totAmar} / ${j.totRoja}</strong></div>
+                      <div class="kpi-box"><span>Minutos totales</span><strong>${minValor(j.totMin)}</strong></div>
+                      <div class="kpi-box"><span>Media min/partido</span><strong>${minValor(j.promMin)}</strong></div>
+                      <div class="kpi-box"><span>Partidos (Tit / Sup)</span><strong>${valor(j.totAp)} (${valor(j.totTit)}/${valor(j.totSup)})</strong></div>
+                      <div class="kpi-box"><span>Goles + Asist.</span><strong>${valor(suma(j.totGol,j.totAsis))}</strong></div>
+                      <div class="kpi-box"><span>G+A cada 90'</span><strong>${j.ga90?.toFixed(2) ?? '—'}</strong></div>
+                      <div class="kpi-box"><span>Tarjetas (A / R)</span><strong>${valor(j.totAmar)} / ${valor(j.totRoja)}</strong></div>
                     </div>
                     <div class="comp-pill-grid">
-                      ${(j.estadisticas_competiciones || []).map(st => `
+                      ${j.stats.map(st => `
                         <div class="comp-mini-card">
                           <div style="font-weight:800; color:var(--liga-dark);">${st.competicion || 'Competición'}</div>
                           <div style="margin-top:4px; color:var(--muted); font-size:0.78rem;">
-                            Min: <strong>${st.minutos}'</strong> · PJ: <strong>${st.apariciones}</strong> (Tit: ${st.titularidades})
+                            Min: <strong>${minValor(st.minutos)}</strong> · PJ: <strong>${valor(st.apariciones)}</strong> (Tit: ${valor(st.titularidades)})
                           </div>
                           <div style="margin-top:2px; font-size:0.78rem;">
-                            Goles: <strong>${st.goles}</strong> · Asist: <strong>${st.asistencias}</strong> · Nota: <strong>${st.valoracion ? Number(st.valoracion).toFixed(2) : '-'}</strong>
+                            Goles: <strong>${valor(st.goles)}</strong> · Asist: <strong>${valor(st.asistencias)}</strong> · Nota: <strong>${st.valoracion ? Number(st.valoracion).toFixed(2) : '-'}</strong>
                           </div>
                         </div>
                       `).join('')}
@@ -971,9 +1107,10 @@
         app.innerHTML = cabeceraClub + `
           <div class="card">
             <div class="card-head">
-              <h2>Plantilla y Rendimiento Individual (${procesados.length} jugadores · toca un jugador para abrir su ficha)</h2>
+              <h2>Plantilla y estadísticas · ${procesados.length} jugadores</h2>
             </div>
-            <div style="overflow-x:auto;">
+            <p class="match-meta">— significa que no hay dato, no cero. Goleadores de Liga y cifras detalladas de temporada se distinguen en la ficha.</p>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Tabla de la plantilla">
               <table>
                 <thead>
                   <tr>
@@ -995,6 +1132,12 @@
       }
     }
 
+    function traducirPos(pos) {
+      const posiciones = {Goalkeeper:'Portero',Defence:'Defensa',Defender:'Defensa',
+        Midfield:'Centrocampista',Midfielder:'Centrocampista',Offence:'Delantero',Attacker:'Delantero'};
+      return posiciones[pos] || pos || 'Sin posición';
+    }
+
     function ordenarPlantilla(col) {
       if (ordenCol === col) ordenDir *= -1;
       else { ordenCol = col; ordenDir = -1; }
@@ -1007,7 +1150,7 @@
     }
 
     cargar();
-    setInterval(() => cargar(true), 60000);
+    setInterval(() => { if (!document.hidden && document.activeElement?.tagName !== 'SELECT') cargar(); }, 60000);
   </script>
 </body>
 </html>
