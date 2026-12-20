@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-20 16:29 UTC",
+  "ultima_actualizacion": "2026-12-20 17:27 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -55,7 +55,7 @@
     {
       "rank": 3,
       "points": 38,
-      "goalsDiff": 16,
+      "goalsDiff": 17,
       "form": "",
       "team": {
         "id": 78,
@@ -69,7 +69,7 @@
         "draw": 2,
         "lose": 4,
         "goals": {
-          "for": 38,
+          "for": 39,
           "against": 22
         }
       }
@@ -341,7 +341,7 @@
     {
       "rank": 16,
       "points": 14,
-      "goalsDiff": -6,
+      "goalsDiff": -7,
       "form": "",
       "team": {
         "id": 558,
@@ -356,7 +356,7 @@
         "lose": 7,
         "goals": {
           "for": 14,
-          "against": 20
+          "against": 21
         }
       }
     },
@@ -6635,8 +6635,8 @@
         "date": "2026-12-20T15:15:00Z",
         "arbitro": "Juan Martínez Munuera",
         "status": {
-          "short": "LIVE",
-          "elapsed": 55
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6659,7 +6659,7 @@
       },
       "goals": {
         "home": 0,
-        "away": 1
+        "away": 2
       },
       "halftime": {
         "home": 0,
@@ -14683,7 +14683,7 @@
       "club": "Elche",
       "clubId": 285,
       "escudo": "https://crests.football-data.org/285.png",
-      "partidos": 16,
+      "partidos": 17,
       "goles": 6,
       "asistencias": 0,
       "penaltis": 1
@@ -14738,7 +14738,7 @@
       "club": "Levante",
       "clubId": 88,
       "escudo": "https://crests.football-data.org/88.png",
-      "partidos": 15,
+      "partidos": 16,
       "goles": 5,
       "asistencias": 1,
       "penaltis": 0
@@ -14762,7 +14762,7 @@
       "escudo": "https://crests.football-data.org/78.png",
       "partidos": 15,
       "goles": 5,
-      "asistencias": 3,
+      "asistencias": 4,
       "penaltis": 0
     },
     {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 16:29 UTC",
+      "actualizado": "2026-12-20 17:26 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 16:29 UTC",
+      "actualizado": "2026-12-20 17:26 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 16:29 UTC",
+      "actualizado": "2026-12-20 17:27 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19492,8 +19492,8 @@
             "date": "2026-12-20T15:15:00Z",
             "arbitro": "Juan Martínez Munuera",
             "status": {
-              "short": "LIVE",
-              "elapsed": 55
+              "short": "FT",
+              "elapsed": 90
             }
           },
           "league": {
@@ -19516,7 +19516,7 @@
           },
           "goals": {
             "home": 0,
-            "away": 1
+            "away": 2
           },
           "halftime": {
             "home": 0,
@@ -20698,7 +20698,7 @@
               "titularidades": 0,
               "minutos": 0,
               "goles": 5,
-              "asistencias": 3,
+              "asistencias": 4,
               "amarillas": 0,
               "rojas": 0,
               "valoracion": null
