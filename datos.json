@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-20 18:48 UTC",
+  "ultima_actualizacion": "2026-12-20 19:27 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -186,8 +186,8 @@
     },
     {
       "rank": 9,
-      "points": 22,
-      "goalsDiff": 1,
+      "points": 24,
+      "goalsDiff": 3,
       "form": "",
       "team": {
         "id": 263,
@@ -197,11 +197,11 @@
       },
       "all": {
         "played": 17,
-        "win": 5,
-        "draw": 7,
+        "win": 6,
+        "draw": 6,
         "lose": 5,
         "goals": {
-          "for": 25,
+          "for": 27,
           "against": 24
         }
       }
@@ -406,8 +406,8 @@
     },
     {
       "rank": 19,
-      "points": 13,
-      "goalsDiff": -9,
+      "points": 12,
+      "goalsDiff": -11,
       "form": "",
       "team": {
         "id": 285,
@@ -418,11 +418,11 @@
       "all": {
         "played": 17,
         "win": 2,
-        "draw": 7,
-        "lose": 8,
+        "draw": 6,
+        "lose": 9,
         "goals": {
           "for": 17,
-          "against": 26
+          "against": 28
         }
       }
     },
@@ -6695,7 +6695,7 @@
         }
       },
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "halftime": {
@@ -6732,7 +6732,7 @@
         }
       },
       "goals": {
-        "home": 0,
+        "home": 2,
         "away": 0
       },
       "halftime": {
@@ -14529,7 +14529,7 @@
       "club": "Real Madrid",
       "clubId": 86,
       "escudo": "https://crests.football-data.org/86.png",
-      "partidos": 17,
+      "partidos": 18,
       "goles": 15,
       "asistencias": 3,
       "penaltis": 4
@@ -14612,6 +14612,17 @@
       "penaltis": 2
     },
     {
+      "id": 11113,
+      "nombre": "Lucas Boyé",
+      "club": "Alavés",
+      "clubId": 263,
+      "escudo": "https://crests.football-data.org/263.png",
+      "partidos": 16,
+      "goles": 8,
+      "asistencias": 1,
+      "penaltis": 2
+    },
+    {
       "id": 16739,
       "nombre": "Alejandro Grimaldo",
       "club": "Atleti",
@@ -14628,7 +14639,7 @@
       "club": "Deportivo",
       "clubId": 560,
       "escudo": "https://crests.football-data.org/560.png",
-      "partidos": 13,
+      "partidos": 14,
       "goles": 7,
       "asistencias": 2,
       "penaltis": 0
@@ -14654,17 +14665,6 @@
       "goles": 7,
       "asistencias": 2,
       "penaltis": 0
-    },
-    {
-      "id": 11113,
-      "nombre": "Lucas Boyé",
-      "club": "Alavés",
-      "clubId": 263,
-      "escudo": "https://crests.football-data.org/263.png",
-      "partidos": 16,
-      "goles": 7,
-      "asistencias": 1,
-      "penaltis": 2
     },
     {
       "id": 82516,
@@ -14727,7 +14727,7 @@
       "club": "Real Madrid",
       "clubId": 86,
       "escudo": "https://crests.football-data.org/86.png",
-      "partidos": 16,
+      "partidos": 17,
       "goles": 5,
       "asistencias": 6,
       "penaltis": 0
@@ -14760,7 +14760,7 @@
       "club": "Real Madrid",
       "clubId": 86,
       "escudo": "https://crests.football-data.org/86.png",
-      "partidos": 17,
+      "partidos": 18,
       "goles": 5,
       "asistencias": 7,
       "penaltis": 0
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 18:47 UTC",
+      "actualizado": "2026-12-20 19:27 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 18:48 UTC",
+      "actualizado": "2026-12-20 19:27 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18637,7 +18637,7 @@
             {
               "competicion": "Primera División",
               "posicion": "Midfield",
-              "apariciones": 16,
+              "apariciones": 17,
               "titularidades": 0,
               "minutos": 0,
               "goles": 5,
@@ -18659,7 +18659,7 @@
             {
               "competicion": "Primera División",
               "posicion": "Midfield",
-              "apariciones": 17,
+              "apariciones": 18,
               "titularidades": 0,
               "minutos": 0,
               "goles": 5,
@@ -18747,7 +18747,7 @@
             {
               "competicion": "Primera División",
               "posicion": "Offence",
-              "apariciones": 17,
+              "apariciones": 18,
               "titularidades": 0,
               "minutos": 0,
               "goles": 15,
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 18:48 UTC",
+      "actualizado": "2026-12-20 19:27 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
