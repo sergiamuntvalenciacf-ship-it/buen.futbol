@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-20 17:27 UTC",
+  "ultima_actualizacion": "2026-12-20 18:05 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -186,6 +186,28 @@
     },
     {
       "rank": 9,
+      "points": 22,
+      "goalsDiff": 1,
+      "form": "",
+      "team": {
+        "id": 263,
+        "name": "Alavés",
+        "fullName": "Deportivo Alavés",
+        "logo": "https://crests.football-data.org/263.png"
+      },
+      "all": {
+        "played": 17,
+        "win": 5,
+        "draw": 7,
+        "lose": 5,
+        "goals": {
+          "for": 25,
+          "against": 24
+        }
+      }
+    },
+    {
+      "rank": 10,
       "points": 21,
       "goalsDiff": 2,
       "form": "",
@@ -203,28 +225,6 @@
         "goals": {
           "for": 19,
           "against": 17
-        }
-      }
-    },
-    {
-      "rank": 10,
-      "points": 21,
-      "goalsDiff": 1,
-      "form": "",
-      "team": {
-        "id": 263,
-        "name": "Alavés",
-        "fullName": "Deportivo Alavés",
-        "logo": "https://crests.football-data.org/263.png"
-      },
-      "all": {
-        "played": 16,
-        "win": 5,
-        "draw": 6,
-        "lose": 5,
-        "goals": {
-          "for": 25,
-          "against": 24
         }
       }
     },
@@ -362,7 +362,7 @@
     },
     {
       "rank": 17,
-      "points": 13,
+      "points": 14,
       "goalsDiff": -8,
       "form": "",
       "team": {
@@ -372,9 +372,9 @@
         "logo": "https://crests.football-data.org/88.png"
       },
       "all": {
-        "played": 16,
+        "played": 17,
         "win": 2,
-        "draw": 7,
+        "draw": 8,
         "lose": 7,
         "goals": {
           "for": 22,
@@ -384,7 +384,7 @@
     },
     {
       "rank": 18,
-      "points": 13,
+      "points": 14,
       "goalsDiff": -18,
       "form": "",
       "team": {
@@ -394,9 +394,9 @@
         "logo": "https://crests.football-data.org/82.png"
       },
       "all": {
-        "played": 16,
+        "played": 17,
         "win": 3,
-        "draw": 4,
+        "draw": 5,
         "lose": 9,
         "goals": {
           "for": 8,
@@ -406,7 +406,7 @@
     },
     {
       "rank": 19,
-      "points": 12,
+      "points": 13,
       "goalsDiff": -9,
       "form": "",
       "team": {
@@ -416,9 +416,9 @@
         "logo": "https://crests.football-data.org/285.png"
       },
       "all": {
-        "played": 16,
+        "played": 17,
         "win": 2,
-        "draw": 6,
+        "draw": 7,
         "lose": 8,
         "goals": {
           "for": 17,
@@ -6598,8 +6598,8 @@
         "date": "2026-12-20T13:00:00Z",
         "arbitro": "Adrián Cordero Vega",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6621,12 +6621,12 @@
         }
       },
       "goals": {
-        "home": 3,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 1,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
@@ -6635,8 +6635,8 @@
         "date": "2026-12-20T15:15:00Z",
         "arbitro": "Juan Martínez Munuera",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6658,12 +6658,12 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 0,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
@@ -6744,7 +6744,7 @@
       "fixture": {
         "id": 564796,
         "date": "2026-12-20T20:00:00Z",
-        "arbitro": "",
+        "arbitro": "Javier Alberola Rojas",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 17:26 UTC",
+      "actualizado": "2026-12-20 18:05 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 17:26 UTC",
+      "actualizado": "2026-12-20 18:05 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -17499,7 +17499,7 @@
           "fixture": {
             "id": 564796,
             "date": "2026-12-20T20:00:00Z",
-            "arbitro": "",
+            "arbitro": "Javier Alberola Rojas",
             "status": {
               "short": "NS",
               "elapsed": 0
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 17:27 UTC",
+      "actualizado": "2026-12-20 18:05 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19492,8 +19492,8 @@
             "date": "2026-12-20T15:15:00Z",
             "arbitro": "Juan Martínez Munuera",
             "status": {
-              "short": "FT",
-              "elapsed": 90
+              "short": "NS",
+              "elapsed": 0
             }
           },
           "league": {
@@ -19515,12 +19515,12 @@
             }
           },
           "goals": {
-            "home": 0,
-            "away": 2
+            "home": null,
+            "away": null
           },
           "halftime": {
-            "home": 0,
-            "away": 1
+            "home": null,
+            "away": null
           }
         },
         {
