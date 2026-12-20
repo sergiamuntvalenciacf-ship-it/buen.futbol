@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-20 21:23 UTC",
+  "ultima_actualizacion": "2026-12-20 22:04 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -33,7 +33,7 @@
     {
       "rank": 2,
       "points": 43,
-      "goalsDiff": 31,
+      "goalsDiff": 33,
       "form": "",
       "team": {
         "id": 86,
@@ -47,7 +47,7 @@
         "draw": 1,
         "lose": 3,
         "goals": {
-          "for": 45,
+          "for": 47,
           "against": 14
         }
       }
@@ -275,7 +275,7 @@
     {
       "rank": 13,
       "points": 19,
-      "goalsDiff": -5,
+      "goalsDiff": -7,
       "form": "",
       "team": {
         "id": 560,
@@ -290,7 +290,7 @@
         "lose": 6,
         "goals": {
           "for": 20,
-          "against": 25
+          "against": 27
         }
       }
     },
@@ -6598,8 +6598,8 @@
         "date": "2026-12-20T13:00:00Z",
         "arbitro": "Adrián Cordero Vega",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6621,12 +6621,12 @@
         }
       },
       "goals": {
-        "home": 3,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 1,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
@@ -6635,8 +6635,8 @@
         "date": "2026-12-20T15:15:00Z",
         "arbitro": "Juan Martínez Munuera",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6658,12 +6658,12 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 0,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
@@ -6672,8 +6672,8 @@
         "date": "2026-12-20T17:30:00Z",
         "arbitro": "José Munuera Montero",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6695,12 +6695,12 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 0,
-        "away": 0
+        "home": null,
+        "away": null
       }
     },
     {
@@ -6709,8 +6709,8 @@
         "date": "2026-12-20T17:30:00Z",
         "arbitro": "José Sánchez Martínez",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6732,12 +6732,12 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 0,
-        "away": 0
+        "home": null,
+        "away": null
       }
     },
     {
@@ -6746,8 +6746,8 @@
         "date": "2026-12-20T20:00:00Z",
         "arbitro": "Javier Alberola Rojas",
         "status": {
-          "short": "LIVE",
-          "elapsed": 55
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6769,12 +6769,12 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 0,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
@@ -14530,8 +14530,8 @@
       "clubId": 86,
       "escudo": "https://crests.football-data.org/86.png",
       "partidos": 18,
-      "goles": 16,
-      "asistencias": 3,
+      "goles": 17,
+      "asistencias": 4,
       "penaltis": 5
     },
     {
@@ -14667,6 +14667,17 @@
       "penaltis": 0
     },
     {
+      "id": 125010,
+      "nombre": "Jude Bellingham",
+      "club": "Real Madrid",
+      "clubId": 86,
+      "escudo": "https://crests.football-data.org/86.png",
+      "partidos": 17,
+      "goles": 6,
+      "asistencias": 6,
+      "penaltis": 0
+    },
+    {
       "id": 82516,
       "nombre": "Luka Sučić",
       "club": "Real Sociedad",
@@ -14722,17 +14733,6 @@
       "penaltis": 0
     },
     {
-      "id": 125010,
-      "nombre": "Jude Bellingham",
-      "club": "Real Madrid",
-      "clubId": 86,
-      "escudo": "https://crests.football-data.org/86.png",
-      "partidos": 17,
-      "goles": 5,
-      "asistencias": 6,
-      "penaltis": 0
-    },
-    {
       "id": 171964,
       "nombre": "Giuliano Simeone",
       "club": "Atleti",
@@ -14762,7 +14762,7 @@
       "escudo": "https://crests.football-data.org/86.png",
       "partidos": 18,
       "goles": 5,
-      "asistencias": 7,
+      "asistencias": 8,
       "penaltis": 0
     },
     {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 21:23 UTC",
+      "actualizado": "2026-12-20 22:04 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 21:23 UTC",
+      "actualizado": "2026-12-20 22:04 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -17501,8 +17501,8 @@
             "date": "2026-12-20T20:00:00Z",
             "arbitro": "Javier Alberola Rojas",
             "status": {
-              "short": "LIVE",
-              "elapsed": 55
+              "short": "NS",
+              "elapsed": 0
             }
           },
           "league": {
@@ -17524,12 +17524,12 @@
             }
           },
           "goals": {
-            "home": 0,
-            "away": 1
+            "home": null,
+            "away": null
           },
           "halftime": {
-            "home": 0,
-            "away": 1
+            "home": null,
+            "away": null
           }
         },
         {
@@ -18640,7 +18640,7 @@
               "apariciones": 17,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 5,
+              "goles": 6,
               "asistencias": 6,
               "amarillas": 0,
               "rojas": 0,
@@ -18663,7 +18663,7 @@
               "titularidades": 0,
               "minutos": 0,
               "goles": 5,
-              "asistencias": 7,
+              "asistencias": 8,
               "amarillas": 0,
               "rojas": 0,
               "valoracion": null
@@ -18750,8 +18750,8 @@
               "apariciones": 18,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 16,
-              "asistencias": 3,
+              "goles": 17,
+              "asistencias": 4,
               "amarillas": 0,
               "rojas": 0,
               "valoracion": null
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 21:23 UTC",
+      "actualizado": "2026-12-20 22:04 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19492,8 +19492,8 @@
             "date": "2026-12-20T15:15:00Z",
             "arbitro": "Juan Martínez Munuera",
             "status": {
-              "short": "FT",
-              "elapsed": 90
+              "short": "NS",
+              "elapsed": 0
             }
           },
           "league": {
@@ -19515,12 +19515,12 @@
             }
           },
           "goals": {
-            "home": 0,
-            "away": 2
+            "home": null,
+            "away": null
           },
           "halftime": {
-            "home": 0,
-            "away": 1
+            "home": null,
+            "away": null
           }
         },
         {
