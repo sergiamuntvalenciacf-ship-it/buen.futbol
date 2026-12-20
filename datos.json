@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-20 22:04 UTC",
+  "ultima_actualizacion": "2026-12-20 22:46 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -6598,8 +6598,8 @@
         "date": "2026-12-20T13:00:00Z",
         "arbitro": "Adrián Cordero Vega",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6621,12 +6621,12 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 2
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     },
     {
@@ -6635,8 +6635,8 @@
         "date": "2026-12-20T15:15:00Z",
         "arbitro": "Juan Martínez Munuera",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6658,12 +6658,12 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       }
     },
     {
@@ -6672,8 +6672,8 @@
         "date": "2026-12-20T17:30:00Z",
         "arbitro": "José Munuera Montero",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6695,12 +6695,12 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
@@ -6709,8 +6709,8 @@
         "date": "2026-12-20T17:30:00Z",
         "arbitro": "José Sánchez Martínez",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6732,12 +6732,12 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
@@ -6746,8 +6746,8 @@
         "date": "2026-12-20T20:00:00Z",
         "arbitro": "Javier Alberola Rojas",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6769,12 +6769,12 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 3
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       }
     },
     {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 22:04 UTC",
+      "actualizado": "2026-12-20 22:45 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 22:04 UTC",
+      "actualizado": "2026-12-20 22:45 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -17501,8 +17501,8 @@
             "date": "2026-12-20T20:00:00Z",
             "arbitro": "Javier Alberola Rojas",
             "status": {
-              "short": "NS",
-              "elapsed": 0
+              "short": "FT",
+              "elapsed": 90
             }
           },
           "league": {
@@ -17524,12 +17524,12 @@
             }
           },
           "goals": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 3
           },
           "halftime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 1
           }
         },
         {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 22:04 UTC",
+      "actualizado": "2026-12-20 22:46 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19492,8 +19492,8 @@
             "date": "2026-12-20T15:15:00Z",
             "arbitro": "Juan Martínez Munuera",
             "status": {
-              "short": "NS",
-              "elapsed": 0
+              "short": "FT",
+              "elapsed": 90
             }
           },
           "league": {
@@ -19515,12 +19515,12 @@
             }
           },
           "goals": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 2
           },
           "halftime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 1
           }
         },
         {
