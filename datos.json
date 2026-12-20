@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-20 12:04 UTC",
+  "ultima_actualizacion": "2026-12-20 12:49 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -14639,7 +14639,7 @@
       "club": "Rayo Vallecano",
       "clubId": 87,
       "escudo": "https://crests.football-data.org/87.png",
-      "partidos": 15,
+      "partidos": 16,
       "goles": 7,
       "asistencias": 2,
       "penaltis": 0
@@ -14661,7 +14661,7 @@
       "club": "Málaga",
       "clubId": 84,
       "escudo": "https://crests.football-data.org/84.png",
-      "partidos": 12,
+      "partidos": 13,
       "goles": 7,
       "asistencias": 1,
       "penaltis": 0
@@ -14815,7 +14815,7 @@
       "club": "Rayo Vallecano",
       "clubId": 87,
       "escudo": "https://crests.football-data.org/87.png",
-      "partidos": 15,
+      "partidos": 16,
       "goles": 4,
       "asistencias": 2,
       "penaltis": 0
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 12:04 UTC",
+      "actualizado": "2026-12-20 12:48 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 12:04 UTC",
+      "actualizado": "2026-12-20 12:49 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 12:04 UTC",
+      "actualizado": "2026-12-20 12:49 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
