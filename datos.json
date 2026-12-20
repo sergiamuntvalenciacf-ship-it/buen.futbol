@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-20 13:34 UTC",
+  "ultima_actualizacion": "2026-12-20 14:26 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -231,6 +231,28 @@
     {
       "rank": 11,
       "points": 21,
+      "goalsDiff": -10,
+      "form": "",
+      "team": {
+        "id": 87,
+        "name": "Rayo Vallecano",
+        "fullName": "Rayo Vallecano de Madrid",
+        "logo": "https://crests.football-data.org/87.png"
+      },
+      "all": {
+        "played": 17,
+        "win": 6,
+        "draw": 3,
+        "lose": 8,
+        "goals": {
+          "for": 21,
+          "against": 31
+        }
+      }
+    },
+    {
+      "rank": 12,
+      "points": 21,
       "goalsDiff": -15,
       "form": "",
       "team": {
@@ -251,7 +273,7 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 13,
       "points": 19,
       "goalsDiff": -4,
       "form": "",
@@ -269,28 +291,6 @@
         "goals": {
           "for": 20,
           "against": 24
-        }
-      }
-    },
-    {
-      "rank": 13,
-      "points": 19,
-      "goalsDiff": -12,
-      "form": "",
-      "team": {
-        "id": 87,
-        "name": "Rayo Vallecano",
-        "fullName": "Rayo Vallecano de Madrid",
-        "logo": "https://crests.football-data.org/87.png"
-      },
-      "all": {
-        "played": 17,
-        "win": 5,
-        "draw": 4,
-        "lose": 8,
-        "goals": {
-          "for": 19,
-          "against": 31
         }
       }
     },
@@ -428,8 +428,8 @@
     },
     {
       "rank": 20,
-      "points": 6,
-      "goalsDiff": -27,
+      "points": 5,
+      "goalsDiff": -29,
       "form": "",
       "team": {
         "id": 84,
@@ -440,11 +440,11 @@
       "all": {
         "played": 17,
         "win": 0,
-        "draw": 6,
-        "lose": 11,
+        "draw": 5,
+        "lose": 12,
         "goals": {
           "for": 14,
-          "against": 41
+          "against": 43
         }
       }
     }
@@ -6598,8 +6598,8 @@
         "date": "2026-12-20T13:00:00Z",
         "arbitro": "Adrián Cordero Vega",
         "status": {
-          "short": "NS",
-          "elapsed": 0
+          "short": "LIVE",
+          "elapsed": 55
         }
       },
       "league": {
@@ -6621,12 +6621,12 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 1
       },
       "halftime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     },
     {
@@ -14617,7 +14617,7 @@
       "club": "Atleti",
       "clubId": 78,
       "escudo": "https://crests.football-data.org/78.png",
-      "partidos": 17,
+      "partidos": 18,
       "goles": 8,
       "asistencias": 2,
       "penaltis": 5
@@ -14727,7 +14727,7 @@
       "club": "Atleti",
       "clubId": 78,
       "escudo": "https://crests.football-data.org/78.png",
-      "partidos": 17,
+      "partidos": 18,
       "goles": 5,
       "asistencias": 3,
       "penaltis": 0
@@ -14760,7 +14760,7 @@
       "club": "Atleti",
       "clubId": 78,
       "escudo": "https://crests.football-data.org/78.png",
-      "partidos": 14,
+      "partidos": 15,
       "goles": 5,
       "asistencias": 3,
       "penaltis": 0
@@ -14785,6 +14785,17 @@
       "partidos": 13,
       "goles": 5,
       "asistencias": 0,
+      "penaltis": 0
+    },
+    {
+      "id": 133276,
+      "nombre": "Jorge de Frutos",
+      "club": "Rayo Vallecano",
+      "clubId": 87,
+      "escudo": "https://crests.football-data.org/87.png",
+      "partidos": 15,
+      "goles": 5,
+      "asistencias": 2,
       "penaltis": 0
     },
     {
@@ -14830,17 +14841,6 @@
       "goles": 4,
       "asistencias": 1,
       "penaltis": 1
-    },
-    {
-      "id": 247061,
-      "nombre": "Carlos Espí",
-      "club": "Real Madrid",
-      "clubId": 86,
-      "escudo": "https://crests.football-data.org/86.png",
-      "partidos": 17,
-      "goles": 4,
-      "asistencias": 0,
-      "penaltis": 0
     }
   ],
   "clubes": {
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 13:34 UTC",
+      "actualizado": "2026-12-20 14:25 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 13:34 UTC",
+      "actualizado": "2026-12-20 14:25 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18813,10 +18813,10 @@
             {
               "competicion": "Primera División",
               "posicion": "Offence",
-              "apariciones": 17,
+              "apariciones": 0,
               "titularidades": 0,
               "minutos": 0,
-              "goles": 4,
+              "goles": 0,
               "asistencias": 0,
               "amarillas": 0,
               "rojas": 0,
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 13:34 UTC",
+      "actualizado": "2026-12-20 14:26 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -20386,7 +20386,7 @@
             {
               "competicion": "Primera División",
               "posicion": "Defence",
-              "apariciones": 17,
+              "apariciones": 18,
               "titularidades": 0,
               "minutos": 0,
               "goles": 8,
@@ -20694,7 +20694,7 @@
             {
               "competicion": "Primera División",
               "posicion": "Offence",
-              "apariciones": 14,
+              "apariciones": 15,
               "titularidades": 0,
               "minutos": 0,
               "goles": 5,
@@ -20782,7 +20782,7 @@
             {
               "competicion": "Primera División",
               "posicion": "Offence",
-              "apariciones": 17,
+              "apariciones": 18,
               "titularidades": 0,
               "minutos": 0,
               "goles": 5,
