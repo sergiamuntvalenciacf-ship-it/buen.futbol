@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-20 15:08 UTC",
+  "ultima_actualizacion": "2026-12-20 15:41 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -54,7 +54,7 @@
     },
     {
       "rank": 3,
-      "points": 35,
+      "points": 36,
       "goalsDiff": 15,
       "form": "",
       "team": {
@@ -64,9 +64,9 @@
         "logo": "https://crests.football-data.org/78.png"
       },
       "all": {
-        "played": 17,
+        "played": 18,
         "win": 11,
-        "draw": 2,
+        "draw": 3,
         "lose": 4,
         "goals": {
           "for": 37,
@@ -340,7 +340,7 @@
     },
     {
       "rank": 16,
-      "points": 14,
+      "points": 15,
       "goalsDiff": -5,
       "form": "",
       "team": {
@@ -350,9 +350,9 @@
         "logo": "https://crests.football-data.org/558.png"
       },
       "all": {
-        "played": 16,
+        "played": 17,
         "win": 2,
-        "draw": 8,
+        "draw": 9,
         "lose": 6,
         "goals": {
           "for": 14,
@@ -6450,8 +6450,8 @@
         "date": "2026-12-19T13:00:00Z",
         "arbitro": "César Soto Grado",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6473,12 +6473,12 @@
         }
       },
       "goals": {
-        "home": 4,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 2,
-        "away": 0
+        "home": null,
+        "away": null
       }
     },
     {
@@ -6487,8 +6487,8 @@
         "date": "2026-12-19T15:15:00Z",
         "arbitro": "Ricardo de Burgos",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6510,12 +6510,12 @@
         }
       },
       "goals": {
-        "home": 0,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 0,
-        "away": 2
+        "home": null,
+        "away": null
       }
     },
     {
@@ -6524,8 +6524,8 @@
         "date": "2026-12-19T17:30:00Z",
         "arbitro": "Manuel Orellana Cid",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6547,12 +6547,12 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 3
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 1,
-        "away": 3
+        "home": null,
+        "away": null
       }
     },
     {
@@ -6561,8 +6561,8 @@
         "date": "2026-12-19T20:00:00Z",
         "arbitro": "Francisco Hernández Maeso",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6584,12 +6584,12 @@
         }
       },
       "goals": {
-        "home": 3,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 2,
-        "away": 0
+        "home": null,
+        "away": null
       }
     },
     {
@@ -6598,8 +6598,8 @@
         "date": "2026-12-20T13:00:00Z",
         "arbitro": "Adrián Cordero Vega",
         "status": {
-          "short": "FT",
-          "elapsed": 90
+          "short": "NS",
+          "elapsed": 0
         }
       },
       "league": {
@@ -6621,12 +6621,12 @@
         }
       },
       "goals": {
-        "home": 3,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "halftime": {
-        "home": 1,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
@@ -6670,7 +6670,7 @@
       "fixture": {
         "id": 564789,
         "date": "2026-12-20T17:30:00Z",
-        "arbitro": "",
+        "arbitro": "José Munuera Montero",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -6707,7 +6707,7 @@
       "fixture": {
         "id": 564790,
         "date": "2026-12-20T17:30:00Z",
-        "arbitro": "",
+        "arbitro": "José Sánchez Martínez",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 15:07 UTC",
+      "actualizado": "2026-12-20 15:41 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -15488,8 +15488,8 @@
             "date": "2026-12-19T20:00:00Z",
             "arbitro": "Francisco Hernández Maeso",
             "status": {
-              "short": "FT",
-              "elapsed": 90
+              "short": "NS",
+              "elapsed": 0
             }
           },
           "league": {
@@ -15511,12 +15511,12 @@
             }
           },
           "goals": {
-            "home": 3,
-            "away": 0
+            "home": null,
+            "away": null
           },
           "halftime": {
-            "home": 2,
-            "away": 0
+            "home": null,
+            "away": null
           }
         },
         {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 15:07 UTC",
+      "actualizado": "2026-12-20 15:41 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 15:08 UTC",
+      "actualizado": "2026-12-20 15:41 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
