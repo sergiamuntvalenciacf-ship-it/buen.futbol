@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-20 12:49 UTC",
+  "ultima_actualizacion": "2026-12-20 13:34 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -275,6 +275,28 @@
     {
       "rank": 13,
       "points": 19,
+      "goalsDiff": -12,
+      "form": "",
+      "team": {
+        "id": 87,
+        "name": "Rayo Vallecano",
+        "fullName": "Rayo Vallecano de Madrid",
+        "logo": "https://crests.football-data.org/87.png"
+      },
+      "all": {
+        "played": 17,
+        "win": 5,
+        "draw": 4,
+        "lose": 8,
+        "goals": {
+          "for": 19,
+          "against": 31
+        }
+      }
+    },
+    {
+      "rank": 14,
+      "points": 19,
       "goalsDiff": -15,
       "form": "",
       "team": {
@@ -291,28 +313,6 @@
         "goals": {
           "for": 17,
           "against": 32
-        }
-      }
-    },
-    {
-      "rank": 14,
-      "points": 18,
-      "goalsDiff": -12,
-      "form": "",
-      "team": {
-        "id": 87,
-        "name": "Rayo Vallecano",
-        "fullName": "Rayo Vallecano de Madrid",
-        "logo": "https://crests.football-data.org/87.png"
-      },
-      "all": {
-        "played": 16,
-        "win": 5,
-        "draw": 3,
-        "lose": 8,
-        "goals": {
-          "for": 18,
-          "against": 30
         }
       }
     },
@@ -428,7 +428,7 @@
     },
     {
       "rank": 20,
-      "points": 5,
+      "points": 6,
       "goalsDiff": -27,
       "form": "",
       "team": {
@@ -438,13 +438,13 @@
         "logo": "https://crests.football-data.org/84.png"
       },
       "all": {
-        "played": 16,
+        "played": 17,
         "win": 0,
-        "draw": 5,
+        "draw": 6,
         "lose": 11,
         "goals": {
-          "for": 13,
-          "against": 40
+          "for": 14,
+          "against": 41
         }
       }
     }
@@ -6633,7 +6633,7 @@
       "fixture": {
         "id": 564794,
         "date": "2026-12-20T15:15:00Z",
-        "arbitro": "",
+        "arbitro": "Juan Martínez Munuera",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -14601,6 +14601,17 @@
       "penaltis": 2
     },
     {
+      "id": 221308,
+      "nombre": "Adrián",
+      "club": "Málaga",
+      "clubId": 84,
+      "escudo": "https://crests.football-data.org/84.png",
+      "partidos": 13,
+      "goles": 8,
+      "asistencias": 1,
+      "penaltis": 0
+    },
+    {
       "id": 16739,
       "nombre": "Alejandro Grimaldo",
       "club": "Atleti",
@@ -14654,17 +14665,6 @@
       "goles": 7,
       "asistencias": 1,
       "penaltis": 2
-    },
-    {
-      "id": 221308,
-      "nombre": "Adrián",
-      "club": "Málaga",
-      "clubId": 84,
-      "escudo": "https://crests.football-data.org/84.png",
-      "partidos": 13,
-      "goles": 7,
-      "asistencias": 1,
-      "penaltis": 0
     },
     {
       "id": 82516,
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 12:48 UTC",
+      "actualizado": "2026-12-20 13:34 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 12:49 UTC",
+      "actualizado": "2026-12-20 13:34 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 12:49 UTC",
+      "actualizado": "2026-12-20 13:34 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19490,7 +19490,7 @@
           "fixture": {
             "id": 564794,
             "date": "2026-12-20T15:15:00Z",
-            "arbitro": "",
+            "arbitro": "Juan Martínez Munuera",
             "status": {
               "short": "NS",
               "elapsed": 0
