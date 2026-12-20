@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-20 14:26 UTC",
+  "ultima_actualizacion": "2026-12-20 15:08 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -231,7 +231,7 @@
     {
       "rank": 11,
       "points": 21,
-      "goalsDiff": -10,
+      "goalsDiff": -11,
       "form": "",
       "team": {
         "id": 87,
@@ -246,7 +246,7 @@
         "lose": 8,
         "goals": {
           "for": 21,
-          "against": 31
+          "against": 32
         }
       }
     },
@@ -429,7 +429,7 @@
     {
       "rank": 20,
       "points": 5,
-      "goalsDiff": -29,
+      "goalsDiff": -28,
       "form": "",
       "team": {
         "id": 84,
@@ -443,7 +443,7 @@
         "draw": 5,
         "lose": 12,
         "goals": {
-          "for": 14,
+          "for": 15,
           "against": 43
         }
       }
@@ -6598,8 +6598,8 @@
         "date": "2026-12-20T13:00:00Z",
         "arbitro": "Adrián Cordero Vega",
         "status": {
-          "short": "LIVE",
-          "elapsed": 55
+          "short": "FT",
+          "elapsed": 90
         }
       },
       "league": {
@@ -6622,7 +6622,7 @@
       },
       "goals": {
         "home": 3,
-        "away": 1
+        "away": 2
       },
       "halftime": {
         "home": 1,
@@ -14590,6 +14590,17 @@
       "penaltis": 0
     },
     {
+      "id": 221308,
+      "nombre": "Adrián",
+      "club": "Málaga",
+      "clubId": 84,
+      "escudo": "https://crests.football-data.org/84.png",
+      "partidos": 13,
+      "goles": 9,
+      "asistencias": 1,
+      "penaltis": 0
+    },
+    {
       "id": 136646,
       "nombre": "Georges Mikautadze",
       "club": "Villarreal",
@@ -14599,17 +14610,6 @@
       "goles": 8,
       "asistencias": 1,
       "penaltis": 2
-    },
-    {
-      "id": 221308,
-      "nombre": "Adrián",
-      "club": "Málaga",
-      "clubId": 84,
-      "escudo": "https://crests.football-data.org/84.png",
-      "partidos": 13,
-      "goles": 8,
-      "asistencias": 1,
-      "penaltis": 0
     },
     {
       "id": 16739,
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 14:25 UTC",
+      "actualizado": "2026-12-20 15:07 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 14:25 UTC",
+      "actualizado": "2026-12-20 15:07 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-20 14:26 UTC",
+      "actualizado": "2026-12-20 15:08 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
