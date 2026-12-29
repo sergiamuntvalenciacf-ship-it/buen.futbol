@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2026-12-29 10:58 UTC",
+  "ultima_actualizacion": "2026-12-29 11:40 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -14848,10 +14848,10 @@
       "id": 81,
       "nombre": "Barça",
       "escudo": "https://crests.football-data.org/81.png",
-      "estadio": "",
-      "entrenador": "",
+      "estadio": "Camp Nou",
+      "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-29 10:58 UTC",
+      "actualizado": "2026-12-29 11:40 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16260,16 +16260,611 @@
           }
         }
       ],
-      "plantilla": []
+      "plantilla": [
+        {
+          "id": 2022,
+          "nombre": "Wojciech Szczęsny",
+          "edad": 36,
+          "nacionalidad": "Poland",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Goalkeeper",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 3548,
+          "nombre": "Dominik Livaković",
+          "edad": 31,
+          "nacionalidad": "Croatia",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Goalkeeper",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 152506,
+          "nombre": "Joan García",
+          "edad": 25,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Goalkeeper",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 2000,
+          "nombre": "João Cancelo",
+          "edad": 32,
+          "nacionalidad": "Portugal",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 3455,
+          "nombre": "Andreas Christensen",
+          "edad": 30,
+          "nacionalidad": "Denmark",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 8499,
+          "nombre": "Jules Koundé",
+          "edad": 28,
+          "nacionalidad": "France",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 101345,
+          "nombre": "Eric García",
+          "edad": 25,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 172761,
+          "nombre": "Álex Balde",
+          "edad": 23,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 217540,
+          "nombre": "Pau Cubarsí",
+          "edad": 19,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 264320,
+          "nombre": "Gerard Martín",
+          "edad": 24,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 287848,
+          "nombre": "Xavi Espart",
+          "edad": 19,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 3199,
+          "nombre": "Rodri",
+          "edad": 30,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 7559,
+          "nombre": "Frenkie de Jong",
+          "edad": 29,
+          "nacionalidad": "Netherlands",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 23132,
+          "nombre": "Dani Olmo",
+          "edad": 28,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 133860,
+          "nombre": "Pedri",
+          "edad": 24,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 171992,
+          "nombre": "Pablo Gavira",
+          "edad": 22,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 214533,
+          "nombre": "Fermín López",
+          "edad": 23,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 16,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 10,
+              "asistencias": 6,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 264321,
+          "nombre": "Marc Bernal",
+          "edad": 19,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 298638,
+          "nombre": "Brian Fariñas",
+          "edad": 20,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 3236,
+          "nombre": "Gabriel Jesus",
+          "edad": 29,
+          "nacionalidad": "Brazil",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 15,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 5,
+              "asistencias": 1,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 7848,
+          "nombre": "Anthony Gordon",
+          "edad": 25,
+          "nacionalidad": "England",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 37428,
+          "nombre": "Raphinha",
+          "edad": 30,
+          "nacionalidad": "Brazil",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 17,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 24,
+              "asistencias": 4,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 82515,
+          "nombre": "Karim Adeyemi",
+          "edad": 24,
+          "nacionalidad": "Germany",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 184723,
+          "nombre": "Roony Bardghji",
+          "edad": 21,
+          "nacionalidad": "Sweden",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 202283,
+          "nombre": "Lamine Yamal",
+          "edad": 19,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 15,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 12,
+              "asistencias": 11,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 274542,
+          "nombre": "Hamza Abdelkarim",
+          "edad": 18,
+          "nacionalidad": "Egypt",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 298634,
+          "nombre": "Jesse Bisiwu",
+          "edad": 18,
+          "nacionalidad": "Belgium",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        }
+      ]
     },
     "86": {
       "id": 86,
       "nombre": "Real Madrid",
       "escudo": "https://crests.football-data.org/86.png",
-      "estadio": "",
-      "entrenador": "",
+      "estadio": "Estadio Santiago Bernabéu",
+      "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-29 10:58 UTC",
+      "actualizado": "2026-12-29 11:40 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -17678,7 +18273,580 @@
           }
         }
       ],
-      "plantilla": []
+      "plantilla": [
+        {
+          "id": 3641,
+          "nombre": "Thibaut Courtois",
+          "edad": 34,
+          "nacionalidad": "Belgium",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Goalkeeper",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 28995,
+          "nombre": "Andriy Lunin",
+          "edad": 27,
+          "nacionalidad": "Ukraine",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Goalkeeper",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 1337,
+          "nombre": "Éder Militão",
+          "edad": 28,
+          "nacionalidad": "Brazil",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 3177,
+          "nombre": "Antonio Rüdiger",
+          "edad": 33,
+          "nacionalidad": "Germany",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 7417,
+          "nombre": "Denzel Dumfries",
+          "edad": 30,
+          "nacionalidad": "Netherlands",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 7867,
+          "nombre": "Trent Alexander-Arnold",
+          "edad": 28,
+          "nacionalidad": "England",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 8458,
+          "nombre": "Ferland Mendy",
+          "edad": 31,
+          "nacionalidad": "France",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 9542,
+          "nombre": "Ibrahima Konaté",
+          "edad": 27,
+          "nacionalidad": "France",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 15863,
+          "nombre": "Cucurella",
+          "edad": 28,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 182020,
+          "nombre": "Álvaro Carreras",
+          "edad": 23,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 191727,
+          "nombre": "Dean Huijsen",
+          "edad": 21,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 272712,
+          "nombre": "Raúl",
+          "edad": 23,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Defence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 96,
+          "nombre": "Federico Valverde",
+          "edad": 28,
+          "nacionalidad": "Uruguay",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 3254,
+          "nombre": "Bernardo Silva",
+          "edad": 32,
+          "nacionalidad": "Portugal",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 8514,
+          "nombre": "Aurélien Tchouameni",
+          "edad": 26,
+          "nacionalidad": "France",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 102343,
+          "nombre": "Eduardo Camavinga",
+          "edad": 24,
+          "nacionalidad": "France",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 125010,
+          "nombre": "Jude Bellingham",
+          "edad": 23,
+          "nacionalidad": "England",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 17,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 6,
+              "asistencias": 6,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 169162,
+          "nombre": "Arda Guler",
+          "edad": 21,
+          "nacionalidad": "Turkey",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 18,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 5,
+              "asistencias": 8,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 283110,
+          "nombre": "Thiago Pitarch",
+          "edad": 19,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Midfield",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 1324,
+          "nombre": "Rodrygo",
+          "edad": 25,
+          "nacionalidad": "Brazil",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 1556,
+          "nombre": "Vinicius Junior",
+          "edad": 26,
+          "nacionalidad": "Brazil",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 3374,
+          "nombre": "Kylian Mbappé",
+          "edad": 28,
+          "nacionalidad": "France",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 18,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 17,
+              "asistencias": 4,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 7887,
+          "nombre": "Brahim Diaz",
+          "edad": 27,
+          "nacionalidad": "Morocco",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 188487,
+          "nombre": "Endrick",
+          "edad": 20,
+          "nacionalidad": "Brazil",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 247061,
+          "nombre": "Carlos Espí",
+          "edad": 21,
+          "nacionalidad": "Spain",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        },
+        {
+          "id": 277484,
+          "nombre": "Yan Diomandé",
+          "edad": 20,
+          "nacionalidad": "Ivory Coast",
+          "foto": "",
+          "temporada_stats": 2026,
+          "estadisticas_competiciones": [
+            {
+              "competicion": "Primera División",
+              "posicion": "Offence",
+              "apariciones": 0,
+              "titularidades": 0,
+              "minutos": 0,
+              "goles": 0,
+              "asistencias": 0,
+              "amarillas": 0,
+              "rojas": 0,
+              "valoracion": null
+            }
+          ]
+        }
+      ]
     },
     "78": {
       "id": 78,
@@ -17687,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2026-12-29 10:58 UTC",
+      "actualizado": "2026-12-29 11:40 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
