@@ -1,6 +1,6 @@
 {
   "marca": "buen.futbol",
-  "ultima_actualizacion": "2027-01-02 10:36 UTC",
+  "ultima_actualizacion": "2027-01-02 11:08 UTC",
   "temporada": 2026,
   "jornada_actual": 23,
   "liga": {
@@ -6818,7 +6818,7 @@
       "fixture": {
         "id": 564807,
         "date": "2027-01-02T13:00:00Z",
-        "arbitro": "",
+        "arbitro": "Carlos Muñiz Muñoz",
         "status": {
           "short": "NS",
           "elapsed": 0
@@ -14851,7 +14851,7 @@
       "estadio": "Camp Nou",
       "entrenador": "Hansi Flick",
       "tiene_stats_detalladas": false,
-      "actualizado": "2027-01-02 10:35 UTC",
+      "actualizado": "2027-01-02 11:08 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -16864,7 +16864,7 @@
       "estadio": "Estadio Santiago Bernabéu",
       "entrenador": "José Mourinho",
       "tiene_stats_detalladas": false,
-      "actualizado": "2027-01-02 10:36 UTC",
+      "actualizado": "2027-01-02 11:08 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -18855,7 +18855,7 @@
       "estadio": "Estadio Wanda Metropolitano",
       "entrenador": "Diego Simeone",
       "tiene_stats_detalladas": false,
-      "actualizado": "2027-01-02 10:36 UTC",
+      "actualizado": "2027-01-02 11:08 UTC",
       "partidos_todas_competiciones": [
         {
           "fixture": {
@@ -19527,7 +19527,7 @@
           "fixture": {
             "id": 564807,
             "date": "2027-01-02T13:00:00Z",
-            "arbitro": "",
+            "arbitro": "Carlos Muñiz Muñoz",
             "status": {
               "short": "NS",
               "elapsed": 0
